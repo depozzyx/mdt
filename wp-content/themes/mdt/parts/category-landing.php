@@ -53,7 +53,8 @@ $lp_arrow = '<div class="redirect__decor d-flex align-items-center justify-conte
                           <a href="<?php the_permalink( $item ); ?>" class="card__bl-3">
                               <div class="img__wrap">
                                   <div class="img__bl">
-                                      <img src="<?php echo esc_url( get_the_post_thumbnail_url( $item, 'pr-prev' ) ); ?>" alt="<?php echo esc_attr( get_the_title( $item ) ); ?>" title="<?php echo esc_attr( get_the_title( $item ) ); ?>">
+                                      <?php // Original upload, not a crop: the cards show the whole photo (object-fit: contain in catalog.css), and the theme generates no uncropped sizes. ?>
+                                      <img src="<?php echo esc_url( wp_get_attachment_url( get_post_thumbnail_id( $item ) ) ); ?>" alt="<?php echo esc_attr( get_the_title( $item ) ); ?>" title="<?php echo esc_attr( get_the_title( $item ) ); ?>">
                                   </div>
                               </div>
                               <div class="card__header">

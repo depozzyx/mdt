@@ -2465,7 +2465,7 @@
     },
     "7fdffa046a59466c6229c442d29c740b": {
         "uk": "Офіс продуктової компанії",
-        "en": "Food company office"
+        "en": "Product company office"
     },
     "e4052ecae7ac5df7b4ea5e5c7e6dd611": {
         "uk": "Forbo Flotex triad planks",
@@ -3222,5 +3222,13 @@
     "8b9db2cad1b9e3b5a3a5c2dad57b3aaa": {
         "uk": "Milliken NATURALLY DRAWN Hand Sketched",
         "en": "Milliken NATURALLY DRAWN Hand Sketched"
+    },
+    "44373b6a0ba5de84c9c115d0ee7cfe83": {
+        "uk": "https://t.me/+380957929231",
+        "en": "https://t.me/+380957929231"
+    },
+    "e13469d76db169126752ef6537399736": {
+        "uk": "CEO Тетяна Абба",
+        "en": "CEO Tetiana Abba"
     }
 }

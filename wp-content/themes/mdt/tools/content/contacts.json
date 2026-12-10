@@ -1,0 +1,21 @@
+{
+    "_readme": [
+        "Contacts page: phones and Telegram link from the client (Nov 2026). Header, footer and home page read them from here.",
+        "2026-12-03: CEO email at@mdtgroup.com.ua (ct__email-2), shown under the main email with the ct__ph-2-label caption.",
+        "2026-12-07: at the client's request the CEO caption (ct__ph-2-label) and CEO email (ct__email-2) were taken off the contacts page and footer (emptied; the templates hide empty values). Both phones and the main info email stay."
+    ],
+    "media": {},
+    "posts": [
+        {
+            "target": "page:contacts",
+            "acf": {
+                "ct__ph-1": "+38 (095) 792 92 31",
+                "ct__ph-2": "+38 (067) 220 32 13",
+                "ct__ph-2-label": "",
+                "ct__email-2": "",
+                "ct__telegram": "https://t.me/+380957929231",
+                "ct__whatsapp": "380957929231"
+            }
+        }
+    ]
+}

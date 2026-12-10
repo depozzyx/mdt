@@ -543,7 +543,9 @@
                 "p__g": [
                     "@media:p-audo-the-tired-man-1",
                     "@media:p-audo-the-tired-man-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://audocph.com/products/tired-man"
             }
         },
         {
@@ -600,7 +602,9 @@
                 "p__g": [
                     "@media:p-audo-eclipse-desk-1",
                     "@media:p-audo-eclipse-desk-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://audocph.com/products/the-eclipse-desk"
             }
         },
         {
@@ -626,10 +630,13 @@
                         "bl__item-type": "cl",
                         "bl__item-cl-list": [
                             "@product:audo-the-tired-man",
-                            "@product:audo-eclipse-desk"
+                            "@product:audo-eclipse-desk",
+                            "@product:audo-the-seal"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://audocph.com/"
             }
         },
         {
@@ -686,7 +693,9 @@
                 "p__g": [
                     "@media:p-diemme-skin-1",
                     "@media:p-diemme-skin-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/skin/"
             }
         },
         {
@@ -743,7 +752,9 @@
                 "p__g": [
                     "@media:p-diemme-velvet-1",
                     "@media:p-diemme-velvet-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/velvet/"
             }
         },
         {
@@ -800,7 +811,9 @@
                 "p__g": [
                     "@media:p-diemme-circuit-1",
                     "@media:p-diemme-circuit-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/circuit/"
             }
         },
         {
@@ -827,10 +840,18 @@
                         "bl__item-cl-list": [
                             "@product:diemme-skin",
                             "@product:diemme-velvet",
-                            "@product:diemme-circuit"
+                            "@product:diemme-circuit",
+                            "@product:diemme-ace",
+                            "@product:diemme-liberty",
+                            "@product:diemme-jul",
+                            "@product:diemme-match",
+                            "@product:diemme-miss",
+                            "@product:diemme-musa"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/"
             }
         },
         {
@@ -887,7 +908,9 @@
                 "p__g": [
                     "@media:p-ditre-italia-manta-1",
                     "@media:p-ditre-italia-manta-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/armchairs/manta/"
             }
         },
         {
@@ -944,7 +967,9 @@
                 "p__g": [
                     "@media:p-ditre-italia-babel-1",
                     "@media:p-ditre-italia-babel-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/coffee-tables/babel/"
             }
         },
         {
@@ -1001,7 +1026,9 @@
                 "p__g": [
                     "@media:p-ditre-italia-pacific-1",
                     "@media:p-ditre-italia-pacific-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/outdoor-sofas/pacific/"
             }
         },
         {
@@ -1028,10 +1055,16 @@
                         "bl__item-cl-list": [
                             "@product:ditre-italia-manta",
                             "@product:ditre-italia-babel",
-                            "@product:ditre-italia-pacific"
+                            "@product:ditre-italia-pacific",
+                            "@product:ditre-italia-sanders-air",
+                            "@product:ditre-italia-stone-out",
+                            "@product:ditre-italia-tao",
+                            "@product:ditre-italia-nathy-outdoor"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/"
             }
         },
         {
@@ -1076,7 +1109,9 @@
                 "p__g": [
                     "@media:p-true-design-e-quo-table-1",
                     "@media:p-true-design-e-quo-table-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/e-quo-table/"
             }
         },
         {
@@ -1121,7 +1156,9 @@
                 "p__g": [
                     "@media:p-true-design-abisko-1",
                     "@media:p-true-design-abisko-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/abisko/"
             }
         },
         {
@@ -1166,7 +1203,9 @@
                 "p__g": [
                     "@media:p-true-design-patch-1",
                     "@media:p-true-design-patch-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/patch/"
             }
         },
         {
@@ -1211,7 +1250,9 @@
                 "p__g": [
                     "@media:p-true-design-laguna-1",
                     "@media:p-true-design-laguna-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/laguna/"
             }
         },
         {
@@ -1239,10 +1280,13 @@
                             "@product:true-design-e-quo-table",
                             "@product:true-design-abisko",
                             "@product:true-design-patch",
-                            "@product:true-design-laguna"
+                            "@product:true-design-laguna",
+                            "@product:true-design-not-out"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/"
             }
         },
         {
@@ -1299,7 +1343,9 @@
                 "p__g": [
                     "@media:p-midj-cover-1-1",
                     "@media:p-midj-cover-1-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.midj.com/product/cover1-dp-ts/01tSW00000FclLRYAZ"
             }
         },
         {
@@ -1355,7 +1401,9 @@
                 ],
                 "p__g": [
                     "@media:p-midj-leo-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.midj.com/product/leo-%C3%B8150/01tSW00000DU85XYAT"
             }
         },
         {
@@ -1412,7 +1460,9 @@
                 "p__g": [
                     "@media:p-midj-yak-1",
                     "@media:p-midj-yak-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.midj.com/category/collections/Yak"
             }
         },
         {
@@ -1439,10 +1489,13 @@
                         "bl__item-cl-list": [
                             "@product:midj-cover-1",
                             "@product:midj-leo",
-                            "@product:midj-yak"
+                            "@product:midj-yak",
+                            "@product:midj-qua-ndo-h75"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.midj.com/"
             }
         },
         {
@@ -1487,7 +1540,9 @@
                 "p__g": [
                     "@media:p-marelli-simmy-1",
                     "@media:p-marelli-simmy-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://giuliomarelli.com/prodotti/simmy-lacquered/"
             }
         },
         {
@@ -1532,7 +1587,9 @@
                 "p__g": [
                     "@media:p-marelli-lara-1",
                     "@media:p-marelli-lara-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://giuliomarelli.com/prodotti/lara-armchair/"
             }
         },
         {
@@ -1577,7 +1634,9 @@
                 "p__g": [
                     "@media:p-marelli-pierre-1",
                     "@media:p-marelli-pierre-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://giuliomarelli.com/prodotti/pierre-bookshelf/"
             }
         },
         {
@@ -1604,10 +1663,13 @@
                         "bl__item-cl-list": [
                             "@product:marelli-simmy",
                             "@product:marelli-lara",
-                            "@product:marelli-pierre"
+                            "@product:marelli-pierre",
+                            "@product:marelli-kyle"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://giuliomarelli.com/"
             }
         },
         {
@@ -1664,7 +1726,9 @@
                 "p__g": [
                     "@media:p-scab-nolo-1",
                     "@media:p-scab-nolo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.s-cab.it/en/prodotti/nolo/"
             }
         },
         {
@@ -1721,7 +1785,9 @@
                 "p__g": [
                     "@media:p-scab-brezza-relax-1",
                     "@media:p-scab-brezza-relax-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.s-cab.it/en/prodotti/brezza-relax-indoor-2/"
             }
         },
         {
@@ -1766,7 +1832,9 @@
                 "p__g": [
                     "@media:p-scab-koala-outdoor-1",
                     "@media:p-scab-koala-outdoor-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.s-cab.it/en/prodotti/koala-outdoor/"
             }
         },
         {
@@ -1796,7 +1864,9 @@
                             "@product:scab-koala-outdoor"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.s-cab.it/"
             }
         },
         {
@@ -1853,7 +1923,9 @@
                 "p__g": [
                     "@media:p-archiutti-ellan-1",
                     "@media:p-archiutti-ellan-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://archiutti.it/en/prodotto/tavolo-direzionale-ellan/"
             }
         },
         {
@@ -1910,7 +1982,9 @@
                 "p__g": [
                     "@media:p-archiutti-ellan-meeting-1",
                     "@media:p-archiutti-ellan-meeting-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://archiutti.it/en/prodotto/tavolo-riunione-ellan/"
             }
         },
         {
@@ -1939,7 +2013,9 @@
                             "@product:archiutti-ellan-meeting"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://archiutti.it/"
             }
         },
         {
@@ -1984,7 +2060,9 @@
                 "p__g": [
                     "@media:p-lecomfort-oyster-1",
                     "@media:p-lecomfort-oyster-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://lecomfort.com/en/armchair-loveseat/oyster/"
             }
         },
         {
@@ -2012,7 +2090,9 @@
                             "@product:lecomfort-oyster"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://lecomfort.com/"
             }
         },
         {
@@ -2057,7 +2137,9 @@
                 "p__g": [
                     "@media:p-mogg-hero-1",
                     "@media:p-mogg-hero-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.mogg.it/products/tables/hero/"
             }
         },
         {
@@ -2102,7 +2184,9 @@
                 "p__g": [
                     "@media:p-mogg-talk-1",
                     "@media:p-mogg-talk-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.mogg.it/products/seats/talk/"
             }
         },
         {
@@ -2147,7 +2231,9 @@
                 "p__g": [
                     "@media:p-mogg-judd-1",
                     "@media:p-mogg-judd-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.mogg.it/products/storage-units/judd-base/"
             }
         },
         {
@@ -2177,7 +2263,9 @@
                             "@product:mogg-judd"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.mogg.it/"
             }
         },
         {
@@ -2221,7 +2309,9 @@
                 ],
                 "p__g": [
                     "@media:p-tonelli-metropolis-xxl-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://tonellidesign.it/en/products/xxl-tables/"
             }
         },
         {
@@ -2278,7 +2368,9 @@
                 "p__g": [
                     "@media:p-tonelli-naked-1",
                     "@media:p-tonelli-naked-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://tonellidesign.it/en/products/armchairs-modern-design/"
             }
         },
         {
@@ -2323,7 +2415,9 @@
                 "p__g": [
                     "@media:p-tonelli-aterea-1",
                     "@media:p-tonelli-aterea-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://tonellidesign.it/en/products/sideboards-living-room-sitting-room-bedroom/"
             }
         },
         {
@@ -2353,7 +2447,9 @@
                             "@product:tonelli-aterea"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://tonellidesign.it/"
             }
         },
         {
@@ -2398,7 +2494,9 @@
                 "p__g": [
                     "@media:p-cantori-milton-1",
                     "@media:p-cantori-milton-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.cantori.it/en/products/tables/milton/"
             }
         },
         {
@@ -2443,7 +2541,9 @@
                 "p__g": [
                     "@media:p-cantori-twist-1",
                     "@media:p-cantori-twist-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.cantori.it/en/products/armchairs-pouffes-benches/twist/"
             }
         },
         {
@@ -2500,7 +2600,9 @@
                 "p__g": [
                     "@media:p-cantori-cloud-1",
                     "@media:p-cantori-cloud-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.cantori.it/en/products/outdoor/cloud-modular-sofa-outdoor/"
             }
         },
         {
@@ -2530,7 +2632,9 @@
                             "@product:cantori-cloud"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.cantori.it/"
             }
         },
         {
@@ -2575,7 +2679,9 @@
                 "p__g": [
                     "@media:p-frag-clubby-1",
                     "@media:p-frag-clubby-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.frag.it/en/product/clubby/"
             }
         },
         {
@@ -2620,7 +2726,9 @@
                 "p__g": [
                     "@media:p-frag-dante-1",
                     "@media:p-frag-dante-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.frag.it/en/product/dante-180-2/"
             }
         },
         {
@@ -2649,7 +2757,9 @@
                             "@product:frag-dante"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.frag.it/"
             }
         }
     ]

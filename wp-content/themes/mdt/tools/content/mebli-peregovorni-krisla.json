@@ -1,7 +1,13 @@
 {
     "_readme": [
         "Page «Переговорні крісла» (/category/mebli/peregovorni-krisla/) and its products. uk written from manufacturer data; ru and en are translations.",
-        "Products and photos: bejot.eu and ldseating.com (source per image under \"media\"). Page photo: Omni Space / Zest project (see mebli-common.json)."
+        "Products and photos: bejot.eu and ldseating.com (source per image under \"media\"). Page photo: Omni Space / Zest project (see mebli-common.json).",
+        "2026-11-23: the client set the page's product list to the 6 chairs in lp__products and supplied their main photos (screenshots of the manufacturer pages). Bralco My Belle low back is cropped from Bralco's full-resolution family photo, as the screenshot was blurry; the Ox:co screenshot had its off-white box whitened. Portrait photos are widened to 1.2:1 by extending the background at the sides. The older chairs stay on their brand pages.",
+        "2026-11-24: the client replaced LD Seating Flexi Light with Oslo 227,F34 (Flexi stays on the LD Seating brand page), added Noti Paxt and Bejot Lumi LM 271 (photos: the client's screenshots, padded to 1.2:1), and set lp__brands to the same list as «Робочі крісла».",
+        "2026-11-24: Noti Paxt photo swapped for the pink version at the client's request (the blue one stood out on the page).",
+        "2026-11-24: Noti Paxt photo replaced again with the client's green cut-out on white (p-noti-paxt-3, padded to the card shape); Paxt moved to the first slot of the second card row.",
+        "2026-12-03: page photo replaced with the client's meeting-room photo (cat-peregovorni-krisla-1, converted from their WebP); the Trilogy law office photo stays in the project block. The intro no longer says «з м’якою оббитою чашею» at the client's request.",
+        "2026-12-07: page photo replaced again with a new client photo (cat-peregovorni-krisla-2: long white table with light high-back chairs, plants and a sofa)."
     ],
     "media": {
         "p-bejot-orte-1": {
@@ -43,6 +49,56 @@
             "file": "p-ld-melody-2.jpg",
             "title": "LD Seating Melody Meeting",
             "source": "https://www.ldseating.com/en/melody-meeting"
+        },
+        "p-bejot-oxco-4r-1": {
+            "file": "p-bejot-oxco-4r-1.jpg",
+            "title": "Bejot Ox:co OX 4R",
+            "source": "https://www.bejot.eu/en/product/ox-co-oxco-occo-conference-chairs/model/ox-4r"
+        },
+        "p-ld-harmony-835-1": {
+            "file": "p-ld-harmony-835-1.jpg",
+            "title": "LD Seating Harmony 835",
+            "source": "https://ldseating.com/en/harmony/835"
+        },
+        "p-ld-flexi-light-1": {
+            "file": "p-ld-flexi-light-1.jpg",
+            "title": "LD Seating Flexi Light",
+            "source": "https://ldseating.com/en/flexi-light/chl-br-f80"
+        },
+        "p-bralco-my-belle-low-1": {
+            "file": "p-bralco-my-belle-low-1.jpg",
+            "title": "Bralco My Belle, low back",
+            "source": "https://www.bralco.it/en/products/my-belle-chair/"
+        },
+        "p-profim-ellie-pro-1": {
+            "file": "p-profim-ellie-pro-1.jpg",
+            "title": "Profim Ellie Pro 10ST",
+            "source": "https://www.profim.eu/products/elliepro-10st-employee-chairs-swivel"
+        },
+        "p-i4mariani-silhouette-1": {
+            "file": "p-i4mariani-silhouette-1.jpg",
+            "title": "i 4 Mariani Silhouette",
+            "source": "https://www.i4mariani.com/ru/product/silhouette-2/"
+        },
+        "p-ld-oslo-227-1": {
+            "file": "p-ld-oslo-227-1.jpg",
+            "title": "LD Seating Oslo 227,F34",
+            "source": "https://ldseating.com/en/oslo/227-f34"
+        },
+        "p-bejot-lumi-271-1": {
+            "file": "p-bejot-lumi-271-1.jpg",
+            "title": "Bejot Lumi LM 271",
+            "source": "https://www.bejot.eu/en/product/lumi-conference-chairs/model/lm-271"
+        },
+        "p-noti-paxt-3": {
+            "file": "p-noti-paxt-3.jpg",
+            "title": "Noti Paxt",
+            "source": "https://www.noti.pl/en/furniture/collections/paxt"
+        },
+        "cat-peregovorni-krisla-2": {
+            "file": "cat-peregovorni-krisla-2.jpg",
+            "title": "Переговорна з оббитими поворотними кріслами",
+            "source": "client-supplied photo, 2026-12-07"
         }
     },
     "defaults": {
@@ -145,7 +201,9 @@
                 "p__g": [
                     "@media:p-bejot-orte-1",
                     "@media:p-bejot-orte-3"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/orte-ah-upholstered-conference-chairs/model/ot-ah-4r"
             }
         },
         {
@@ -231,7 +289,9 @@
                 "p__g": [
                     "@media:p-bejot-lumi-2",
                     "@media:p-bejot-lumi-5"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/lumi-conference-chairs/model/lm-4r1"
             }
         },
         {
@@ -305,7 +365,9 @@
                 "p__g": [
                     "@media:p-bejot-oxco-1",
                     "@media:p-bejot-oxco-3"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/ox-co-oxco-occo-conference-chairs/model/ox-215"
             }
         },
         {
@@ -375,16 +437,452 @@
                 "p__g": [
                     "@media:p-ld-melody-1",
                     "@media:p-ld-melody-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ldseating.com/en/melody-meeting"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bejot-oxco-ox-4r",
+                "title": "Bejot Ox:co OX 4R"
+            },
+            "thumbnail": "@media:p-bejot-oxco-4r-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Ox:co — конференц-крісло з простою, але виразною формою просторої оббитої чаші, яку підкреслює оригінальне поєднання матеріалів. Модель OX 4R стоїть на поворотній чотирипроменевій алюмінієвій хрестовині; доступний механізм 3D, що дозволяє чаші рухатися вперед, назад і вбік. Нестандартний дизайн додає характеру будь-якій переговорній.",
+                    "ru": "Ox:co — конференц-кресло с простой, но выразительной формой просторной обитой чаши, которую подчеркивает оригинальное сочетание материалов. Модель OX 4R стоит на поворотной четырехлучевой алюминиевой крестовине; доступен механизм 3D, позволяющий чаше двигаться вперед, назад и в стороны. Нестандартный дизайн добавляет характера любой переговорной.",
+                    "en": "Ox:co is a conference chair with a simple yet striking, roomy upholstered shell, set off by an original mix of materials. The OX 4R model sits on a swivel four-star aluminium base, with an optional 3D mechanism that lets the shell move forwards, backwards and sideways. Its unconventional design gives any meeting room character."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bejot (Польща)",
+                            "ru": "Bejot (Польша)",
+                            "en": "Bejot (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bejot-oxco-4r-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/ox-co-oxco-occo-conference-chairs/model/ox-4r"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-harmony-835",
+                "title": "LD Seating Harmony 835"
+            },
+            "thumbnail": "@media:p-ld-harmony-835-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Harmony — крісла позачасового дизайну зі стрункими лініями та високою якістю виготовлення, створені для кабінетів і представницьких просторів. Модель 835 — поворотне крісло з низькою спинкою та регулюванням висоти на полірованій алюмінієвій основі з колесами.",
+                    "ru": "Harmony — кресла вневременного дизайна со стройными линиями и высоким качеством изготовления, созданные для кабинетов и представительских пространств. Модель 835 — поворотное кресло с низкой спинкой и регулировкой высоты на полированном алюминиевом основании с колесами.",
+                    "en": "Harmony chairs combine a timeless design, slim lines and high-quality craftsmanship, made for offices and prestigious spaces. Model 835 is a swivel chair with a low back and height adjustment on a polished aluminium base with castors."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорне крісло",
+                            "ru": "Переговорное кресло",
+                            "en": "Meeting chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-harmony-835-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/harmony/835"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-flexi-light-chl-br-f80",
+                "title": "LD Seating Flexi Light"
+            },
+            "thumbnail": "@media:p-ld-flexi-light-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Flexi Light — дизайнерське конференц-крісло для тривалих нарад. Продуманий механізм у тонкій спинці робить її верхню частину гнучкою, тож спина отримує підтримку навіть під час довгих зустрічей. Модель CHL,BR,F80 — з підлокітниками на поворотній чотирипроменевій основі з колесами.",
+                    "ru": "Flexi Light — дизайнерское конференц-кресло для длительных совещаний. Продуманный механизм в тонкой спинке делает её верхнюю часть гибкой, поэтому спина получает поддержку даже во время долгих встреч. Модель CHL,BR,F80 — с подлокотниками на поворотном четырехлучевом основании с колесами.",
+                    "en": "Flexi Light is a designer conference chair built for long meetings. A clever mechanism in its slim backrest makes the upper back flexible, keeping you supported through long sessions. Model CHL,BR,F80 has armrests and a swivel four-star base with castors."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-flexi-light-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/flexi-light/chl-br-f80"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bralco-my-belle-low",
+                "title": {
+                    "uk": "Bralco My Belle, низька спинка",
+                    "ru": "Bralco My Belle, низкая спинка",
+                    "en": "Bralco My Belle, low back"
+                }
+            },
+            "thumbnail": "@media:p-bralco-my-belle-low-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "My Belle — родина крісел Bralco з плавними, виразними лініями, що втілюють фірмовий стиль бренду. Версія з низькою спинкою поєднує шкіряні сидіння й спинку з тканинною зовнішньою чашею та стоїть на п’ятипроменевій основі з колесами — для переговорної чи кабінету.",
+                    "ru": "My Belle — семейство кресел Bralco с плавными, выразительными линиями, воплощающими фирменный стиль бренда. Версия с низкой спинкой сочетает кожаные сиденье и спинку с тканевой внешней чашей и стоит на пятилучевом основании с колесами — для переговорной или кабинета.",
+                    "en": "My Belle is a Bralco chair family whose sinuous, attractive lines embody the brand’s signature style. The low-back version pairs a leather seat and back with a fabric outer shell on a five-star base with castors, for meeting rooms and offices."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bralco (Італія)",
+                            "ru": "Bralco (Италия)",
+                            "en": "Bralco (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорне крісло",
+                            "ru": "Переговорное кресло",
+                            "en": "Meeting chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bralco-my-belle-low-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/products/my-belle-chair/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "profim-ellie-pro-10st",
+                "title": "Profim Ellie Pro 10ST"
+            },
+            "thumbnail": "@media:p-profim-ellie-pro-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Ellie Pro — крісло від студії ITO Design, що поєднує затишок домашнього крісла з ергономікою й функціональністю офісного. Механізм synchro self забезпечує швидке регулювання висоти й нахилу. У колекції є чотири- й п’ятипроменеві основи, дротяний каркас і дерев’яні ніжки; модель 10ST — на поворотній п’ятипроменевій основі з колесами.",
+                    "ru": "Ellie Pro — кресло от студии ITO Design, сочетающее уют домашнего кресла с эргономикой и функциональностью офисного. Механизм synchro self обеспечивает быструю регулировку высоты и наклона. В коллекции есть четырех- и пятилучевые основания, проволочный каркас и деревянные ножки; модель 10ST — на поворотном пятилучевом основании с колесами.",
+                    "en": "Ellie Pro, by ITO Design, combines the comfort of a home armchair with the ergonomics and function of an office chair. The synchro self mechanism gives quick height and tilt adjustment. The collection offers four- and five-star bases, a wire frame and wooden legs; model 10ST sits on a swivel five-star base with castors."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Profim (Польща)",
+                            "ru": "Profim (Польша)",
+                            "en": "Profim (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорне крісло",
+                            "ru": "Переговорное кресло",
+                            "en": "Meeting chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "ITO Design"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-profim-ellie-pro-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.profim.eu/products/elliepro-10st-employee-chairs-swivel"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "i4mariani-silhouette",
+                "title": "i 4 Mariani Silhouette"
+            },
+            "thumbnail": "@media:p-i4mariani-silhouette-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Silhouette — колекція крісел i 4 Mariani, головне в якій — профіль: сидіння й спинка не торкаються одне одного, створюючи несподіваний, майже невагомий баланс. Зовнішня й внутрішня оболонки виконуються з різних матеріалів — сідельної шкіри, дерева чи лаку. Високі, середні й низькі моделі на поворотній основі або чотирьох ніжках пасують до переговорних столів будь-якої форми.",
+                    "ru": "Silhouette — коллекция кресел i 4 Mariani, главное в которой — профиль: сиденье и спинка не касаются друг друга, создавая неожиданный, почти невесомый баланс. Внешняя и внутренняя оболочки выполняются из разных материалов — седельной кожи, дерева или лака. Высокие, средние и низкие модели на поворотном основании или четырех ножках подходят к переговорным столам любой формы.",
+                    "en": "Silhouette is an i 4 Mariani seating collection defined by its profile: seat and back never touch, creating an unexpected, almost weightless balance. The outer and inner shells come in different materials, from saddle leather to wood or lacquer. High, medium and low models on a swivel base or four legs suit meeting tables of any shape."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "i 4 Mariani (Італія)",
+                            "ru": "i 4 Mariani (Италия)",
+                            "en": "i 4 Mariani (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорне крісло",
+                            "ru": "Переговорное кресло",
+                            "en": "Meeting chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-i4mariani-silhouette-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.i4mariani.com/ru/product/silhouette-2/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-oslo-227-f34",
+                "title": "LD Seating Oslo 227,F34"
+            },
+            "thumbnail": "@media:p-ld-oslo-227-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Oslo — мінімалістична колекція крісел для офісів, переговорних і зон очікування. Модель 227,F34 — повністю оббите конференц-крісло з декоративною прострочкою, хромованими алюмінієвими підлокітниками та регулюванням висоти на поворотній чотирипроменевій полірованій алюмінієвій основі з глайдами.",
+                    "ru": "Oslo — минималистичная коллекция кресел для офисов, переговорных и зон ожидания. Модель 227,F34 — полностью обитое конференц-кресло с декоративной прострочкой, хромированными алюминиевыми подлокотниками и регулировкой высоты на поворотном четырехлучевом полированном алюминиевом основании с глайдами.",
+                    "en": "Oslo is a minimalist chair collection for offices, meeting rooms and waiting areas. Model 227,F34 is a fully upholstered conference chair with stitched detailing, chromed aluminium armrests and height adjustment on a swivel polished-aluminium four-star base with glides."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-oslo-227-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/oslo/227-f34"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "noti-paxt",
+                "title": "Noti Paxt"
+            },
+            "thumbnail": "@media:p-noti-paxt-3",
+            "acf": {
+                "p__descr": {
+                    "uk": "Paxt — колекція крісел-чаш класичних пропорцій із плавними лініями від Пьотра Кухчинського. Додаткова подушка на спинці збільшує площу опори й може бути в контрастній тканині. Є низька й висока спинка, м’яка версія Paxt soft і сім варіантів основи — від ніжок і полозів до поворотних алюмінієвих хрестовин із колесами.",
+                    "ru": "Paxt — коллекция кресел-чаш классических пропорций с плавными линиями от Петра Кухчинского. Дополнительная подушка на спинке увеличивает площадь опоры и может быть в контрастной ткани. Есть низкая и высокая спинка, мягкая версия Paxt soft и семь вариантов основания — от ножек и полозьев до поворотных алюминиевых крестовин с колесами.",
+                    "en": "Paxt is a collection of bucket chairs with classic proportions and smooth lines, designed by Piotr Kuchciński. An extra back cushion enlarges the support area and can come in a contrasting fabric. Low and high backs, a softer Paxt soft version and seven bases are available, from legs and a sled to swivel aluminium stars on castors."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Noti (Польща)",
+                            "ru": "Noti (Польша)",
+                            "en": "Noti (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорне крісло",
+                            "ru": "Переговорное кресло",
+                            "en": "Meeting chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Piotr Kuchciński"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-noti-paxt-3"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/paxt"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bejot-lumi-lm-271",
+                "title": "Bejot Lumi LM 271"
+            },
+            "thumbnail": "@media:p-bejot-lumi-271-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Lumi — колекція крісел із впізнаваною чашею сидіння та мінімалістичним дизайном для офісів, переговорних, ресторанів і кафе. LM 271 — повністю оббите крісло на металевих полозах; на вибір дві висоти спинки, оббивка тканиною чи шкірою та підлокітники як опція.",
+                    "ru": "Lumi — коллекция кресел с узнаваемой чашей сиденья и минималистичным дизайном для офисов, переговорных, ресторанов и кафе. LM 271 — полностью обитое кресло на металлических полозьях; на выбор две высоты спинки, обивка тканью или кожей и подлокотники как опция.",
+                    "en": "Lumi is a chair collection with a distinctive bucket seat and minimalist design for offices, meeting rooms, restaurants and cafés. LM 271 is a fully upholstered chair on a metal sled base, with two backrest heights, fabric or leather upholstery and optional armrests."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bejot (Польща)",
+                            "ru": "Bejot (Польша)",
+                            "en": "Bejot (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bejot-lumi-271-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/lumi-conference-chairs/model/lm-271"
             }
         },
         {
             "target": "category:mebli/peregovorni-krisla",
-            "thumbnail": "@media:proj-law-21",
+            "thumbnail": "@media:cat-peregovorni-krisla-2",
             "thumbnail_alt": {
-                "uk": "Переговорна з кріслами в офісі юридичної компанії, БЦ Trilogy, Лімасол",
-                "ru": "Переговорная с креслами в офисе юридической компании, БЦ Trilogy, Лимасол",
-                "en": "Meeting room with chairs at a law firm office, Trilogy Business Centre, Limassol"
+                "uk": "Переговорна зі світлими оббитими поворотними кріслами",
+                "ru": "Переговорная со светлыми обитыми поворотными креслами",
+                "en": "Meeting room with light upholstered swivel chairs"
             },
             "meta": {
                 "rank_math_title": {
@@ -405,9 +903,9 @@
                     "en": "Meeting room chairs"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Переговорна</strong> — місце, де приймають рішення й зустрічають клієнтів, тому крісла тут мають бути і зручними для зустрічей на годину-дві, і представницькими. MDT пропонує <strong>переговорні крісла Bejot і LD Seating</strong>: <strong>поворотні моделі на колесах, крісла на ніжках і з м’якою оббитою чашею</strong> — в одному стилі з робочими кріслами офісу.",
-                    "ru": "<strong>Переговорная</strong> — место, где принимают решения и встречают клиентов, поэтому кресла здесь должны быть и удобными для встреч на час-два, и представительными. MDT предлагает <strong>переговорные кресла Bejot и LD Seating</strong>: <strong>поворотные модели на колесах, кресла на ножках и с мягкой обитой чашей</strong> — в одном стиле с рабочими креслами офиса.",
-                    "en": "The <strong>meeting room</strong> is where decisions are made and clients are welcomed, so the chairs need to be comfortable for an hour or two and look the part. MDT offers <strong>Bejot and LD Seating meeting chairs</strong>: <strong>swivel models on castors, chairs on legs and soft upholstered shells</strong>, in the same style as the office task chairs."
+                    "uk": "<strong>Переговорна</strong> — місце, де приймають рішення й зустрічають клієнтів, тому крісла тут мають бути і зручними для зустрічей на годину-дві, і представницькими. MDT пропонує <strong>переговорні крісла</strong>: <strong>поворотні моделі на колесах, моделі на ніжках і полозах, повністю оббиті м’які крісла</strong> — в одному стилі з робочими кріслами офісу.",
+                    "ru": "<strong>Переговорная</strong> — место, где принимают решения и встречают клиентов, поэтому кресла здесь должны быть и удобными для встреч на час-два, и представительными. MDT предлагает <strong>переговорные кресла</strong>: <strong>поворотные модели на колесах, модели на ножках и полозьях, полностью обитые мягкие кресла</strong> — в одном стиле с рабочими креслами офиса.",
+                    "en": "The <strong>meeting room</strong> is where decisions are made and clients are welcomed, so the chairs need to be comfortable for an hour or two and look the part. MDT offers <strong>meeting chairs</strong>: <strong>swivel models on castors, models on legs and runners, and fully upholstered soft chairs</strong>, in the same style as the office task chairs."
                 },
                 "lp__products-title": {
                     "uk": "Моделі переговорних крісел",
@@ -415,10 +913,14 @@
                     "en": "Meeting chair models"
                 },
                 "lp__products": [
-                    "@product:bejot-orte-ah-4r",
-                    "@product:bejot-lumi-lm-4r1",
-                    "@product:bejot-oxco-ox-215",
-                    "@product:ld-seating-melody-meeting"
+                    "@product:bejot-oxco-ox-4r",
+                    "@product:ld-seating-harmony-835",
+                    "@product:ld-seating-oslo-227-f34",
+                    "@product:bralco-my-belle-low",
+                    "@product:noti-paxt",
+                    "@product:profim-ellie-pro-10st",
+                    "@product:i4mariani-silhouette",
+                    "@product:bejot-lumi-lm-271"
                 ],
                 "lp__brands-title": {
                     "uk": "Бренди",
@@ -427,11 +929,22 @@
                 },
                 "lp__brands": [
                     "@suppliers:bejot",
-                    "@suppliers:ld-seating"
+                    "@suppliers:ld-seating",
+                    "@suppliers:mdd",
+                    "@suppliers:profim",
+                    "@suppliers:inclass",
+                    "@suppliers:isku",
+                    "@suppliers:diemme",
+                    "@suppliers:midj",
+                    "@suppliers:i4mariani",
+                    "@suppliers:bralco",
+                    "@suppliers:okamura",
+                    "@suppliers:arper",
+                    "@suppliers:sancal"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
@@ -467,7 +980,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:it-ofis-limasol",
+                        "lp__proj-post": "@projects:ofis-pryvatnoyi-kompaniyi-4",
                         "lp__proj-city": {
                             "uk": "Лімасол",
                             "ru": "Лимасол",
@@ -479,9 +992,9 @@
                             "en": "Office"
                         },
                         "lp__proj-area": {
-                            "uk": "2 100 м²",
-                            "ru": "2 100 м²",
-                            "en": "2,100 m²"
+                            "uk": "1 800 м²",
+                            "ru": "1 800 м²",
+                            "en": "1,800 m²"
                         }
                     }
                 ],
@@ -489,9 +1002,9 @@
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<h2>Як вибрати переговорні крісла</h2>\n<p>Переговорне крісло проводить з людиною менше часу, ніж робоче, але має витримувати інтенсивне використання й добре виглядати. Від вибору залежить, наскільки зручно буде проводити зустрічі та як переговорна сприйматиметься гостями.</p>\n<h3>Основа: поворотна чи на ніжках</h3>\n<p>Поворотне крісло на колесах дає змогу легко розвернутися до екрана чи співрозмовника й відсунутися від столу — зручно для робочих нарад і презентацій. Крісла на ніжках або полозах стабільніші, візуально легші й краще підходять для невеликих переговорних і зон для неформальних зустрічей.</p>\n<h3>Чаша й оббивка</h3>\n<p>Оббита монолітна чаша виглядає охайно з усіх боків — це важливо, якщо стіл стоїть посеред кімнати. Тканину обирають з урахуванням зносостійкості та догляду, а колір — під айдентику компанії чи інтер’єр.</p>\n<h3>Підлокітники</h3>\n<p>Крісла з підлокітниками комфортніші під час довгих зустрічей, без них — компактніші й легше засуваються під стіл. Перевірте висоту стільниці, щоб підлокітники не впиралися в неї.</p>\n<h3>Що врахувати перед вибором</h3>\n<ol>\n<li><strong>Розмір переговорної.</strong> На кожне місце за столом закладайте приблизно 60–70 см ширини.</li>\n<li><strong>Тривалість зустрічей.</strong> Для довгих нарад — м’якша посадка й підлокітники.</li>\n<li><strong>Покриття підлоги.</strong> Колеса чи опори підбирають під килимову плитку, вініл або паркет.</li>\n<li><strong>Єдиний стиль.</strong> Колекції Bejot і LD Seating мають і робочі, і переговорні моделі.</li>\n</ol>\n<p>MDT допоможе підібрати крісла під розмір переговорної, стиль інтер’єру та бюджет.</p>",
-                            "ru": "<h2>Как выбрать переговорные кресла</h2>\n<p>Переговорное кресло проводит с человеком меньше времени, чем рабочее, но должно выдерживать интенсивное использование и хорошо выглядеть. От выбора зависит, насколько удобно будет проводить встречи и как переговорную будут воспринимать гости.</p>\n<h3>Основание: поворотное или на ножках</h3>\n<p>Поворотное кресло на колесах позволяет легко развернуться к экрану или собеседнику и отодвинуться от стола — удобно для рабочих совещаний и презентаций. Кресла на ножках или полозьях стабильнее, визуально легче и лучше подходят для небольших переговорных и зон для неформальных встреч.</p>\n<h3>Чаша и обивка</h3>\n<p>Обитая монолитная чаша выглядит аккуратно со всех сторон — это важно, если стол стоит посреди комнаты. Ткань выбирают с учетом износостойкости и ухода, а цвет — под айдентику компании или интерьер.</p>\n<h3>Подлокотники</h3>\n<p>Кресла с подлокотниками комфортнее во время долгих встреч, без них — компактнее и легче задвигаются под стол. Проверьте высоту столешницы, чтобы подлокотники в нее не упирались.</p>\n<h3>Что учесть перед выбором</h3>\n<ol>\n<li><strong>Размер переговорной.</strong> На каждое место за столом закладывайте примерно 60–70 см ширины.</li>\n<li><strong>Продолжительность встреч.</strong> Для долгих совещаний — более мягкая посадка и подлокотники.</li>\n<li><strong>Напольное покрытие.</strong> Колеса или опоры подбирают под ковровую плитку, винил или паркет.</li>\n<li><strong>Единый стиль.</strong> Коллекции Bejot и LD Seating включают и рабочие, и переговорные модели.</li>\n</ol>\n<p>MDT поможет подобрать кресла под размер переговорной, стиль интерьера и бюджет.</p>",
-                            "en": "<h2>How to choose meeting room chairs</h2>\n<p>A meeting chair spends less time with each person than a task chair, but it has to withstand heavy use and look good. The right choice makes meetings more comfortable and shapes how guests perceive the room.</p>\n<h3>Base: swivel or legs</h3>\n<p>A swivel chair on castors makes it easy to turn to the screen or the speaker and push back from the table — ideal for working meetings and presentations. Chairs on legs or a sled base are more stable, look lighter and suit smaller meeting rooms and informal areas.</p>\n<h3>Shell and upholstery</h3>\n<p>A monolithic upholstered shell looks neat from every angle, which matters when the table stands in the middle of the room. Choose the fabric for durability and easy care, and the colour to match the company identity or interior.</p>\n<h3>Armrests</h3>\n<p>Chairs with armrests are more comfortable in long meetings; without them they are more compact and slide under the table more easily. Check the table height so the armrests don’t hit the top.</p>\n<h3>What to consider before you choose</h3>\n<ol>\n<li><strong>Room size.</strong> Allow roughly 60–70 cm of table width per seat.</li>\n<li><strong>Meeting length.</strong> For long meetings, choose softer seating and armrests.</li>\n<li><strong>The floor.</strong> Castors or feet are matched to carpet tiles, vinyl or parquet.</li>\n<li><strong>One style.</strong> Bejot and LD Seating collections include both task and meeting models.</li>\n</ol>\n<p>MDT helps you choose chairs to suit the room size, interior style and budget.</p>"
+                            "uk": "<h2>Як вибрати переговорні крісла</h2>\n<p>Переговорне крісло проводить з людиною менше часу, ніж робоче, але має витримувати інтенсивне використання й добре виглядати. Від вибору залежить, наскільки зручно буде проводити зустрічі та як переговорна сприйматиметься гостями.</p>\n<h3>Основа: поворотна чи на ніжках</h3>\n<p>Поворотне крісло на колесах дає змогу легко розвернутися до екрана чи співрозмовника й відсунутися від столу — зручно для робочих нарад і презентацій. Крісла на ніжках або полозах стабільніші, візуально легші й краще підходять для невеликих переговорних і зон для неформальних зустрічей.</p>\n<h3>Чаша й оббивка</h3>\n<p>Оббита монолітна чаша виглядає охайно з усіх боків — це важливо, якщо стіл стоїть посеред кімнати. Тканину обирають з урахуванням зносостійкості та догляду, а колір — під айдентику компанії чи інтер’єр.</p>\n<h3>Підлокітники</h3>\n<p>Крісла з підлокітниками комфортніші під час довгих зустрічей, без них — компактніші й легше засуваються під стіл. Перевірте висоту стільниці, щоб підлокітники не впиралися в неї.</p>\n<h3>Що врахувати перед вибором</h3>\n<ol>\n<li><strong>Розмір переговорної.</strong> На кожне місце за столом закладайте приблизно 60–70 см ширини.</li>\n<li><strong>Тривалість зустрічей.</strong> Для довгих нарад — м’якша посадка й підлокітники.</li>\n<li><strong>Покриття підлоги.</strong> Колеса чи опори підбирають під килимову плитку, вініл або паркет.</li>\n</ol>\n<p>MDT допоможе підібрати крісла під розмір переговорної, стиль інтер’єру та бюджет.</p>",
+                            "ru": "<h2>Как выбрать переговорные кресла</h2>\n<p>Переговорное кресло проводит с человеком меньше времени, чем рабочее, но должно выдерживать интенсивное использование и хорошо выглядеть. От выбора зависит, насколько удобно будет проводить встречи и как переговорную будут воспринимать гости.</p>\n<h3>Основание: поворотное или на ножках</h3>\n<p>Поворотное кресло на колесах позволяет легко развернуться к экрану или собеседнику и отодвинуться от стола — удобно для рабочих совещаний и презентаций. Кресла на ножках или полозьях стабильнее, визуально легче и лучше подходят для небольших переговорных и зон для неформальных встреч.</p>\n<h3>Чаша и обивка</h3>\n<p>Обитая монолитная чаша выглядит аккуратно со всех сторон — это важно, если стол стоит посреди комнаты. Ткань выбирают с учетом износостойкости и ухода, а цвет — под айдентику компании или интерьер.</p>\n<h3>Подлокотники</h3>\n<p>Кресла с подлокотниками комфортнее во время долгих встреч, без них — компактнее и легче задвигаются под стол. Проверьте высоту столешницы, чтобы подлокотники в нее не упирались.</p>\n<h3>Что учесть перед выбором</h3>\n<ol>\n<li><strong>Размер переговорной.</strong> На каждое место за столом закладывайте примерно 60–70 см ширины.</li>\n<li><strong>Продолжительность встреч.</strong> Для долгих совещаний — более мягкая посадка и подлокотники.</li>\n<li><strong>Напольное покрытие.</strong> Колеса или опоры подбирают под ковровую плитку, винил или паркет.</li>\n</ol>\n<p>MDT поможет подобрать кресла под размер переговорной, стиль интерьера и бюджет.</p>",
+                            "en": "<h2>How to choose meeting room chairs</h2>\n<p>A meeting chair spends less time with each person than a task chair, but it has to withstand heavy use and look good. The right choice makes meetings more comfortable and shapes how guests perceive the room.</p>\n<h3>Base: swivel or legs</h3>\n<p>A swivel chair on castors makes it easy to turn to the screen or the speaker and push back from the table — ideal for working meetings and presentations. Chairs on legs or a sled base are more stable, look lighter and suit smaller meeting rooms and informal areas.</p>\n<h3>Shell and upholstery</h3>\n<p>A monolithic upholstered shell looks neat from every angle, which matters when the table stands in the middle of the room. Choose the fabric for durability and easy care, and the colour to match the company identity or interior.</p>\n<h3>Armrests</h3>\n<p>Chairs with armrests are more comfortable in long meetings; without them they are more compact and slide under the table more easily. Check the table height so the armrests don’t hit the top.</p>\n<h3>What to consider before you choose</h3>\n<ol>\n<li><strong>Room size.</strong> Allow roughly 60–70 cm of table width per seat.</li>\n<li><strong>Meeting length.</strong> For long meetings, choose softer seating and armrests.</li>\n<li><strong>The floor.</strong> Castors or feet are matched to carpet tiles, vinyl or parquet.</li>\n</ol>\n<p>MDT helps you choose chairs to suit the room size, interior style and budget.</p>"
                         }
                     }
                 ],

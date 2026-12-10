@@ -31,9 +31,9 @@
                     "en": "Acoustic wall panels"
                 },
                 "lp__intro": {
-                    "uk": "Луна, гул розмов і «дзвінкі» переговорні — типові проблеми сучасних інтер’єрів зі склом, бетоном і твердими підлогами. <strong>Стінові акустичні панелі</strong> поглинають звук і скорочують час реверберації, тож у приміщенні стає <strong>тихіше, а мова — розбірливіша</strong>. Водночас вони працюють як декор: колір, фактура й форма перетворюють акустику на частину дизайну. MDT пропонує панелі <strong>OFFECCT, Slalom, Heradesign і Muratto</strong> — від м’яких текстильних модулів до панелей з деревної вовни та корку.",
-                    "ru": "Эхо, гул разговоров и «звонкие» переговорные — типичные проблемы современных интерьеров со стеклом, бетоном и твердыми полами. <strong>Стеновые акустические панели</strong> поглощают звук и сокращают время реверберации, поэтому в помещении становится <strong>тише, а речь — разборчивее</strong>. При этом они работают как декор: цвет, фактура и форма превращают акустику в часть дизайна. MDT предлагает панели <strong>OFFECCT, Slalom, Heradesign и Muratto</strong> — от мягких текстильных модулей до панелей из древесной шерсти и пробки.",
-                    "en": "Echo, the hum of conversation and “ringing” meeting rooms are typical of modern interiors full of glass, concrete and hard floors. <strong>Acoustic wall panels</strong> absorb sound and shorten reverberation time, so rooms become <strong>quieter and speech clearer</strong>. They also work as decor: colour, texture and shape turn acoustics into part of the design. MDT offers panels by <strong>OFFECCT, Slalom, Heradesign and Muratto</strong>, from soft textile modules to wood wool and cork."
+                    "uk": "Луна, гул розмов і «дзвінкі» переговорні — типові проблеми сучасних інтер’єрів зі склом, бетоном і твердими підлогами. <strong>Стінові акустичні панелі</strong> поглинають звук і скорочують час реверберації, тож у приміщенні стає <strong>тихіше, а мова — розбірливіша</strong>. Водночас вони працюють як декор: колір, фактура й форма перетворюють акустику на частину дизайну. MDT пропонує панелі <strong>європейських виробників</strong> — від м’яких текстильних модулів до панелей з деревної вовни та корку.",
+                    "ru": "Эхо, гул разговоров и «звонкие» переговорные — типичные проблемы современных интерьеров со стеклом, бетоном и твердыми полами. <strong>Стеновые акустические панели</strong> поглощают звук и сокращают время реверберации, поэтому в помещении становится <strong>тише, а речь — разборчивее</strong>. При этом они работают как декор: цвет, фактура и форма превращают акустику в часть дизайна. MDT предлагает панели <strong>европейских производителей</strong> — от мягких текстильных модулей до панелей из древесной шерсти и пробки.",
+                    "en": "Echo, the hum of conversation and “ringing” meeting rooms are typical of modern interiors full of glass, concrete and hard floors. <strong>Acoustic wall panels</strong> absorb sound and shorten reverberation time, so rooms become <strong>quieter and speech clearer</strong>. They also work as decor: colour, texture and shape turn acoustics into part of the design. MDT offers panels by <strong>European manufacturers</strong>, from soft textile modules to wood wool and cork."
                 },
                 "lp__products-title": {
                     "uk": "Колекції стінових панелей",
@@ -72,13 +72,13 @@
                     "@suppliers:bla-station"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
                     {
-                        "lp__proj-post": "@projects:it-ofis-limasol",
+                        "lp__proj-post": "@projects:ofis-pryvatnoyi-kompaniyi-4",
                         "lp__proj-city": {
                             "uk": "Лімасол",
                             "ru": "Лимасол",
@@ -95,9 +95,9 @@
                             "en": "Wall and acoustic panels (Zest)"
                         },
                         "lp__proj-area": {
-                            "uk": "2 100 м²",
-                            "ru": "2 100 м²",
-                            "en": "2,100 m²"
+                            "uk": "1 800 м²",
+                            "ru": "1 800 м²",
+                            "en": "1,800 m²"
                         }
                     },
                     {

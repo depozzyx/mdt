@@ -200,6 +200,11 @@
             "file": "p-isku-big-hug-2.jpg",
             "title": "ISKU Big Hug",
             "source": "https://isku.com/en/product/big-hugeasy-chair/"
+        },
+        "p-mdd-viga-3": {
+            "file": "p-mdd-viga-3.jpg",
+            "title": "MDD Viga",
+            "source": "https://mdd.eu/en/desks/viga-executive-desk-with-pedestal/"
         }
     },
     "defaults": {
@@ -261,7 +266,9 @@
                 "p__g": [
                     "@media:p-mdd-ogi-drive-1",
                     "@media:p-mdd-ogi-drive-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/desks/new-generation-ogi-drive-electric-height-adjustment/"
             }
         },
         {
@@ -306,7 +313,9 @@
                 "p__g": [
                     "@media:p-mdd-apex-1",
                     "@media:p-mdd-apex-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/seating/apex/"
             }
         },
         {
@@ -351,7 +360,9 @@
                 "p__g": [
                     "@media:p-mdd-grand-grace-1",
                     "@media:p-mdd-grand-grace-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/seating/grace-2-armchair-wooden-base/"
             }
         },
         {
@@ -360,7 +371,7 @@
                 "slug": "mdd-viga",
                 "title": "MDD Viga"
             },
-            "thumbnail": "@media:p-mdd-viga-1",
+            "thumbnail": "@media:p-mdd-viga-3",
             "acf": {
                 "p__descr": {
                     "uk": "Viga — стіл керівника з тумбою від Yonoh Studio, що поєднує стриманий стиль і функціональність. Колекція доповнюється шафою керівника, тож кабінет можна облаштувати в єдиному дизайні.",
@@ -406,9 +417,12 @@
                     }
                 ],
                 "p__g": [
+                    "@media:p-mdd-viga-3",
                     "@media:p-mdd-viga-1",
                     "@media:p-mdd-viga-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/desks/viga-executive-desk-with-pedestal/"
             }
         },
         {
@@ -453,7 +467,9 @@
                 "p__g": [
                     "@media:p-mdd-flaner-1",
                     "@media:p-mdd-flaner-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/outdoor/flaner-armchair/"
             }
         },
         {
@@ -479,13 +495,18 @@
                         "bl__item-type": "cl",
                         "bl__item-cl-list": [
                             "@product:mdd-ogi-drive",
+                            "@product:mdd-ogi-y-single",
                             "@product:mdd-apex",
                             "@product:mdd-grand-grace",
                             "@product:mdd-viga",
-                            "@product:mdd-flaner"
+                            "@product:mdd-flaner",
+                            "@product:mdd-baltic-2-classic",
+                            "@product:mdd-team-stool"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/"
             }
         },
         {
@@ -541,7 +562,9 @@
                 ],
                 "p__g": [
                     "@media:p-profim-accispro-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.profim.eu/products/accispro-150sfl-employee-chairs-chairs"
             }
         },
         {
@@ -597,7 +620,9 @@
                 ],
                 "p__g": [
                     "@media:p-profim-violle-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.profim.eu/products/violle-151sfl-unique-elegant-office-chair"
             }
         },
         {
@@ -653,7 +678,9 @@
                 ],
                 "p__g": [
                     "@media:p-profim-revo-t180-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.profim.eu/products/revo-t180-tables-design-famous-pearson-lloyd"
             }
         },
         {
@@ -709,7 +736,9 @@
                 ],
                 "p__g": [
                     "@media:p-profim-chic-lounge-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.profim.eu/products/chic-lounge-a20v3-soft-seating"
             }
         },
         {
@@ -737,10 +766,13 @@
                             "@product:profim-accispro",
                             "@product:profim-violle",
                             "@product:profim-revo-t180",
-                            "@product:profim-chic-lounge"
+                            "@product:profim-chic-lounge",
+                            "@product:profim-ellie-pro-10st"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.profim.eu/"
             }
         },
         {
@@ -797,7 +829,9 @@
                 "p__g": [
                     "@media:p-noti-topo-1",
                     "@media:p-noti-topo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/topo"
             }
         },
         {
@@ -854,7 +888,9 @@
                 "p__g": [
                     "@media:p-noti-serif-1",
                     "@media:p-noti-serif-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/serif"
             }
         },
         {
@@ -911,7 +947,9 @@
                 "p__g": [
                     "@media:p-noti-meno-1",
                     "@media:p-noti-meno-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/meno"
             }
         },
         {
@@ -938,10 +976,16 @@
                         "bl__item-cl-list": [
                             "@product:noti-topo",
                             "@product:noti-serif",
-                            "@product:noti-meno"
+                            "@product:noti-meno",
+                            "@product:noti-paxt",
+                            "@product:noti-eke",
+                            "@product:noti-daaz",
+                            "@product:noti-kap"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/"
             }
         },
         {
@@ -998,7 +1042,9 @@
                 "p__g": [
                     "@media:p-vondom-africa-1",
                     "@media:p-vondom-africa-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.vondom.com/collections/africa/"
             }
         },
         {
@@ -1055,7 +1101,9 @@
                 "p__g": [
                     "@media:p-vondom-milos-1",
                     "@media:p-vondom-milos-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.vondom.com/collections/milos/"
             }
         },
         {
@@ -1084,7 +1132,9 @@
                             "@product:vondom-milos"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.vondom.com/"
             }
         },
         {
@@ -1153,7 +1203,9 @@
                 "p__g": [
                     "@media:p-isku-myflow-office-table-1",
                     "@media:p-isku-myflow-office-table-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://isku.com/en/product/myflow-office-tableheight-adjustable-table/"
             }
         },
         {
@@ -1210,7 +1262,9 @@
                 "p__g": [
                     "@media:p-isku-myflow-chair-1",
                     "@media:p-isku-myflow-chair-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://isku.com/en/product/myflow-chairuniversal-chair-with-cross-base-and-castors/"
             }
         },
         {
@@ -1279,7 +1333,9 @@
                 "p__g": [
                     "@media:p-isku-big-hug-1",
                     "@media:p-isku-big-hug-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://isku.com/en/product/big-hugeasy-chair/"
             }
         },
         {
@@ -1309,7 +1365,9 @@
                             "@product:isku-big-hug"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://isku.com/"
             }
         }
     ]

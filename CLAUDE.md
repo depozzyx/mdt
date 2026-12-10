@@ -147,10 +147,19 @@ Beyond filling fields, a spec can also:
   Framery, Silen, and the 34 factories from the client's «Фабрики MDT» table in `brands-a…d.json`) and
   Omni Space / Zest projects are created this way; `"defaults"` holds per-type ACF values
   (product payment/delivery blocks).
+- **Page body** — `"content"` writes `post_content` (HTML) per language; `privacy-policy.json` uses it
+  for the privacy policy (page 6516, the footer link, formerly the «Term of use» placeholder).
 - **Hidden content** — content the client asked to take off the site (Götessons, and four brands'
   acoustic booths) was cut from the specs into `tools/content/hidden/`, which the tool doesn't read;
   its `README.md` says what's there and how to restore it. The tool never unpublishes, so cutting a
   post from a spec also means drafting it locally.
+- **Pages without their own URL** — the 148 products and 38 suppliers added in 2026 carry
+  `ext__on` / `ext__url` (ACF group `mdt_external_field_group()` in `functions.php`, set per entry
+  in the specs). They stay in every listing, but `post_type_link` points their links at the
+  manufacturer's site (new tab), their own URL 302s there with `X-Robots-Tag: noindex`, and they're
+  out of the Rank Math sitemap. Untick the flag (or drop the two keys from the spec) to give a page
+  back. The link swap only starts at `template_redirect`: WPML compares the request against
+  `get_permalink()` while parsing the query and 301s to `/wp-admin/` if it sees an external URL.
 - When a repeater (`bl__list`, `lp__tiles`, …) changes, its old row meta is deleted before writing,
   otherwise a row that changes layout keeps stale sub-fields and the tool never converges.
 

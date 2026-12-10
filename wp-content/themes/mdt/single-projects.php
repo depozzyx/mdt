@@ -152,6 +152,25 @@
           </div>
     <?php endif; ?>
 
+    <?php if(get_sub_field('bl__item-type') === 'collage' && ($images = get_sub_field('bl__item-sl'))): ?>
+          <?php $collage = isset($collage) ? $collage + 1 : 1; ?>
+          <div class="post__box">
+              <div class="container">
+                  <div class="media__collage wow fadeInUpDes" data-wow-delay="0.1s">
+                    <?php foreach( mdt_collage_columns( $images ) as $column ): ?>
+                      <div class="media__collage-col" style="width: <?php echo esc_attr($column['width']); ?>">
+                        <?php foreach( $column['images'] as $image ): $src = $image['src']; ?>
+                            <a class="media__collage-item" href="<?php echo esc_url($src[0]); ?>" data-fancybox="collage-<?php echo $collage; ?>">
+                                <img src="<?php echo esc_url($src[0]); ?>" width="<?php echo (int) $src[1]; ?>" height="<?php echo (int) $src[2]; ?>" alt="<?php echo esc_attr($image['alt']); ?>" loading="lazy">
+                            </a>
+                        <?php endforeach; ?>
+                      </div>
+                    <?php endforeach; ?>
+                  </div>
+              </div>
+          </div>
+    <?php endif; ?>
+
     <?php if(get_sub_field('bl__item-type') === 'g2'): ?>
 
           <div class="post__box">

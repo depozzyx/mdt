@@ -261,13 +261,13 @@
                     "@suppliers:bla-station"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
                     {
-                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-mediakompaniyi",
+                        "lp__proj-post": "@projects:ofis-produktovoyi-kompaniyi",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -290,7 +290,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-danone",
+                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-kompaniyi-danone",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -313,7 +313,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:it-ofis-limasol",
+                        "lp__proj-post": "@projects:ofis-pryvatnoyi-kompaniyi-4",
                         "lp__proj-city": {
                             "uk": "Лімасол",
                             "ru": "Лимасол",
@@ -330,9 +330,9 @@
                             "en": "Made-to-order furniture (Zest)"
                         },
                         "lp__proj-area": {
-                            "uk": "2 100 м²",
-                            "ru": "2 100 м²",
-                            "en": "2,100 m²"
+                            "uk": "1 800 м²",
+                            "ru": "1 800 м²",
+                            "en": "1,800 m²"
                         }
                     },
                     {
@@ -422,9 +422,9 @@
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<h2>Комплектація офісу меблями від MDT</h2>\n<p>Ми комплектуємо офіси, громадські та комерційні простори під ключ — від планування й підбору моделей до доставки та монтажу. Разом з компаніями групи MDT — <strong>Omni Space</strong> (комплектація фабричними меблями) і <strong>Zest</strong> (виготовлення меблів на замовлення) — ми реалізували проєкти в Києві та Лімасолі площею до 2 100 м².</p>\n<h3>Як ми працюємо</h3>\n<ol>\n<li><strong>Бриф і планування</strong> — кількість співробітників, сценарії роботи, зони та стиль простору.</li>\n<li><strong>Підбір рішень</strong> — фабричні меблі європейських та українських брендів, які ми представляємо, і меблі за індивідуальним проєктом.</li>\n<li><strong>Зразки та специфікація</strong> — тканини, кольори каркасів, оздоблення стільниць.</li>\n<li><strong>Логістика, доставка й монтаж</strong> — координуємо всіх постачальників і здаємо простір у погоджені терміни.</li>\n</ol>\n<h3>Меблі, акустика й підлога — разом</h3>\n<p>Меблі працюють у парі з акустикою та покриттям для підлоги. Тому ми підбираємо їх комплексно: крісла з опорами під конкретне покриття, акустичні кабінки й панелі для open space, зносостійку підлогу для кухонь і кафе-зон.</p>",
-                            "ru": "<h2>Комплектация офиса мебелью от MDT</h2>\n<p>Мы комплектуем офисы, общественные и коммерческие пространства под ключ — от планирования и подбора моделей до доставки и монтажа. Вместе с компаниями группы MDT — <strong>Omni Space</strong> (комплектация фабричной мебелью) и <strong>Zest</strong> (изготовление мебели на заказ) — мы реализовали проекты в Киеве и Лимасоле площадью до 2 100 м².</p>\n<h3>Как мы работаем</h3>\n<ol>\n<li><strong>Бриф и планирование</strong> — количество сотрудников, сценарии работы, зоны и стиль пространства.</li>\n<li><strong>Подбор решений</strong> — фабричная мебель европейских и украинских брендов, которые мы представляем, и мебель по индивидуальному проекту.</li>\n<li><strong>Образцы и спецификация</strong> — ткани, цвета каркасов, отделка столешниц.</li>\n<li><strong>Логистика, доставка и монтаж</strong> — координируем всех поставщиков и сдаем пространство в согласованные сроки.</li>\n</ol>\n<h3>Мебель, акустика и пол — вместе</h3>\n<p>Мебель работает в паре с акустикой и напольным покрытием. Поэтому мы подбираем их комплексно: кресла с опорами под конкретное покрытие, акустические кабинки и панели для open space, износостойкий пол для кухонь и кафе-зон.</p>",
-                            "en": "<h2>Office furnishing by MDT</h2>\n<p>We furnish offices, public and commercial spaces turnkey — from planning and product selection to delivery and installation. Together with MDT group companies <strong>Omni Space</strong> (factory furniture) and <strong>Zest</strong> (made-to-order furniture), we have delivered projects in Kyiv and Limassol of up to 2,100 m².</p>\n<h3>How we work</h3>\n<ol>\n<li><strong>Brief and planning</strong> — headcount, ways of working, zones and the style of the space.</li>\n<li><strong>Selection</strong> — factory furniture from the European and Ukrainian brands we represent, and pieces made to your design.</li>\n<li><strong>Samples and specification</strong> — fabrics, frame colours, tabletop finishes.</li>\n<li><strong>Logistics, delivery and installation</strong> — we coordinate every supplier and hand over the space on the agreed date.</li>\n</ol>\n<h3>Furniture, acoustics and flooring together</h3>\n<p>Furniture works hand in hand with acoustics and flooring, so we choose them together: chairs with feet suited to the floor, acoustic booths and panels for open space, hard-wearing floors for kitchens and café areas.</p>"
+                            "uk": "<h2>Комплектація офісу меблями від MDT</h2>\n<p>Ми комплектуємо офіси, громадські та комерційні простори під ключ — від планування й підбору моделей до доставки та монтажу. Разом з компаніями групи MDT — <strong>Omni Space</strong> (комплектація фабричними меблями) і <strong>Zest</strong> (виготовлення меблів на замовлення) — ми реалізували проєкти в Києві та Лімасолі площею до 1 870 м².</p>\n<h3>Як ми працюємо</h3>\n<ol>\n<li><strong>Бриф і планування</strong> — кількість співробітників, сценарії роботи, зони та стиль простору.</li>\n<li><strong>Підбір рішень</strong> — фабричні меблі європейських та українських брендів, які ми представляємо, і меблі за індивідуальним проєктом.</li>\n<li><strong>Зразки та специфікація</strong> — тканини, кольори каркасів, оздоблення стільниць.</li>\n<li><strong>Логістика, доставка й монтаж</strong> — координуємо всіх постачальників і здаємо простір у погоджені терміни.</li>\n</ol>\n<h3>Меблі, акустика й підлога — разом</h3>\n<p>Меблі працюють у парі з акустикою та покриттям для підлоги. Тому ми підбираємо їх комплексно: крісла з опорами під конкретне покриття, акустичні кабінки й панелі для open space, зносостійку підлогу для кухонь і кафе-зон.</p>",
+                            "ru": "<h2>Комплектация офиса мебелью от MDT</h2>\n<p>Мы комплектуем офисы, общественные и коммерческие пространства под ключ — от планирования и подбора моделей до доставки и монтажа. Вместе с компаниями группы MDT — <strong>Omni Space</strong> (комплектация фабричной мебелью) и <strong>Zest</strong> (изготовление мебели на заказ) — мы реализовали проекты в Киеве и Лимасоле площадью до 1 870 м².</p>\n<h3>Как мы работаем</h3>\n<ol>\n<li><strong>Бриф и планирование</strong> — количество сотрудников, сценарии работы, зоны и стиль пространства.</li>\n<li><strong>Подбор решений</strong> — фабричная мебель европейских и украинских брендов, которые мы представляем, и мебель по индивидуальному проекту.</li>\n<li><strong>Образцы и спецификация</strong> — ткани, цвета каркасов, отделка столешниц.</li>\n<li><strong>Логистика, доставка и монтаж</strong> — координируем всех поставщиков и сдаем пространство в согласованные сроки.</li>\n</ol>\n<h3>Мебель, акустика и пол — вместе</h3>\n<p>Мебель работает в паре с акустикой и напольным покрытием. Поэтому мы подбираем их комплексно: кресла с опорами под конкретное покрытие, акустические кабинки и панели для open space, износостойкий пол для кухонь и кафе-зон.</p>",
+                            "en": "<h2>Office furnishing by MDT</h2>\n<p>We furnish offices, public and commercial spaces turnkey — from planning and product selection to delivery and installation. Together with MDT group companies <strong>Omni Space</strong> (factory furniture) and <strong>Zest</strong> (made-to-order furniture), we have delivered projects in Kyiv and Limassol of up to 1,870 m².</p>\n<h3>How we work</h3>\n<ol>\n<li><strong>Brief and planning</strong> — headcount, ways of working, zones and the style of the space.</li>\n<li><strong>Selection</strong> — factory furniture from the European and Ukrainian brands we represent, and pieces made to your design.</li>\n<li><strong>Samples and specification</strong> — fabrics, frame colours, tabletop finishes.</li>\n<li><strong>Logistics, delivery and installation</strong> — we coordinate every supplier and hand over the space on the agreed date.</li>\n</ol>\n<h3>Furniture, acoustics and flooring together</h3>\n<p>Furniture works hand in hand with acoustics and flooring, so we choose them together: chairs with feet suited to the floor, acoustic booths and panels for open space, hard-wearing floors for kitchens and café areas.</p>"
                         }
                     }
                 ],

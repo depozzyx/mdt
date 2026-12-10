@@ -1,7 +1,8 @@
 {
     "_readme": [
         "Page «Робочі крісла» (/category/mebli/robochi-krisla/) and its products. uk written from manufacturer data; ru and en are translations.",
-        "Products and photos: bejot.eu and ldseating.com (source per image under \"media\"). Page photo and projects: see mebli-common.json."
+        "Products and photos: bejot.eu and ldseating.com (source per image under \"media\"). Page photo and projects: see mebli-common.json.",
+        "2026-11-23: the client set the page's product list to the 8 chairs in lp__products and supplied their main photos (screenshots of the manufacturer pages; Diemme Jul is the manufacturer's own photo because the screenshot was blurry). Portrait photos are widened to 1.2:1 by extending the background at the sides, so the 610×508 card crop shows the whole chair. The older chairs stay on their brand pages."
     ],
     "media": {
         "p-bejot-eight-1": {
@@ -73,6 +74,46 @@
             "file": "p-ld-arcus-4.jpg",
             "title": "LD Seating Arcus",
             "source": "https://www.ldseating.com/en/arcus"
+        },
+        "p-bejot-belt-1": {
+            "file": "p-bejot-belt-1.jpg",
+            "title": "Bejot Belt BE 103",
+            "source": "https://www.bejot.eu/en/product/belt-swivel-chairs/model/be-103-black"
+        },
+        "p-ld-look-271-1": {
+            "file": "p-ld-look-271-1.jpg",
+            "title": "LD Seating Look 271",
+            "source": "https://ldseating.com/en/look/271"
+        },
+        "p-diemme-ace-1": {
+            "file": "p-diemme-ace-1.jpg",
+            "title": "Diemme Ace",
+            "source": "https://www.diemmeoffice.com/en/collections/ace/"
+        },
+        "p-diemme-liberty-1": {
+            "file": "p-diemme-liberty-1.jpg",
+            "title": "Diemme Liberty",
+            "source": "https://www.diemmeoffice.com/en/collections/liberty/"
+        },
+        "p-okamura-sylphy-1": {
+            "file": "p-okamura-sylphy-1.jpg",
+            "title": "Okamura Sylphy",
+            "source": "https://www.okamura.com/products/sylphy/"
+        },
+        "p-bralco-my-belle-1": {
+            "file": "p-bralco-my-belle-1.jpg",
+            "title": "Bralco My Belle",
+            "source": "https://www.bralco.it/en/products/my-belle-chair/"
+        },
+        "p-diemme-jul-1": {
+            "file": "p-diemme-jul-1.jpg",
+            "title": "Diemme Jul",
+            "source": "https://www.diemmeoffice.com/en/collections/jul/"
+        },
+        "p-ld-melody-office-1": {
+            "file": "p-ld-melody-office-1.jpg",
+            "title": "LD Seating Melody Office 781",
+            "source": "https://ldseating.com/en/melody-office/781-sys"
         }
     },
     "defaults": {
@@ -211,7 +252,9 @@
                 "p__g": [
                     "@media:p-bejot-eight-1",
                     "@media:p-bejot-eight-3"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/eight-ergonomic-swivel-chairs/model/et-103b"
             },
             "meta": {
                 "rank_math_description": {
@@ -328,7 +371,9 @@
                 "p__g": [
                     "@media:p-bejot-mate-1",
                     "@media:p-bejot-mate-5"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/mate-swivel-armchair/model/mt-103"
             },
             "meta": {
                 "rank_math_description": {
@@ -421,7 +466,9 @@
                 "p__g": [
                     "@media:p-ld-lyra-4",
                     "@media:p-ld-lyra-3"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ldseating.com/en/lyra-air"
             },
             "meta": {
                 "rank_math_description": {
@@ -498,7 +545,9 @@
                 "p__g": [
                     "@media:p-ld-arcus-6",
                     "@media:p-ld-arcus-5"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ldseating.com/en/arcus"
             },
             "meta": {
                 "rank_math_description": {
@@ -506,6 +555,382 @@
                     "ru": "Рабочее кресло LD Seating Arcus по дизайну Martin Ballendat: анатомическая спинка и регулируемая поясничная поддержка. Поставка от MDT.",
                     "en": "LD Seating Arcus task chair designed by Martin Ballendat, with an anatomical backrest and adjustable lumbar support. Supplied by MDT."
                 }
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bejot-belt-be-103",
+                "title": "Bejot Belt BE 103"
+            },
+            "thumbnail": "@media:p-bejot-belt-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Belt — колекція робочих крісел, що поєднує технологічність, дизайн і функціональність. Спинка з дихаючої сітки Rhythm підлаштовується під тіло й добре вентилюється, а подушка сидіння з повітряним наповненням рухається разом із тим, хто сидить, і знімає точки тиску. Регульований за висотою поперековий упор, регулювання глибини сидіння та підлокітники з регулюванням висоти й ширини.",
+                    "ru": "Belt — коллекция рабочих кресел, сочетающая технологичность, дизайн и функциональность. Спинка из дышащей сетки Rhythm подстраивается под тело и хорошо вентилируется, а подушка сиденья с воздушным наполнением двигается вместе с сидящим и снимает точки давления. Регулируемый по высоте поясничный упор, регулировка глубины сиденья и подлокотники с регулировкой высоты и ширины.",
+                    "en": "Belt is a task chair collection that brings together technology, design and function. The breathable Rhythm mesh back adapts to the body and stays well ventilated, while the air-filled seat cushion moves with the sitter to remove pressure points. Height-adjustable lumbar support, seat depth adjustment, and armrests that adjust in height and width."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bejot (Польща)",
+                            "ru": "Bejot (Польша)",
+                            "en": "Bejot (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робоче крісло",
+                            "ru": "Рабочее кресло",
+                            "en": "Task chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bejot-belt-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/belt-swivel-chairs/model/be-103-black"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-look-271",
+                "title": "LD Seating Look 271"
+            },
+            "thumbnail": "@media:p-ld-look-271-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Look — серія офісних крісел з елегантним вигином спинки та регулюванням жорсткості спинки під вагу користувача. Модель 271 має сітчасту спинку, м’яке сидіння, регульований за висотою поперековий упор і підголівник. Синхронний механізм SYS з боковим регулюванням натягу спинки фіксується в 5 положеннях.",
+                    "ru": "Look — серия офисных кресел с элегантным изгибом спинки и регулировкой жёсткости спинки под вес пользователя. Модель 271 имеет сетчатую спинку, мягкое сиденье, регулируемый по высоте поясничный упор и подголовник. Синхронный механизм SYS с боковой регулировкой натяжения спинки фиксируется в 5 положениях.",
+                    "en": "Look is a series of office chairs with an elegantly curved back whose tension adjusts to the user’s weight. Model 271 has a mesh back, a padded seat, height-adjustable lumbar support and a headrest. The SYS synchronous mechanism, with side backrest-tension adjustment, locks in 5 positions."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робоче крісло",
+                            "ru": "Рабочее кресло",
+                            "en": "Task chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-look-271-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/look/271"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "diemme-ace",
+                "title": "Diemme Ace"
+            },
+            "thumbnail": "@media:p-diemme-ace-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Ace — легке й зручне робоче крісло, головна особливість якого — форма спинки: чисті лінії приховують ергономічні функції. Сітчаста спинка, регульовані підлокітники й синхронний механізм роблять його гнучким рішенням для сучасного офісу.",
+                    "ru": "Ace — лёгкое и удобное рабочее кресло, главная особенность которого — форма спинки: чистые линии скрывают эргономичные функции. Сетчатая спинка, регулируемые подлокотники и синхронный механизм делают его гибким решением для современного офиса.",
+                    "en": "Ace is a light, comfortable task chair whose standout feature is its backrest: clean lines that conceal the ergonomic functions. A mesh back, adjustable armrests and a synchronous mechanism make it an adaptable choice for today’s office."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Diemme (Італія)",
+                            "ru": "Diemme (Италия)",
+                            "en": "Diemme (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робоче крісло",
+                            "ru": "Рабочее кресло",
+                            "en": "Task chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-diemme-ace-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/ace/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "diemme-liberty",
+                "title": "Diemme Liberty"
+            },
+            "thumbnail": "@media:p-diemme-liberty-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Liberty — родина крісел мінімалістичного дизайну з сучасними легкими лініями та плавними вигинами сидіння. Механізм balance swing і сітка, що не деформується, роблять крісло придатним для тривалого сидіння в будь-якому робочому просторі.",
+                    "ru": "Liberty — семейство кресел минималистичного дизайна с современными лёгкими линиями и плавными изгибами сиденья. Механизм balance swing и недеформируемая сетка делают кресло подходящим для длительного сидения в любом рабочем пространстве.",
+                    "en": "Liberty is a family of minimalist chairs with modern, light lines and sinuous seat curves. Its balance swing mechanism and non-deformable mesh make it suitable for long hours of sitting in any workspace."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Diemme (Італія)",
+                            "ru": "Diemme (Италия)",
+                            "en": "Diemme (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робоче крісло",
+                            "ru": "Рабочее кресло",
+                            "en": "Task chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-diemme-liberty-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/liberty/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "okamura-sylphy",
+                "title": "Okamura Sylphy"
+            },
+            "thumbnail": "@media:p-okamura-sylphy-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Sylphy — робоче крісло, спинка якого підлаштовується під ширшу чи вужчу статуру: важелі з боків спинки змінюють її вигин, роблячи посадку щільнішою або вільнішою. Дві рами підтримують спину — зовнішня міцно тримає, внутрішня м’яко облягає. Сидіння й спинка нахиляються вперед для роботи за комп’ютером, а подушка з трьома рівнями м’якості зберігає комфорт. Ідеальне, коли одне крісло мають використовувати різні люди.",
+                    "ru": "Sylphy — рабочее кресло, спинка которого подстраивается под более широкое или узкое телосложение: рычаги по бокам спинки меняют её изгиб, делая посадку плотнее или свободнее. Две рамы поддерживают спину — внешняя надёжно держит, внутренняя мягко облегает. Сиденье и спинка наклоняются вперёд для работы за компьютером, а подушка с тремя уровнями мягкости сохраняет комфорт. Идеально, когда одно кресло используют разные люди.",
+                    "en": "Sylphy is a task chair whose back adapts to broader or narrower builds: levers on the sides of the backrest change its curve for a firmer or more relaxed fit. Two frames support the back, the outer one holding it firmly and the inner one giving a soft fit. Seat and back tilt forward for computer work, and a cushion with three levels of softness keeps you comfortable. Ideal when many different people use the same chair."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Okamura (Японія)",
+                            "ru": "Okamura (Япония)",
+                            "en": "Okamura (Japan)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робоче крісло",
+                            "ru": "Рабочее кресло",
+                            "en": "Task chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-okamura-sylphy-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.okamura.com/products/sylphy/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bralco-my-belle",
+                "title": "Bralco My Belle"
+            },
+            "thumbnail": "@media:p-bralco-my-belle-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "My Belle — крісло керівника з плавними, виразними лініями, що втілюють фірмовий стиль родини крісел Bralco. Сучасне, з високою спинкою та широкою палітрою оббивки, воно додає кабінету характеру.",
+                    "ru": "My Belle — кресло руководителя с плавными, выразительными линиями, воплощающими фирменный стиль семейства кресел Bralco. Современное, с высокой спинкой и широкой палитрой обивки, оно добавляет кабинету характера.",
+                    "en": "My Belle is an executive chair whose sinuous, attractive lines embody the signature style of Bralco’s executive seating family. Modern, high-backed and available in a wide range of upholstery colours, it gives an office character."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bralco (Італія)",
+                            "ru": "Bralco (Италия)",
+                            "en": "Bralco (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Крісло керівника",
+                            "ru": "Кресло руководителя",
+                            "en": "Executive chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bralco-my-belle-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/products/my-belle-chair/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "diemme-jul",
+                "title": "Diemme Jul"
+            },
+            "thumbnail": "@media:p-diemme-jul-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Jul — крісло керівника за дизайном Ніколи Какко (Nicola Cacco), що вносить у кабінет авангардну сучасність і вишуканість. Висока спинка, шкіряна оббивка й полірована алюмінієва основа з підлокітниками.",
+                    "ru": "Jul — кресло руководителя по дизайну Николы Какко (Nicola Cacco), которое привносит в кабинет авангардную современность и изысканность. Высокая спинка, кожаная обивка и полированное алюминиевое основание с подлокотниками.",
+                    "en": "Jul is an executive chair designed by Nicola Cacco that brings avant-garde modernity and sophistication to managerial settings. A high back, leather upholstery and a polished aluminium base and armrests."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Diemme (Італія)",
+                            "ru": "Diemme (Италия)",
+                            "en": "Diemme (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Крісло керівника",
+                            "ru": "Кресло руководителя",
+                            "en": "Executive chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Nicola Cacco"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-diemme-jul-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/jul/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-melody-office-781",
+                "title": "LD Seating Melody Office 781"
+            },
+            "thumbnail": "@media:p-ld-melody-office-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Melody Office — елегантні офісні крісла вишуканих форм, розраховані на сидіння впродовж усього робочого дня. Модель 781-SYS має середню спинку з пінополіуретану, м’яке сидіння та регулювання висоти, а синхронний механізм SYS з регулюванням натягу спинки фіксується в 5 положеннях.",
+                    "ru": "Melody Office — элегантные офисные кресла изысканных форм, рассчитанные на сидение в течение всего рабочего дня. Модель 781-SYS имеет среднюю спинку из пенополиуретана, мягкое сиденье и регулировку высоты, а синхронный механизм SYS с регулировкой натяжения спинки фиксируется в 5 положениях.",
+                    "en": "Melody Office chairs are elegant, sophisticated pieces made for all-day sitting. Model 781-SYS has a medium polyurethane-foam back, an upholstered seat and height adjustment, and its SYS synchronous mechanism with backrest-tension adjustment locks in 5 positions."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робоче крісло",
+                            "ru": "Рабочее кресло",
+                            "en": "Task chair"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-melody-office-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/melody-office/781-sys"
             }
         },
         {
@@ -535,9 +960,9 @@
                     "en": "Office task chairs"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Робоче крісло</strong> — це те, на чому людина проводить більшу частину робочого дня. Правильно підібране крісло підтримує природну поставу, зменшує навантаження на спину й шию та допомагає довше зберігати концентрацію. MDT пропонує <strong>ергономічні робочі крісла європейських фабрик Bejot і LD Seating</strong> для офісів, коворкінгів і домашніх кабінетів та допомагає підібрати модель, механізм і оббивку під завдання проєкту.",
-                    "ru": "<strong>Рабочее кресло</strong> — это то, на чем человек проводит большую часть рабочего дня. Правильно подобранное кресло поддерживает естественную осанку, уменьшает нагрузку на спину и шею и помогает дольше сохранять концентрацию. MDT предлагает <strong>эргономичные рабочие кресла европейских фабрик Bejot и LD Seating</strong> для офисов, коворкингов и домашних кабинетов и помогает подобрать модель, механизм и обивку под задачи проекта.",
-                    "en": "People spend most of their working day in a <strong>task chair</strong>. The right one supports a natural posture, reduces strain on the back and neck and helps you stay focused for longer. MDT offers <strong>ergonomic task chairs from European manufacturers Bejot and LD Seating</strong> for offices, co-working spaces and home offices, and helps you choose the model, mechanism and upholstery to suit your project."
+                    "uk": "<strong>Робоче крісло</strong> — це те, на чому людина проводить більшу частину робочого дня. Правильно підібране крісло підтримує природну поставу, зменшує навантаження на спину й шию та допомагає довше зберігати концентрацію. MDT пропонує <strong>ергономічні робочі крісла європейських фабрик</strong> для офісів, коворкінгів і домашніх кабінетів та допомагає підібрати модель, механізм і оббивку під завдання проєкту.",
+                    "ru": "<strong>Рабочее кресло</strong> — это то, на чем человек проводит большую часть рабочего дня. Правильно подобранное кресло поддерживает естественную осанку, уменьшает нагрузку на спину и шею и помогает дольше сохранять концентрацию. MDT предлагает <strong>эргономичные рабочие кресла европейских фабрик</strong> для офисов, коворкингов и домашних кабинетов и помогает подобрать модель, механизм и обивку под задачи проекта.",
+                    "en": "People spend most of their working day in a <strong>task chair</strong>. The right one supports a natural posture, reduces strain on the back and neck and helps you stay focused for longer. MDT offers <strong>ergonomic task chairs from European manufacturers</strong> for offices, co-working spaces and home offices, and helps you choose the model, mechanism and upholstery to suit your project."
                 },
                 "lp__products-title": {
                     "uk": "Моделі робочих крісел",
@@ -545,22 +970,14 @@
                     "en": "Task chair models"
                 },
                 "lp__products": [
-                    "@product:bejot-eight-et-103b",
-                    "@product:bejot-mate-mt-103",
-                    "@product:ld-seating-lyra-air",
-                    "@product:ld-seating-arcus",
-                    "@product:mdd-apex",
-                    "@product:profim-accispro",
-                    "@product:profim-violle",
-                    "@product:isku-myflow-chair",
-                    "@product:diemme-skin",
-                    "@product:diemme-velvet",
-                    "@product:midj-cover-1",
-                    "@product:okamura-contessa-ii",
-                    "@product:okamura-finora",
-                    "@product:bralco-feel",
-                    "@product:arper-catifa-53",
-                    "@product:sancal-collar"
+                    "@product:bejot-belt-be-103",
+                    "@product:ld-seating-look-271",
+                    "@product:diemme-ace",
+                    "@product:diemme-liberty",
+                    "@product:okamura-sylphy",
+                    "@product:bralco-my-belle",
+                    "@product:diemme-jul",
+                    "@product:ld-seating-melody-office-781"
                 ],
                 "lp__brands-title": {
                     "uk": "Бренди",
@@ -583,8 +1000,8 @@
                     "@suppliers:sancal"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
@@ -607,7 +1024,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-mediakompaniyi",
+                        "lp__proj-post": "@projects:ofis-produktovoyi-kompaniyi",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -630,7 +1047,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-danone",
+                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-kompaniyi-danone",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",

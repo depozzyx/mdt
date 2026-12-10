@@ -331,7 +331,7 @@
             </div>
             <?php /*AWEB #254727 START*/ ?>
             <div class="lang__list">
-                <span style="color:#f0f0f0"><ul><li><a href="tel:+38(050) 396 38 48">+38(050) 396 38 48</a></li> <li><a href="tel:+38(044) 388 37 00">+38(044) 388 37 00</a></li></ul></span>
+                <span style="color:#f0f0f0"><ul><li><a href="tel:<?php echo formatPhone(get_field('ct__ph-1', 79)) ?>"><?php the_field('ct__ph-1', 79) ?></a></li> <li><a href="tel:<?php echo formatPhone(get_field('ct__ph-2', 79)) ?>"><?php the_field('ct__ph-2', 79) ?></a></li></ul></span>
             </div>
             <?php /*AWEB #254727 END*/ ?>
             <div class="lang__list">

@@ -49,6 +49,7 @@
                     </p>
                     <p>
                         <a href="tel:<?php echo formatPhone(get_field('ct__ph-2', 79)) ?>"><?php the_field('ct__ph-2', 79) ?></a>
+                        <?php $ph_label = get_field('ct__ph-2-label', lang_page_original_id(79)); if($ph_label): ?><br><?php echo esc_html($ph_label); ?><?php endif; ?>
                     </p>
                 </div>
             </div>
@@ -116,7 +117,7 @@
                 </div>
                 <div class="footer__col footer__col-3">
                     <div class="made">
-                        Developed by <a target="_blank" href="https://lvl1dev.com/">LVL1DEV</a>
+                        Developed by <a target="_blank" rel="noopener" href="https://lvl1dev.com/"><img class="made__logo skip-lazy" src="<?php echo get_template_directory_uri(); ?>/assets/static/img/lvl1dev-logo-light.svg" width="104" height="26" alt=""><span class="made__name">LVL1DEV</span></a>
                     </div>
                 </div>
             </div>

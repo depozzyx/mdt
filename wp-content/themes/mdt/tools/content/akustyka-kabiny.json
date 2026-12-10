@@ -203,7 +203,9 @@
                 "p__g": [
                     "@media:p-framery-one-compact-1",
                     "@media:p-framery-one-compact-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.framery.com/en/products/framery-one-compact"
             }
         },
         {
@@ -301,7 +303,9 @@
                 "p__g": [
                     "@media:p-framery-four-1",
                     "@media:p-framery-four-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.framery.com/en/products/framery-four"
             }
         },
         {
@@ -399,7 +403,9 @@
                 "p__g": [
                     "@media:p-silen-chatbox-single-3",
                     "@media:p-silen-chatbox-single-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://silen.com/en/products/chatbox/single"
             }
         },
         {
@@ -497,7 +503,9 @@
                 "p__g": [
                     "@media:p-silen-space-meet-1",
                     "@media:p-silen-space-meet-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://silen.com/en/products/space-gen-2/space-meet"
             }
         },
         {
@@ -583,7 +591,9 @@
                 "p__g": [
                     "@media:p-bejot-flathouse-1",
                     "@media:p-bejot-flathouse-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/flathouse-acoustic-booths-for-1-person/model/fh-1t-g2"
             }
         },
         {
@@ -669,7 +679,9 @@
                 "p__g": [
                     "@media:p-bejot-treehouse-1",
                     "@media:p-bejot-treehouse-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/treehouse-4-person-acoustic-booths/model/th-4-g2"
             }
         },
         {
@@ -698,7 +710,9 @@
                             "@product:framery-four"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.framery.com/"
             }
         },
         {
@@ -727,7 +741,9 @@
                             "@product:silen-space-meet"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://silen.com/"
             }
         },
         {
@@ -757,9 +773,9 @@
                     "en": "Acoustic booths for the office"
                 },
                 "lp__intro": {
-                    "uk": "<p class=\"lp__slogan\">Тиша, яка змінює продуктивність.</p>\n\nВ open space дзвінки й відеозустрічі заважають колегам, а переговорних завжди бракує. <strong>Акустичні кабінки</strong> вирішують обидві проблеми: це <strong>звукоізольовані простори на 1–6 осіб</strong> з вентиляцією, світлом і живленням, які встановлюються за кілька годин без будівельних робіт і переїжджають разом з офісом.\n\nМДТ пропонує <strong>акустичні кабінки Framery, Silen та Bejot</strong>: від приватних телефонних кабінок до комфортних переговорних просторів для команд.",
-                    "ru": "<p class=\"lp__slogan\">Тишина, которая меняет продуктивность.</p>\n\nВ open space звонки и видеовстречи мешают коллегам, а переговорных всегда не хватает. <strong>Акустические кабинки</strong> решают обе проблемы: это <strong>звукоизолированные пространства на 1–6 человек</strong> с вентиляцией, светом и питанием, которые устанавливаются за несколько часов без строительных работ и переезжают вместе с офисом.\n\nМДТ предлагает <strong>акустические кабинки Framery, Silen и Bejot</strong>: от приватных телефонных кабинок до комфортных переговорных пространств для команд.",
-                    "en": "<p class=\"lp__slogan\">Silence that transforms productivity.</p>\n\nIn an open-plan office, calls and video meetings disturb colleagues, and there are never enough meeting rooms. <strong>Acoustic booths</strong> solve both: they are <strong>soundproof spaces for 1–6 people</strong> with ventilation, lighting and power that install in a few hours with no construction work and move with the office.\n\nMDT offers <strong>Framery, Silen and Bejot acoustic booths</strong>: from private phone booths to comfortable meeting spaces for teams."
+                    "uk": "<p class=\"lp__slogan\">Тиша, яка змінює продуктивність.</p>\n\nВ open space дзвінки й відеозустрічі заважають колегам, а переговорних завжди бракує. <strong>Акустичні кабінки</strong> вирішують обидві проблеми: це <strong>звукоізольовані простори на 1–6 осіб</strong> з вентиляцією, світлом і живленням, які встановлюються за кілька годин без будівельних робіт і переїжджають разом з офісом.\n\nМДТ пропонує <strong>акустичні кабінки різних форматів</strong>: від приватних телефонних кабінок до комфортних переговорних просторів для команд.",
+                    "ru": "<p class=\"lp__slogan\">Тишина, которая меняет продуктивность.</p>\n\nВ open space звонки и видеовстречи мешают коллегам, а переговорных всегда не хватает. <strong>Акустические кабинки</strong> решают обе проблемы: это <strong>звукоизолированные пространства на 1–6 человек</strong> с вентиляцией, светом и питанием, которые устанавливаются за несколько часов без строительных работ и переезжают вместе с офисом.\n\nМДТ предлагает <strong>акустические кабинки разных форматов</strong>: от приватных телефонных кабинок до комфортных переговорных пространств для команд.",
+                    "en": "<p class=\"lp__slogan\">Silence that transforms productivity.</p>\n\nIn an open-plan office, calls and video meetings disturb colleagues, and there are never enough meeting rooms. <strong>Acoustic booths</strong> solve both: they are <strong>soundproof spaces for 1–6 people</strong> with ventilation, lighting and power that install in a few hours with no construction work and move with the office.\n\nMDT offers <strong>acoustic booths in a range of formats</strong>: from private phone booths to comfortable meeting spaces for teams."
                 },
                 "lp__products-title": {
                     "uk": "Моделі кабінок",
@@ -785,13 +801,13 @@
                     "@suppliers:bejot"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
                     {
-                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-mediakompaniyi",
+                        "lp__proj-post": "@projects:ofis-produktovoyi-kompaniyi",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",

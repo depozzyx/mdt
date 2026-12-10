@@ -88,9 +88,9 @@
                         
                         if(isset($_GET['u']) && intval($_GET['u'])) {
                             // echo do_shortcode('[cpt_ajax_load_more button_text="Показати ще" post_type="projects" init_load="9" template="projects-loop" posts_per_page="9"]');
-                            echo do_shortcode('[cpt_ajax_load_more button_text="' . __('Показати ще', 'mdt') . '" tag="'.$_GET['u'].'" post_type="projects" init_load="9" template="projects-loop" posts_per_page="9"]');
+                            echo do_shortcode('[cpt_ajax_load_more button_text="' . __('Показати ще', 'mdt') . '" tag="'.$_GET['u'].'" post_type="projects" init_load="27" template="projects-loop" posts_per_page="9"]');
                         } else {
-                            echo do_shortcode('[cpt_ajax_load_more button_text="' . __('Показати ще', 'mdt') . '" post_type="projects" init_load="9" template="projects-loop" posts_per_page="9"]');
+                            echo do_shortcode('[cpt_ajax_load_more button_text="' . __('Показати ще', 'mdt') . '" post_type="projects" init_load="27" template="projects-loop" posts_per_page="9"]');
                         }
                         
                     ?>

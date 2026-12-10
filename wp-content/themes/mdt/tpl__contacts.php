@@ -20,7 +20,7 @@
                                     <?php _e('Телефони', 'mdt'); ?>
                                 </div>
                                 <div class="contacts__item-value">
-                                    <a href="tel:<?php echo formatPhone(get_field('ct__ph-1')) ?>"><?php the_field('ct__ph-1') ?></a>, <a href="tel:<?php echo formatPhone(get_field('ct__ph-2')) ?>"><?php the_field('ct__ph-2') ?></a>
+                                    <a href="tel:<?php echo formatPhone(get_field('ct__ph-1')) ?>"><?php the_field('ct__ph-1') ?></a><br><a href="tel:<?php echo formatPhone(get_field('ct__ph-2')) ?>"><?php the_field('ct__ph-2') ?></a><?php if(get_field('ct__ph-2-label')): ?> <span class="contacts__ph-label"><?php echo esc_html(get_field('ct__ph-2-label')); ?></span><?php endif; ?>
                                 </div>
                                 <div class="actions__list d-flex">
                                     <?php if(get_field('ct__telegram')): ?>
@@ -45,7 +45,7 @@
                                     E-mail
                                 </div>
                                 <div class="contacts__item-value">
-                                    <a href="mailto:<?php the_field('ct__email') ?>"><?php the_field('ct__email') ?></a>
+                                    <a href="mailto:<?php the_field('ct__email') ?>"><?php the_field('ct__email') ?></a><?php if(get_field('ct__email-2')): ?><br><a href="mailto:<?php echo esc_attr(get_field('ct__email-2')); ?>"><?php echo esc_html(get_field('ct__email-2')); ?></a><?php endif; ?>
                                 </div>
                             </div>
                             <div class="col-xl-6 col-lg-6 col-md-7 col-sm-12 col-12 contacts__item wow fadeInUpDes" data-wow-delay="0.3s">

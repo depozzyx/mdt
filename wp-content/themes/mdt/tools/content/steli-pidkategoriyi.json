@@ -130,7 +130,9 @@
                 "p__g": [
                     "@media:p-bejot-flos-sky-1",
                     "@media:p-bejot-flos-sky-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/flos-sky-ceiling-panels/model/fs-src-120"
             }
         },
         {
@@ -216,7 +218,9 @@
                 "p__g": [
                     "@media:p-bejot-silent-block-1",
                     "@media:p-bejot-silent-block-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/silent-block-sky-acoustic-ceiling-panels/model/sbs-r120"
             }
         },
         {
@@ -298,7 +302,9 @@
                 "p__g": [
                     "@media:p-bejot-selva-sky-1",
                     "@media:p-bejot-selva-sky-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/selva-sky-acoustic-ceiling-panels/model/sv-psf16"
             }
         },
         {
@@ -368,7 +374,9 @@
                 "p__g": [
                     "@media:p-bejot-selva-hang-1",
                     "@media:p-bejot-selva-hang-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/selva-hang-hanging-acoustic-screens/model/sv-hn-12-h5-6"
             }
         },
         {
@@ -392,9 +400,9 @@
                     "en": "Cassette ceilings"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Касетна стеля</strong> — модульна підвісна система з окремих плит (касет), покладених у металевий каркас. Вона створює рівну впорядковану геометрію, приховує інженерні мережі й водночас залишає <strong>до них доступ: будь-яку касету можна підняти й повернути на місце</strong>. Залежно від матеріалу касети <strong>поглинають звук, витримують вологу чи відповідають гігієнічним вимогам</strong> медичних приміщень. MDT пропонує касетні стелі <strong>Knauf AMF, Armstrong та Heradesign</strong>.",
-                    "ru": "<strong>Кассетный потолок</strong> — модульная подвесная система из отдельных плит (кассет), уложенных в металлический каркас. Она создает ровную упорядоченную геометрию, скрывает инженерные сети и при этом оставляет <strong>к ним доступ: любую кассету можно поднять и вернуть на место</strong>. В зависимости от материала кассеты <strong>поглощают звук, выдерживают влагу или соответствуют гигиеническим требованиям</strong> медицинских помещений. MDT предлагает кассетные потолки <strong>Knauf AMF, Armstrong и Heradesign</strong>.",
-                    "en": "A <strong>cassette ceiling</strong> is a modular suspended system of individual tiles (cassettes) laid into a metal grid. It gives an even, orderly ceiling, hides building services and keeps <strong>them accessible: any cassette can be lifted out and put back</strong>. Depending on the material, cassettes <strong>absorb sound, resist moisture or meet the hygiene requirements</strong> of healthcare spaces. MDT offers cassette ceilings by <strong>Knauf AMF, Armstrong and Heradesign</strong>."
+                    "uk": "<strong>Касетна стеля</strong> — модульна підвісна система з окремих плит (касет), покладених у металевий каркас. Вона створює рівну впорядковану геометрію, приховує інженерні мережі й водночас залишає <strong>до них доступ: будь-яку касету можна підняти й повернути на місце</strong>. Залежно від матеріалу касети <strong>поглинають звук, витримують вологу чи відповідають гігієнічним вимогам</strong> медичних приміщень. MDT підбирає касетні стелі <strong>під завдання, бюджет і дизайн проєкту</strong>.",
+                    "ru": "<strong>Кассетный потолок</strong> — модульная подвесная система из отдельных плит (кассет), уложенных в металлический каркас. Она создает ровную упорядоченную геометрию, скрывает инженерные сети и при этом оставляет <strong>к ним доступ: любую кассету можно поднять и вернуть на место</strong>. В зависимости от материала кассеты <strong>поглощают звук, выдерживают влагу или соответствуют гигиеническим требованиям</strong> медицинских помещений. MDT подбирает кассетные потолки <strong>под задачи, бюджет и дизайн проекта</strong>.",
+                    "en": "A <strong>cassette ceiling</strong> is a modular suspended system of individual tiles (cassettes) laid into a metal grid. It gives an even, orderly ceiling, hides building services and keeps <strong>them accessible: any cassette can be lifted out and put back</strong>. Depending on the material, cassettes <strong>absorb sound, resist moisture or meet the hygiene requirements</strong> of healthcare spaces. MDT selects cassette ceilings to suit <strong>the purpose, budget and design of your project</strong>."
                 },
                 "lp__products-title": {
                     "uk": "Рішення для касетної стелі",
@@ -515,9 +523,9 @@
                     "en": "Acoustic ceiling islands"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Акустичні острови</strong> — окремі звукопоглинальні панелі, підвішені горизонтально під стелею. Вони <strong>працюють локально</strong>: над робочими групами, столом переговорної чи зоною кафе, де виникає найбільше шуму. Острови не потребують суцільної підвісної стелі, тож ідеально підходять для <strong>відкритих стель у стилі лофт</strong> і для приміщень, де акустику треба покращити без ремонту. MDT пропонує острови <strong>Knauf AMF, Bejot і Slalom</strong>.",
-                    "ru": "<strong>Акустические острова</strong> — отдельные звукопоглощающие панели, подвешенные горизонтально под потолком. Они <strong>работают локально</strong>: над рабочими группами, столом переговорной или зоной кафе, где возникает больше всего шума. Острова не требуют сплошного подвесного потолка, поэтому идеально подходят для <strong>открытых потолков в стиле лофт</strong> и для помещений, где акустику нужно улучшить без ремонта. MDT предлагает острова <strong>Knauf AMF, Bejot и Slalom</strong>.",
-                    "en": "<strong>Acoustic islands</strong> are individual sound-absorbing panels hung horizontally below the ceiling. They <strong>work locally</strong> — above team clusters, a meeting table or a café area, wherever noise is greatest. Islands need no continuous suspended ceiling, so they are ideal for <strong>exposed loft-style ceilings</strong> and for improving acoustics without renovation. MDT offers islands by <strong>Knauf AMF, Bejot and Slalom</strong>."
+                    "uk": "<strong>Акустичні острови</strong> — окремі звукопоглинальні панелі, підвішені горизонтально під стелею. Вони <strong>працюють локально</strong>: над робочими групами, столом переговорної чи зоною кафе, де виникає найбільше шуму. Острови не потребують суцільної підвісної стелі, тож ідеально підходять для <strong>відкритих стель у стилі лофт</strong> і для приміщень, де акустику треба покращити без ремонту. MDT підбирає острови <strong>під розміри, акустику й дизайн приміщення</strong>.",
+                    "ru": "<strong>Акустические острова</strong> — отдельные звукопоглощающие панели, подвешенные горизонтально под потолком. Они <strong>работают локально</strong>: над рабочими группами, столом переговорной или зоной кафе, где возникает больше всего шума. Острова не требуют сплошного подвесного потолка, поэтому идеально подходят для <strong>открытых потолков в стиле лофт</strong> и для помещений, где акустику нужно улучшить без ремонта. MDT подбирает острова <strong>под размеры, акустику и дизайн помещения</strong>.",
+                    "en": "<strong>Acoustic islands</strong> are individual sound-absorbing panels hung horizontally below the ceiling. They <strong>work locally</strong> — above team clusters, a meeting table or a café area, wherever noise is greatest. Islands need no continuous suspended ceiling, so they are ideal for <strong>exposed loft-style ceilings</strong> and for improving acoustics without renovation. MDT selects islands to suit <strong>the size, acoustics and design of the room</strong>."
                 },
                 "lp__products-title": {
                     "uk": "Моделі акустичних островів",
@@ -639,9 +647,9 @@
                     "en": "Acoustic baffles"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Акустичні бафли</strong> — вертикальні звукопоглинальні панелі, підвішені рядами під стелею. Завдяки вертикальному розташуванню вони <strong>поглинають звук з обох боків</strong> і дають великий ефект навіть при невеликій площі проєкції. Бафли зберігають <strong>візуальну відкритість стелі</strong> й доступ до інженерних мереж, тому їх обирають для лофтів, open space з високими стелями, ресторанів, атріумів і спортзалів. MDT пропонує бафли <strong>Slalom і Bejot</strong>.",
-                    "ru": "<strong>Акустические бафлы</strong> — вертикальные звукопоглощающие панели, подвешенные рядами под потолком. Благодаря вертикальному расположению они <strong>поглощают звук с обеих сторон</strong> и дают большой эффект даже при небольшой площади проекции. Бафлы сохраняют <strong>визуальную открытость потолка</strong> и доступ к инженерным сетям, поэтому их выбирают для лофтов, open space с высокими потолками, ресторанов, атриумов и спортзалов. MDT предлагает бафлы <strong>Slalom и Bejot</strong>.",
-                    "en": "<strong>Acoustic baffles</strong> are vertical sound-absorbing panels hung in rows below the ceiling. Because they hang vertically, they <strong>absorb sound on both sides</strong> and deliver a strong effect even with a small footprint. Baffles keep the <strong>ceiling visually open</strong> and services accessible, which is why they are chosen for lofts, high-ceilinged open-plan offices, restaurants, atriums and sports halls. MDT offers baffles by <strong>Slalom and Bejot</strong>."
+                    "uk": "<strong>Акустичні бафли</strong> — вертикальні звукопоглинальні панелі, підвішені рядами під стелею. Завдяки вертикальному розташуванню вони <strong>поглинають звук з обох боків</strong> і дають великий ефект навіть при невеликій площі проєкції. Бафли зберігають <strong>візуальну відкритість стелі</strong> й доступ до інженерних мереж, тому їх обирають для лофтів, open space з високими стелями, ресторанів, атріумів і спортзалів. MDT підбирає бафли <strong>під висоту стелі, акустику й дизайн проєкту</strong>.",
+                    "ru": "<strong>Акустические бафлы</strong> — вертикальные звукопоглощающие панели, подвешенные рядами под потолком. Благодаря вертикальному расположению они <strong>поглощают звук с обеих сторон</strong> и дают большой эффект даже при небольшой площади проекции. Бафлы сохраняют <strong>визуальную открытость потолка</strong> и доступ к инженерным сетям, поэтому их выбирают для лофтов, open space с высокими потолками, ресторанов, атриумов и спортзалов. MDT подбирает бафлы <strong>под высоту потолка, акустику и дизайн проекта</strong>.",
+                    "en": "<strong>Acoustic baffles</strong> are vertical sound-absorbing panels hung in rows below the ceiling. Because they hang vertically, they <strong>absorb sound on both sides</strong> and deliver a strong effect even with a small footprint. Baffles keep the <strong>ceiling visually open</strong> and services accessible, which is why they are chosen for lofts, high-ceilinged open-plan offices, restaurants, atriums and sports halls. MDT selects baffles to suit <strong>the ceiling height, acoustics and design of your project</strong>."
                 },
                 "lp__products-title": {
                     "uk": "Моделі бафлів",
@@ -663,8 +671,8 @@
                     "@suppliers:bejot"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [

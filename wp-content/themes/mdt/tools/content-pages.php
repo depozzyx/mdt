@@ -15,7 +15,10 @@
  *       "acf":       { "<field name>": <value>, ... },    // ACF fields, incl. repeaters
  *       "meta":      { "rank_math_title": <value> },       // plain post meta
  *       "thumbnail": 10104,                                // uk attachment id
- *       "thumbnail_alt": <value>
+ *       "thumbnail_alt": <value>,
+ *       "content":   <value>,                              // post_content (HTML), e.g. simple pages
+ *       "translations": { "ru": 13441 }                    // relink a twin production has in the
+ *                                                          // wrong WPML translation group
  *     } ]
  *   }
  *
@@ -31,6 +34,9 @@
  *
  *     "media": { "<key>": { "file": "mebli-hero.jpg", "alt": { "uk": ..., "ru": ..., "en": ... },
  *                           "source": "https://... (where it came from, for the record)" } }
+ *
+ * An optional "crop": "bottom" (or "top") cuts the theme's hard-cropped sizes from that edge instead of
+ * the middle, e.g. so a project photo's furniture isn't cut off; changing it regenerates the sizes.
  *
  * "@media:<key>" anywhere in a value (or as "thumbnail") is that image's Ukrainian attachment id.
  * "defaults" maps a post type to "acf" values applied to every post of that type the file creates
@@ -243,6 +249,34 @@ function mdt_cp_force_slug( $id, $slug ) {
 	}
 }
 
+/** (Re)generate an attachment's sub-sizes, cropping from $crop ('top' / 'bottom'; '' = WordPress's centre). */
+function mdt_cp_media_sizes( $id, $file, $crop ) {
+	if ( $crop !== '' && ! in_array( $crop, array( 'top', 'bottom' ), true ) ) {
+		mdt_fatal( "media crop must be \"top\" or \"bottom\", got \"$crop\"" );
+	}
+	// Anchor the registered sizes themselves: WordPress and WP Retina 2x (the @2x files) both read them.
+	global $_wp_additional_image_sizes;
+	$registered = $_wp_additional_image_sizes;
+	if ( $crop !== '' ) {
+		foreach ( $_wp_additional_image_sizes as $name => $size ) {
+			if ( ! empty( $size['crop'] ) ) {
+				$_wp_additional_image_sizes[ $name ]['crop'] = array( 'center', $crop );
+			}
+		}
+	}
+	// WP Retina 2x skips @2x files that already exist, so drop the old ones before regenerating.
+	if ( function_exists( 'wr2x_delete_attachment' ) && wp_get_attachment_metadata( $id ) ) {
+		wr2x_delete_attachment( $id, false );
+	}
+	$meta = wp_generate_attachment_metadata( $id, $file );
+	wp_update_attachment_metadata( $id, $meta );
+	if ( function_exists( 'wr2x_generate_images' ) ) {
+		wr2x_generate_images( $meta );
+	}
+	$_wp_additional_image_sizes = $registered;
+	update_post_meta( $id, '_mdt_crop', $crop );
+}
+
 /** Copy one declared image into uploads and make sure it has a uk attachment and ru/en twins. */
 function mdt_cp_media( $key, $apply ) {
 	global $MEDIA, $LANGS, $sitepress;
@@ -280,8 +314,19 @@ function mdt_cp_media( $key, $apply ) {
 			mdt_fatal( "attachment insert failed for {$m['file']}" );
 		}
 		update_post_meta( $uk, '_wp_attached_file', $rel );
-		wp_update_attachment_metadata( $uk, wp_generate_attachment_metadata( $uk, $dest ) );
+		mdt_cp_media_sizes( $uk, $dest, isset( $m['crop'] ) ? $m['crop'] : '' );
 		mdt_cp_set_language( $uk, 'post_attachment', 'uk', null );
+	}
+
+	// "crop": "top" | "bottom" anchors the theme's hard-cropped sizes (hero, gallery, cards) at that
+	// edge instead of the middle; the sub-size files are shared by the twins, so only the uk one is redone.
+	$crop = isset( $m['crop'] ) ? $m['crop'] : '';
+	if ( (string) get_post_meta( $uk, '_mdt_crop', true ) !== $crop ) {
+		mdt_act( 'crop', $key, $crop ?: 'center' );
+		if ( $apply ) {
+			require_once ABSPATH . 'wp-admin/includes/image.php';
+			mdt_cp_media_sizes( $uk, $dest, $crop );
+		}
 	}
 
 	$trid = $sitepress->get_element_trid( $uk, 'post_attachment' );
@@ -445,6 +490,24 @@ foreach ( $SPECS as $file => $spec ) {
 		}
 		$type  = get_post_type( $uk_id );
 
+		// "translations": { "<lang>": <post id> } relinks a twin that production has in the wrong
+		// translation group (the old one keeps its language in a group of its own).
+		foreach ( isset( $entry['translations'] ) ? $entry['translations'] : array() as $lang => $want ) {
+			$el   = 'post_' . $type;
+			$have = (int) apply_filters( 'wpml_object_id', $uk_id, $type, false, $lang );
+			if ( $have === (int) $want ) {
+				continue;
+			}
+			mdt_act( 'relink', "{$entry['target']} [$lang]", ( $have ? "#$have out, " : '' ) . "#$want in" );
+			if ( $APPLY ) {
+				if ( $have ) {
+					do_action( 'wpml_set_element_language_details', array( 'element_id' => $have, 'element_type' => $el, 'trid' => false, 'language_code' => $lang, 'source_language_code' => null ) );
+				}
+				mdt_cp_set_language( (int) $want, $el, $lang, $sitepress->get_element_trid( $uk_id, $el ) );
+				wp_cache_flush(); // WPML caches the old twin for the writes below
+			}
+		}
+
 		foreach ( $LANGS as $lang ) {
 			$id = (int) apply_filters( 'wpml_object_id', $uk_id, $type, false, $lang );
 			if ( ! $id ) {
@@ -489,6 +552,23 @@ foreach ( $SPECS as $file => $spec ) {
 				mdt_act( 'meta', $label, $key );
 				if ( $APPLY ) {
 					update_post_meta( $id, $key, wp_slash( $wanted ) );
+				}
+			}
+
+			if ( isset( $entry['content'] ) ) {
+				$wanted = mdt_cp_value( $entry['content'], $lang );
+				if ( (string) get_post_field( 'post_content', $id, 'raw' ) !== $wanted ) {
+					mdt_act( 'content', $label, mb_strlen( $wanted ) . ' chars' );
+					if ( $APPLY ) {
+						// $wpdb, not wp_update_post(): WPML Media rewrites URLs in saved content to WP_HOME.
+						global $wpdb;
+						$wpdb->update( $wpdb->posts, array(
+							'post_content'      => $wanted,
+							'post_modified'     => current_time( 'mysql' ),
+							'post_modified_gmt' => current_time( 'mysql', 1 ),
+						), array( 'ID' => $id ) );
+						clean_post_cache( $id );
+					}
 				}
 			}
 

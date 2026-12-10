@@ -2,185 +2,20 @@
     "_readme": [
         "Shared by the furniture and acoustics pages: MDT project pages built from the case studies of Omni Space and Zest (MDT group companies) and the supplier pages.",
         "Project photos: omnispace.com.ua and zest.furniture portfolios (sources per image under \"media\"). Logos: the manufacturers' own sites.",
-        "Two pairs of case studies describe the same offices from both companies' side and are merged here: Omni Space \"law company\" = Zest \"Trilogy Business Centre\"; Omni Space \"IT office 1800 m²\" = Zest \"IT office 2100 m²\" (the Zest figure is used).",
-        "Omni Space «partial office furniture fit-out for a law company» and «IT office furniture fit-out» (400 m²) added 18.11.2026 so all 7 Omni Space portfolio projects are on the site; photos are a selection from each gallery (mostly design visualisations, as published there)."
+        "Omni Space «partial office furniture fit-out for a law company» and «IT office furniture fit-out» (400 m²) added 18.11.2026 so all 7 Omni Space portfolio projects are on the site; photos are a selection from each gallery (mostly design visualisations, as published there).",
+        "2026-12-07, at the client's request: all project pages rewritten to match omnispace.com.ua/uk-ua/portfolio — the card (client, location, area, task), the «Про проєкт» text (uk from the Ukrainian page, en from the English page, ru translated from uk), the whole gallery in Omni Space's order, and Omni Space's main photo (og:image / listing card) as the featured image and preview. The Zest details (Trilogy joinery, IT office 2 100 m² and its photos) were dropped, so the Limassol IT office is now 1 800 m² as on Omni Space; the Trilogy name stays in its title and location.",
+        "2026-12-07: the Omni Space Danone case study was merged into MDT's existing project page projects:ofis-mizhnarodnoyi-kompaniyi-danone (Omni Space furniture + MDT's Forbo floor covering, its old floor photos kept); the separate post ofis-danone (uk 19021 / ru 19022 / en 19023) was drafted locally and every «Реалізовані проєкти» row now points at the merged page. On production the uk page was linked to an empty ru draft (13440) while the live ru page 13441 sat in its own translation group, so the ru switcher led to /ru/; \"translations\" relinks 13441.",
+        "2026-12-07: Omni Space's international media company office and MDT's «Офіс продуктової компанії» (2025, Forbo floor) are the same office, merged like Danone into the existing page projects:ofis-produktovoyi-kompaniyi (its uk URL and title kept; the \"create\" block adds the ru version production never had and fixes the en title, which was mistranslated as \"Food company office\"). The separate post ofis-mizhnarodnoyi-mediakompaniyi (uk 19018 / ru 19019 / en 19020) was drafted locally.",
+        "2026-12-09, at the client's request (the three Omni Space projects that are also on mdtgroup.com.ua/projects/ are merged into the MDT page, MDT title kept, Omni Space text first then MDT's detail, Omni Space's photos and main photo): the Limassol IT office (it-office-full-cycle-office-furnishing-from-selection-to-final-installation) is merged into «Офіс приватної компанії» (projects:ofis-pryvatnoyi-kompaniyi-4) — card, Меблі (Omni Space text + 7 photos), Підлогове покриття and Фальшпідлога / Скляні перегородки (MDT's text + its 9 photos). Production had no ru twin; the create block makes it. The separate it-ofis-limasol page was drafted locally.",
+        "2026-12-10: photos repeated on the new/merged project pages are removed: the main photo (proj__prev) is no longer repeated in the gallery (the older MDT projects never do that), MDT's floor photos that are the same shots as an Omni Space photo above them are dropped (private office DSC006901 = it1800-02; product company BEZ00386 = media-07, BEZ00535 = media-11; Danone DSC_7332 = danone-02, DSC_7598 = danone-03), and proj-law2-35 (same shot as proj-law2-15) is out of the Limassol law office gallery. Found by perceptual hash. The private office photos (proj-it1800-*) are cropped from the bottom (\"crop\": \"bottom\") so the furniture isn't cut off.",
+        "2026-12-10: at the client's request the Danone page photo (proj-danone-04), Danone's first gallery photo (proj-danone-01) and the product company's page photo (proj-media-01) are cropped from the bottom (\"crop\": \"bottom\") to show more of the furniture.",
+        "2026-12-10: at the client's request Danone's first gallery photo is proj-danone-01-wide.jpg, the 1142x670 window of proj-danone-01.jpg starting 800 px from the top (both armchairs whole, with the side table and the plant), replacing the bottom crop.",
+        "2026-12-10: at the client's request the private office's lounge photo (proj-it1800-01) is off the page; its first gallery opens with proj-it1800-05 and its second with DSC000841 (@13538).",
+        "2026-12-10: at the client's request the three Omni Space project pages (private office, product company, Danone) show their galleries as «Колаж фото» blocks (bl__item-type \"collage\": uncropped photos in masonry columns with a lightbox, like omnispace.com.ua) instead of sliders. Danone's collage opens with the uncropped proj-danone-01 again (proj-danone-01-wide is gone). The product company's two floor panoramas (BEZ00266/BEZ00556-HDR-Pano, 12k px / ~40 MB on the site, with no smaller sizes) are added as 1600 px resized copies proj-media-floor-1/2, uncropped.",
+        "2026-12-10: collages are laid out as columns of different widths that end at the same height (mdt_collage_columns() in functions.php). The private office's first collage is ordered 05, 04 | 06 | 03, 07 so the portrait sits in the middle. Danone's two-photo row under the floor section (@13429, @13431 — the same shots as proj-danone-04 and proj-danone-06) is removed at the client's request.",
+        "2026-12-10: at the client's request the product company's two-photo row (@13606, @13608) is folded into its floor collage, ordered floor-1, 13606 | 13600 | floor-2, 13608 so the portrait sits in the middle."
     ],
     "media": {
-        "proj-media-01": {
-            "file": "proj-media-01.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-media-02": {
-            "file": "proj-media-02.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-media-03": {
-            "file": "proj-media-03.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-media-05": {
-            "file": "proj-media-05.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-media-08": {
-            "file": "proj-media-08.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-media-10": {
-            "file": "proj-media-10.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-media-12": {
-            "file": "proj-media-12.jpg",
-            "title": "Офіс міжнародної медіакомпанії",
-            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
-        },
-        "proj-danone-01": {
-            "file": "proj-danone-01.jpg",
-            "title": "Офіс Danone",
-            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
-        },
-        "proj-danone-02": {
-            "file": "proj-danone-02.jpg",
-            "title": "Офіс Danone",
-            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
-        },
-        "proj-danone-03": {
-            "file": "proj-danone-03.jpg",
-            "title": "Офіс Danone",
-            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
-        },
-        "proj-danone-04": {
-            "file": "proj-danone-04.jpg",
-            "title": "Офіс Danone",
-            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
-        },
-        "proj-danone-06": {
-            "file": "proj-danone-06.jpg",
-            "title": "Офіс Danone",
-            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
-        },
-        "proj-danone-09": {
-            "file": "proj-danone-09.jpg",
-            "title": "Офіс Danone",
-            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
-        },
-        "proj-law-02": {
-            "file": "proj-law-02.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-09": {
-            "file": "proj-law-09.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-14": {
-            "file": "proj-law-14.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-21": {
-            "file": "proj-law-21.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-24": {
-            "file": "proj-law-24.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-25": {
-            "file": "proj-law-25.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-28": {
-            "file": "proj-law-28.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-law-31": {
-            "file": "proj-law-31.jpg",
-            "title": "Офіс юридичної компанії, БЦ Trilogy",
-            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
-        },
-        "proj-it1800-02": {
-            "file": "proj-it1800-02.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation"
-        },
-        "proj-it1800-03": {
-            "file": "proj-it1800-03.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation"
-        },
-        "proj-it1800-04": {
-            "file": "proj-it1800-04.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation"
-        },
-        "proj-zit-01": {
-            "file": "proj-zit-01.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://www.zest.furniture/project/meblyuvannya-it-ofisu-funkcionalni-rishennya-dlya-biznes-prostoru"
-        },
-        "proj-zit-09": {
-            "file": "proj-zit-09.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://www.zest.furniture/project/meblyuvannya-it-ofisu-funkcionalni-rishennya-dlya-biznes-prostoru"
-        },
-        "proj-zit-11": {
-            "file": "proj-zit-11.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://www.zest.furniture/project/meblyuvannya-it-ofisu-funkcionalni-rishennya-dlya-biznes-prostoru"
-        },
-        "proj-zit-16": {
-            "file": "proj-zit-16.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://www.zest.furniture/project/meblyuvannya-it-ofisu-funkcionalni-rishennya-dlya-biznes-prostoru"
-        },
-        "proj-zit-19": {
-            "file": "proj-zit-19.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://www.zest.furniture/project/meblyuvannya-it-ofisu-funkcionalni-rishennya-dlya-biznes-prostoru"
-        },
-        "proj-zit-25": {
-            "file": "proj-zit-25.jpg",
-            "title": "IT-офіс, Лімасол",
-            "source": "https://www.zest.furniture/project/meblyuvannya-it-ofisu-funkcionalni-rishennya-dlya-biznes-prostoru"
-        },
-        "proj-cobalt-01": {
-            "file": "proj-cobalt-01.jpg",
-            "title": "Студія Cobalt",
-            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
-        },
-        "proj-cobalt-03": {
-            "file": "proj-cobalt-03.jpg",
-            "title": "Студія Cobalt",
-            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
-        },
-        "proj-cobalt-05": {
-            "file": "proj-cobalt-05.jpg",
-            "title": "Студія Cobalt",
-            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
-        },
-        "proj-cobalt-06": {
-            "file": "proj-cobalt-06.jpg",
-            "title": "Студія Cobalt",
-            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
-        },
-        "proj-cobalt-07": {
-            "file": "proj-cobalt-07.jpg",
-            "title": "Студія Cobalt",
-            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
-        },
         "logo-bejot": {
             "file": "logo-bejot.svg",
             "title": "Bejot",
@@ -201,8 +36,304 @@
             "title": "LD Seating",
             "source": "https://www.ldseating.com/ (recoloured #343434)"
         },
+        "proj-media-01": {
+            "file": "proj-media-01.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity",
+            "crop": "bottom"
+        },
+        "proj-media-02": {
+            "file": "proj-media-02.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-03": {
+            "file": "proj-media-03.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-04": {
+            "file": "proj-media-04.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-05": {
+            "file": "proj-media-05.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-06": {
+            "file": "proj-media-06.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-07": {
+            "file": "proj-media-07.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-08": {
+            "file": "proj-media-08.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-09": {
+            "file": "proj-media-09.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-10": {
+            "file": "proj-media-10.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-11": {
+            "file": "proj-media-11.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-12": {
+            "file": "proj-media-12.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-media-13": {
+            "file": "proj-media-13.jpg",
+            "title": "Офіс міжнародної медіакомпанії",
+            "source": "https://omnispace.com.ua/portfolio/modern-office-furnishing-for-an-international-company-focused-on-comfort-functionality-and-brand-identity"
+        },
+        "proj-cobalt-01": {
+            "file": "proj-cobalt-01.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-02": {
+            "file": "proj-cobalt-02.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-03": {
+            "file": "proj-cobalt-03.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-04": {
+            "file": "proj-cobalt-04.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-05": {
+            "file": "proj-cobalt-05.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-06": {
+            "file": "proj-cobalt-06.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-07": {
+            "file": "proj-cobalt-07.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-cobalt-08": {
+            "file": "proj-cobalt-08.jpg",
+            "title": "Студія Cobalt",
+            "source": "https://omnispace.com.ua/portfolio/cobalt-office-furnishing-aligned-with-the-design-project-within-time-and-budget-constraints"
+        },
+        "proj-law-01": {
+            "file": "proj-law-01.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-02": {
+            "file": "proj-law-02.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-03": {
+            "file": "proj-law-03.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-04": {
+            "file": "proj-law-04.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-05": {
+            "file": "proj-law-05.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-06": {
+            "file": "proj-law-06.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-07": {
+            "file": "proj-law-07.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-08": {
+            "file": "proj-law-08.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-09": {
+            "file": "proj-law-09.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-10": {
+            "file": "proj-law-10.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-11": {
+            "file": "proj-law-11.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-12": {
+            "file": "proj-law-12.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-13": {
+            "file": "proj-law-13.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-14": {
+            "file": "proj-law-14.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-15": {
+            "file": "proj-law-15.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-16": {
+            "file": "proj-law-16.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-17": {
+            "file": "proj-law-17.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-18": {
+            "file": "proj-law-18.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-19": {
+            "file": "proj-law-19.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-20": {
+            "file": "proj-law-20.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-21": {
+            "file": "proj-law-21.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-22": {
+            "file": "proj-law-22.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-23": {
+            "file": "proj-law-23.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-24": {
+            "file": "proj-law-24.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-25": {
+            "file": "proj-law-25.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-26": {
+            "file": "proj-law-26.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-27": {
+            "file": "proj-law-27.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-28": {
+            "file": "proj-law-28.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-29": {
+            "file": "proj-law-29.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-30": {
+            "file": "proj-law-30.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-31": {
+            "file": "proj-law-31.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-32": {
+            "file": "proj-law-32.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-33": {
+            "file": "proj-law-33.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-34": {
+            "file": "proj-law-34.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-35": {
+            "file": "proj-law-35.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
+        "proj-law-36": {
+            "file": "proj-law-36.jpg",
+            "title": "Офіс юридичної компанії, БЦ Trilogy",
+            "source": "https://omnispace.com.ua/portfolio/furniture-supply-for-indoor-and-outdoor-areas-for-a-law-company"
+        },
         "proj-law2-01": {
             "file": "proj-law2-01.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-02": {
+            "file": "proj-law2-02.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-03": {
+            "file": "proj-law2-03.jpg",
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
@@ -211,8 +342,43 @@
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
+        "proj-law2-05": {
+            "file": "proj-law2-05.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
         "proj-law2-06": {
             "file": "proj-law2-06.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-07": {
+            "file": "proj-law2-07.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-08": {
+            "file": "proj-law2-08.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-09": {
+            "file": "proj-law2-09.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-10": {
+            "file": "proj-law2-10.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-11": {
+            "file": "proj-law2-11.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-12": {
+            "file": "proj-law2-12.jpg",
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
@@ -221,8 +387,53 @@
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
+        "proj-law2-14": {
+            "file": "proj-law2-14.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-15": {
+            "file": "proj-law2-15.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-16": {
+            "file": "proj-law2-16.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-17": {
+            "file": "proj-law2-17.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-18": {
+            "file": "proj-law2-18.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-19": {
+            "file": "proj-law2-19.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
         "proj-law2-20": {
             "file": "proj-law2-20.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-21": {
+            "file": "proj-law2-21.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-22": {
+            "file": "proj-law2-22.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-23": {
+            "file": "proj-law2-23.jpg",
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
@@ -231,8 +442,38 @@
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
+        "proj-law2-25": {
+            "file": "proj-law2-25.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-26": {
+            "file": "proj-law2-26.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-27": {
+            "file": "proj-law2-27.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
         "proj-law2-28": {
             "file": "proj-law2-28.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-29": {
+            "file": "proj-law2-29.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-30": {
+            "file": "proj-law2-30.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-31": {
+            "file": "proj-law2-31.jpg",
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
@@ -241,8 +482,38 @@
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
+        "proj-law2-33": {
+            "file": "proj-law2-33.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-34": {
+            "file": "proj-law2-34.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-35": {
+            "file": "proj-law2-35.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-36": {
+            "file": "proj-law2-36.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-37": {
+            "file": "proj-law2-37.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
         "proj-law2-38": {
             "file": "proj-law2-38.jpg",
+            "title": "Офіс юридичної компанії, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
+        },
+        "proj-law2-39": {
+            "file": "proj-law2-39.jpg",
             "title": "Офіс юридичної компанії, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/partial-office-furniture-fit-out-for-a-law-company"
         },
@@ -275,6 +546,99 @@
             "file": "proj-it400-06.jpg",
             "title": "IT-офіс на 400 м², Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
+        },
+        "proj-danone-02": {
+            "file": "proj-danone-02.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-danone-03": {
+            "file": "proj-danone-03.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-danone-04": {
+            "file": "proj-danone-04.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture",
+            "crop": "bottom"
+        },
+        "proj-danone-05": {
+            "file": "proj-danone-05.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-danone-06": {
+            "file": "proj-danone-06.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-danone-07": {
+            "file": "proj-danone-07.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-danone-08": {
+            "file": "proj-danone-08.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-danone-09": {
+            "file": "proj-danone-09.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture"
+        },
+        "proj-it1800-02": {
+            "file": "proj-it1800-02.jpg",
+            "title": "IT-офіс, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation",
+            "crop": "bottom"
+        },
+        "proj-it1800-03": {
+            "file": "proj-it1800-03.jpg",
+            "title": "IT-офіс, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation",
+            "crop": "bottom"
+        },
+        "proj-it1800-04": {
+            "file": "proj-it1800-04.jpg",
+            "title": "IT-офіс, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation",
+            "crop": "bottom"
+        },
+        "proj-it1800-05": {
+            "file": "proj-it1800-05.jpg",
+            "title": "IT-офіс, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation",
+            "crop": "bottom"
+        },
+        "proj-it1800-06": {
+            "file": "proj-it1800-06.jpg",
+            "title": "IT-офіс, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation",
+            "crop": "bottom"
+        },
+        "proj-it1800-07": {
+            "file": "proj-it1800-07.jpg",
+            "title": "IT-офіс, Лімасол",
+            "source": "https://omnispace.com.ua/portfolio/it-office-full-cycle-office-furnishing-from-selection-to-final-installation",
+            "crop": "bottom"
+        },
+        "proj-danone-01": {
+            "file": "proj-danone-01.jpg",
+            "title": "Офіс Danone",
+            "source": "https://omnispace.com.ua/portfolio/danone-office-full-furnishing-with-custom-and-factory-made-furniture",
+            "crop": "bottom"
+        },
+        "proj-media-floor-1": {
+            "file": "proj-media-floor-BEZ00266.jpg",
+            "title": "Офіс продуктової компанії: підлогове покриття",
+            "source": "https://mdtgroup.com.ua/wp-content/uploads/2025/10/BEZ00266-HDR-Pano.jpg"
+        },
+        "proj-media-floor-2": {
+            "file": "proj-media-floor-BEZ00556.jpg",
+            "title": "Офіс продуктової компанії: підлогове покриття",
+            "source": "https://mdtgroup.com.ua/wp-content/uploads/2025/10/BEZ00556-HDR-Pano.jpg"
         }
     },
     "posts": [
@@ -315,6 +679,7 @@
                             "@product:bejot-tables-hr-tb-hre",
                             "@product:bejot-tables-conference-tb-conf3",
                             "@product:bejot-orte-ot-4l",
+                            "@product:bejot-orte-ot-2l-y",
                             "@product:bejot-tables-cross-tb-cr-180",
                             "@product:bejot-fora-office-fo-423",
                             "@product:bejot-clip-cl-502",
@@ -326,10 +691,17 @@
                             "@product:bejot-flos-sky-fs-src-120",
                             "@product:bejot-silent-block-sky-sbs-r120",
                             "@product:bejot-selva-sky-sv-psf16",
-                            "@product:bejot-selva-hang-sv-hn-12"
+                            "@product:bejot-selva-hang-sv-hn-12",
+                            "@product:bejot-belt-be-103",
+                            "@product:bejot-oxco-ox-4r",
+                            "@product:bejot-lumi-lm-271",
+                            "@product:bejot-booi-workstation-bo-ws",
+                            "@product:bejot-tables-ovall-tb-oa-m-h"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/"
             }
         },
         {
@@ -357,23 +729,36 @@
                             "@product:ld-seating-lyra-air",
                             "@product:ld-seating-arcus",
                             "@product:ld-seating-melody-meeting",
-                            "@product:ld-seating-seance"
+                            "@product:ld-seating-seance",
+                            "@product:ld-seating-look-271",
+                            "@product:ld-seating-melody-office-781",
+                            "@product:ld-seating-harmony-835",
+                            "@product:ld-seating-flexi-light-chl-br-f80",
+                            "@product:ld-seating-oslo-227-f34",
+                            "@product:ld-seating-arcus-251-z",
+                            "@product:ld-seating-pin-h850"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ldseating.com/"
             }
         },
         {
             "create": {
                 "type": "projects",
-                "slug": "ofis-mizhnarodnoyi-mediakompaniyi",
+                "slug": {
+                    "uk": "ofis-produktovoyi-kompaniyi",
+                    "ru": "ofis-produktovoyi-kompaniyi",
+                    "en": "product-company-office"
+                },
                 "title": {
-                    "uk": "Офіс міжнародної медіакомпанії, Київ",
-                    "ru": "Офис международной медиакомпании, Киев",
-                    "en": "International media company office, Kyiv"
+                    "uk": "Офіс продуктової компанії",
+                    "ru": "Офис продуктовой компании",
+                    "en": "Product company office"
                 }
             },
-            "thumbnail": "@media:proj-media-03",
+            "thumbnail": "@media:proj-media-01",
             "acf": {
                 "proj__prev": "@media:proj-media-01",
                 "proj__us-gr": "@311",
@@ -381,58 +766,93 @@
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> офіс міжнародної медіакомпанії<br><strong>Локація:</strong> Київ, Україна<br><strong>Площа:</strong> 920 м²<br><strong>Термін реалізації:</strong> 6–9 тижнів<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<p>Завдання — повністю укомплектувати сучасний офіс приблизно на 50 співробітників: зробити простір зручним для щоденної роботи, функціональним і таким, що відображає айдентику бренду.</p>\n<h3>Що зробили</h3>\n<ul>\n<li>Підібрали меблі українських брендів DIZA та 4Corners і європейських фабрик Bejot, MDD, LD Seating та Kare Design.</li>\n<li>Встановили акустичну кабінку Framery для дзвінків і зосередженої роботи.</li>\n<li>Спланували open space, переговорні кімнати, лобі та кабінети керівників.</li>\n<li>Скоординували українських і європейських постачальників, забезпечили логістику, доставку й монтаж.</li>\n</ul>\n<p>Результат — ергономічний робочий простір, що відображає цінності клієнта. Монтаж завершили вчасно, у межах погодженого графіка.</p>",
-                            "ru": "<p><strong>Клиент:</strong> офис международной медиакомпании<br><strong>Локация:</strong> Киев, Украина<br><strong>Площадь:</strong> 920 м²<br><strong>Срок реализации:</strong> 6–9 недель<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<p>Задача — полностью укомплектовать современный офис примерно на 50 сотрудников: сделать пространство удобным для ежедневной работы, функциональным и отражающим айдентику бренда.</p>\n<h3>Что сделали</h3>\n<ul>\n<li>Подобрали мебель украинских брендов DIZA и 4Corners и европейских фабрик Bejot, MDD, LD Seating и Kare Design.</li>\n<li>Установили акустическую кабинку Framery для звонков и сосредоточенной работы.</li>\n<li>Спланировали open space, переговорные комнаты, лобби и кабинеты руководителей.</li>\n<li>Скоординировали украинских и европейских поставщиков, обеспечили логистику, доставку и монтаж.</li>\n</ul>\n<p>Результат — эргономичное рабочее пространство, отражающее ценности клиента. Монтаж завершили вовремя, в рамках согласованного графика.</p>",
-                            "en": "<p><strong>Client:</strong> office of an international media company<br><strong>Location:</strong> Kyiv, Ukraine<br><strong>Area:</strong> 920 m²<br><strong>Timeline:</strong> 6–9 weeks<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<p>The brief was to fully furnish a modern office for around 50 employees: comfortable for everyday work, functional, and an expression of the brand’s identity.</p>\n<h3>What we did</h3>\n<ul>\n<li>Selected furniture from Ukrainian brands DIZA and 4Corners and from European manufacturers Bejot, MDD, LD Seating and Kare Design.</li>\n<li>Installed a Framery acoustic booth for calls and focused work.</li>\n<li>Planned the open space, meeting rooms, lobby and executive offices.</li>\n<li>Coordinated Ukrainian and European suppliers and handled logistics, delivery and installation.</li>\n</ul>\n<p>The result is an ergonomic workspace that reflects the client’s values. Installation was completed on schedule.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> офіс міжнародної компанії<br><strong>Галузь:</strong> медіа<br><strong>Локація:</strong> Київ, Україна<br><strong>Площа:</strong> 920 м²<br><strong>Термін реалізації:</strong> 6–9 тижнів<br><strong>Дизайн:</strong> ZIKZAK Architects<br><strong>Завдання:</strong> комплектація сучасного офісу з фокусом на комфорт, функціональність і виразну айдентику бренду, підлогове покриття<br><strong>Меблі:</strong> Omni Space — компанія групи MDT<br><strong>Підлогове покриття:</strong> MDT</p>\n<h3>Меблі</h3>\n<p>Простір, який працює на людей — де легко зосереджуватись, приємно взаємодіяти і не хочеться йти додому.</p>\n<p>Ми реалізували повне оснащення офісу у тісній співпраці з командою клієнта. Усі елементи підібрано з урахуванням ергономіки, довговічності та стилю. Ми забезпечили логістику, доставку та монтаж — все реалізовано точно в терміни.</p>\n<p>Цей проєкт — приклад того, як продумане оснащення офісу стає продовженням бренду і турботи про команду.</p>",
+                            "ru": "<p><strong>Клиент:</strong> офис международной компании<br><strong>Отрасль:</strong> медиа<br><strong>Локация:</strong> Киев, Украина<br><strong>Площадь:</strong> 920 м²<br><strong>Срок реализации:</strong> 6–9 недель<br><strong>Дизайн:</strong> ZIKZAK Architects<br><strong>Задача:</strong> комплектация современного офиса с акцентом на комфорт, функциональность и выразительную айдентику бренда, напольное покрытие<br><strong>Мебель:</strong> Omni Space — компания группы MDT<br><strong>Напольное покрытие:</strong> MDT</p>\n<h3>Мебель</h3>\n<p>Пространство, которое работает на людей, — где легко сосредоточиться, приятно взаимодействовать и не хочется уходить домой.</p>\n<p>Мы реализовали полное оснащение офиса в тесном сотрудничестве с командой клиента. Все элементы подобраны с учетом эргономики, долговечности и стиля. Мы обеспечили логистику, доставку и монтаж — всё реализовано точно в срок.</p>\n<p>Этот проект — пример того, как продуманное оснащение офиса становится продолжением бренда и заботы о команде.</p>",
+                            "en": "<p><strong>Client:</strong> office of an international company<br><strong>Industry:</strong> media<br><strong>Location:</strong> Kyiv, Ukraine<br><strong>Area:</strong> 920 m²<br><strong>Timeline:</strong> 6–9 weeks<br><strong>Design:</strong> ZIKZAK Architects<br><strong>Task:</strong> furnishing a modern workspace with a focus on comfort, functionality and brand identity, plus the floor covering<br><strong>Furniture:</strong> Omni Space, an MDT group company<br><strong>Floor covering:</strong> MDT</p>\n<h3>Furniture</h3>\n<h4>Challenges</h4>\n<ul>\n<li>Coordinating several suppliers, local and European, while keeping the design and ergonomics consistent</li>\n<li>Managing logistics and installation within a tight timeline</li>\n</ul>\n<h4>Solutions</h4>\n<ul>\n<li>A full-scale turnkey furnishing solution, delivered in close collaboration with the client’s team</li>\n<li>Furniture: Ukrainian brands DIZA and 4Corners, European factories Bejot, MDD, LD Seating and Kare Design</li>\n<li>Acoustics: a Framery acoustic phone booth</li>\n<li>Careful planning of the open space, meeting rooms, lobbies and executive offices</li>\n<li>Complete logistics and on-site installation support</li>\n</ul>\n<h4>Results</h4>\n<ul>\n<li>An ergonomic, inspiring workspace that fully reflects the client’s brand values</li>\n<li>Comfortably supports around 50 employees</li>\n<li>Installation completed on schedule, within 7–9 weeks</li>\n</ul>"
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
-                            "@media:proj-media-03",
-                            "@media:proj-media-01",
                             "@media:proj-media-02",
+                            "@media:proj-media-03",
+                            "@media:proj-media-04",
                             "@media:proj-media-05",
+                            "@media:proj-media-06",
+                            "@media:proj-media-07",
                             "@media:proj-media-08",
+                            "@media:proj-media-09",
                             "@media:proj-media-10",
-                            "@media:proj-media-12"
+                            "@media:proj-media-11",
+                            "@media:proj-media-12",
+                            "@media:proj-media-13"
+                        ]
+                    },
+                    {
+                        "bl__item-type": "text",
+                        "bl__item-text": {
+                            "uk": "<h3>Підлогове покриття</h3>\n<p>Покриття для підлоги підібрала MDT. В офісі була фальшпідлога, тож завданням було знайти покриття, яке не лише технічно підходить під умови експлуатації, а й органічно вписується в дизайн-концепцію інтер’єру.</p>\n<p><strong>Матеріали:</strong></p>\n<ul>\n<li>Forbo Tessera Layout, Frosting — 385 м²</li>\n<li>Forbo Tessera Layout, Ice Pop — 15 м²</li>\n<li>Forbo Tessera Layout, Custard — 15 м²</li>\n<li>Forbo Tessera Layout, Nougat — 100 м²</li>\n<li>Forbo Tessera Basispro, Chilli — 5 м²</li>\n<li>Forbo Tessera Basispro, Midnight Blue — 5 м²</li>\n</ul>\n<p><strong>Tessera Layout</strong> — килимова плитка з виразною колірною палітрою, яка дозволяє створювати яскраві акценти та зонування в офісному просторі. Завдяки петлевому ворсу плитка відзначається високою зносостійкістю (клас 33), легко витримує значне навантаження та підходить для зон із великою прохідністю.</p>\n<p><strong>Tessera Basispro</strong> — більш стримане, базове рішення для офісних просторів. Плитка має хороші акустичні характеристики (зниження шуму до 22 дБ), також сертифікована за 33 класом зносостійкості, стійка до деформацій і зручна в укладанні на фальшпідлогу.</p>\n<p>Таким чином, ми змогли об’єднати технічні вимоги (зносостійкість, акустичний комфорт, зручність монтажу на фальшпідлогу) з дизайнерськими рішеннями, що дозволило створити в офісі комфортний та функціональний простір.</p>",
+                            "ru": "<h3>Напольное покрытие</h3>\n<p>Покрытие для пола подобрала MDT. В офисе был фальшпол, поэтому задачей было найти покрытие, которое не только технически подходит под условия эксплуатации, но и органично вписывается в дизайн-концепцию интерьера.</p>\n<p><strong>Материалы:</strong></p>\n<ul>\n<li>Forbo Tessera Layout, Frosting — 385 м²</li>\n<li>Forbo Tessera Layout, Ice Pop — 15 м²</li>\n<li>Forbo Tessera Layout, Custard — 15 м²</li>\n<li>Forbo Tessera Layout, Nougat — 100 м²</li>\n<li>Forbo Tessera Basispro, Chilli — 5 м²</li>\n<li>Forbo Tessera Basispro, Midnight Blue — 5 м²</li>\n</ul>\n<p><strong>Tessera Layout</strong> — ковровая плитка с выразительной цветовой палитрой, которая позволяет создавать яркие акценты и зонирование в офисном пространстве. Благодаря петлевому ворсу плитка отличается высокой износостойкостью (класс 33), легко выдерживает значительную нагрузку и подходит для зон с высокой проходимостью.</p>\n<p><strong>Tessera Basispro</strong> — более сдержанное, базовое решение для офисных пространств. Плитка обладает хорошими акустическими характеристиками (снижение шума до 22 дБ), также сертифицирована по 33 классу износостойкости, устойчива к деформациям и удобна в укладке на фальшпол.</p>\n<p>Таким образом, нам удалось объединить технические требования (износостойкость, акустический комфорт, удобство монтажа на фальшпол) с дизайнерскими решениями, что позволило создать в офисе комфортное и функциональное пространство.</p>",
+                            "en": "<h3>Floor covering</h3>\n<p>The floor covering was chosen by MDT. The office has a raised floor, so the task was to find a covering that would not only suit the conditions technically but sit naturally within the interior design concept.</p>\n<p><strong>Materials:</strong></p>\n<ul>\n<li>Forbo Tessera Layout, Frosting — 385 m²</li>\n<li>Forbo Tessera Layout, Ice Pop — 15 m²</li>\n<li>Forbo Tessera Layout, Custard — 15 m²</li>\n<li>Forbo Tessera Layout, Nougat — 100 m²</li>\n<li>Forbo Tessera Basispro, Chilli — 5 m²</li>\n<li>Forbo Tessera Basispro, Midnight Blue — 5 m²</li>\n</ul>\n<p><strong>Tessera Layout</strong> is a carpet tile with an expressive colour palette that lets you create vivid accents and zoning in an office. Its loop pile gives it high wear resistance (class 33); it takes heavy loads easily and suits busy areas.</p>\n<p><strong>Tessera Basispro</strong> is a more restrained, basic answer for offices. The tile has good acoustic performance (noise reduction up to 22 dB), is also certified to wear class 33, resists deformation and is easy to lay on a raised floor.</p>\n<p>So we were able to bring the technical requirements (wear resistance, acoustic comfort, ease of laying on a raised floor) together with the design, which let us create an office that is both comfortable and functional.</p>"
+                        }
+                    },
+                    {
+                        "bl__item-type": "collage",
+                        "bl__item-sl": [
+                            "@media:proj-media-floor-1",
+                            "@13606",
+                            "@13600",
+                            "@media:proj-media-floor-2",
+                            "@13608"
                         ]
                     }
                 ]
             }
         },
         {
-            "create": {
-                "type": "projects",
-                "slug": "ofis-danone",
-                "title": {
-                    "uk": "Офіс Danone, Київ",
-                    "ru": "Офис Danone, Киев",
-                    "en": "Danone office, Kyiv"
-                }
+            "target": "projects:ofis-mizhnarodnoyi-kompaniyi-danone",
+            "translations": {
+                "ru": 13441
             },
-            "thumbnail": "@media:proj-danone-02",
+            "thumbnail": "@media:proj-danone-04",
             "acf": {
-                "proj__prev": "@media:proj-danone-01",
+                "proj__prev": "@media:proj-danone-04",
                 "proj__us-gr": "@311",
                 "bl__list": [
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> Danone<br><strong>Локація:</strong> Київ, Україна<br><strong>Площа:</strong> 1 870 м²<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<p>Завдання — повна комплектація офісу фабричними меблями та меблями на замовлення.</p>\n<p>Ми підібрали й поставили меблі для open space, переговорних кімнат, лаунж-зон і кухні. Від підбору до монтажу кожен елемент продумували так, щоб він підтримував ефективну роботу, комфорт і візуальну цілісність простору.</p>",
-                            "ru": "<p><strong>Клиент:</strong> Danone<br><strong>Локация:</strong> Киев, Украина<br><strong>Площадь:</strong> 1 870 м²<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<p>Задача — полная комплектация офиса фабричной мебелью и мебелью на заказ.</p>\n<p>Мы подобрали и поставили мебель для open space, переговорных комнат, лаунж-зон и кухни. От подбора до монтажа каждый элемент продумывали так, чтобы он поддерживал эффективную работу, комфорт и визуальную целостность пространства.</p>",
-                            "en": "<p><strong>Client:</strong> Danone<br><strong>Location:</strong> Kyiv, Ukraine<br><strong>Area:</strong> 1,870 m²<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<p>The brief was to furnish the entire office with a mix of factory-made and custom furniture.</p>\n<p>We selected and supplied furniture for the open-plan areas, meeting rooms, lounge zones and kitchen. From selection to installation, every element was chosen to support efficient work, comfort and a coherent look across the space.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> Danone — провідна міжнародна компанія з виробництва продуктів харчування, представлена у 130 країнах світу<br><strong>Локація:</strong> Київ, Україна<br><strong>Площа:</strong> 1 870 м²<br><strong>Дизайн:</strong> ZIKZAK Architects<br><strong>Завдання:</strong> повна комплектація офісу кастомними та фабричними меблями, підлогове покриття<br><strong>Меблі:</strong> Omni Space — компанія групи MDT<br><strong>Підлогове покриття:</strong> MDT</p>\n<h3>Меблі</h3>\n<p>Команда Omni Space долучилася до створення комфортного, функціонального й сучасного офісу для Danone.</p>\n<p>Ми реалізували меблеве наповнення для open space-зон, переговорних кімнат, лаунж-зон і кухонної зони.</p>\n<p>Щиро вдячні Danone за довіру та партнерство!</p>",
+                            "ru": "<p><strong>Клиент:</strong> Danone — ведущая международная компания по производству продуктов питания, представленная в 130 странах мира<br><strong>Локация:</strong> Киев, Украина<br><strong>Площадь:</strong> 1 870 м²<br><strong>Дизайн:</strong> ZIKZAK Architects<br><strong>Задача:</strong> полная комплектация офиса кастомной и фабричной мебелью, напольное покрытие<br><strong>Мебель:</strong> Omni Space — компания группы MDT<br><strong>Напольное покрытие:</strong> MDT</p>\n<h3>Мебель</h3>\n<p>Команда Omni Space приняла участие в создании комфортного, функционального и современного офиса для Danone.</p>\n<p>Мы реализовали мебельное наполнение для open space-зон, переговорных комнат, лаунж-зон и кухонной зоны.</p>\n<p>Искренне благодарим Danone за доверие и партнерство!</p>",
+                            "en": "<p><strong>Client:</strong> Danone, a leading international food company present in 130 countries<br><strong>Location:</strong> Kyiv, Ukraine<br><strong>Area:</strong> 1,870 m²<br><strong>Design:</strong> ZIKZAK Architects<br><strong>Task:</strong> full furnishing of the office with custom-made and factory furniture, plus the floor covering<br><strong>Furniture:</strong> Omni Space, an MDT group company<br><strong>Floor covering:</strong> MDT</p>\n<h3>Furniture</h3>\n<p>The Omni Space team contributed to the creation of a comfortable, functional and modern workspace for Danone.</p>\n<p>We delivered furniture solutions for the open-space areas, meeting rooms, lounge zones and the kitchen area. From selection to installation, every element was carefully considered to support efficiency, comfort and the visual coherence of the space.</p>\n<p>We sincerely thank Danone for their trust and partnership!</p>"
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
+                            "@media:proj-danone-01",
                             "@media:proj-danone-02",
                             "@media:proj-danone-03",
-                            "@media:proj-danone-04",
+                            "@media:proj-danone-05",
                             "@media:proj-danone-06",
-                            "@media:proj-danone-09",
-                            "@media:proj-danone-01"
+                            "@media:proj-danone-07",
+                            "@media:proj-danone-08",
+                            "@media:proj-danone-09"
+                        ]
+                    },
+                    {
+                        "bl__item-type": "text",
+                        "bl__item-text": {
+                            "uk": "<h3>Підлогове покриття</h3>\n<p>Підлогове покриття для офісу підібрала MDT. Дизайнери ZIKZAK Architects зонували простір різними способами, зокрема за допомогою підлоги, тож ми підібрали матеріали, які максимально поєднуються між собою та вкладаються без перепадів і видимих переходів.</p>\n<p><strong>Матеріали:</strong></p>\n<ul>\n<li>килимова плитка Forbo Tessera Layout &amp; Outline;</li>\n<li>килимова плитка Forbo Tessera Cloudscape;</li>\n<li>гомогенний вініл Forbo Sphera Energetic;</li>\n<li>гетерогенний вініл Forbo Eternal Material.</li>\n</ul>\n<p><strong>Загальний обсяг:</strong> 1 600 м².</p>\n<p>Хочете створити у своєму офісі щось схоже? Напишіть нам — ми проконсультуємо та допоможемо підібрати матеріали.</p>",
+                            "ru": "<h3>Напольное покрытие</h3>\n<p>Напольное покрытие для офиса подобрала MDT. Дизайнеры ZIKZAK Architects зонировали пространство разными способами, в том числе с помощью пола, поэтому мы подобрали материалы, которые максимально сочетаются между собой и укладываются без перепадов и видимых переходов.</p>\n<p><strong>Материалы:</strong></p>\n<ul>\n<li>ковровая плитка Forbo Tessera Layout &amp; Outline;</li>\n<li>ковровая плитка Forbo Tessera Cloudscape;</li>\n<li>гомогенный винил Forbo Sphera Energetic;</li>\n<li>гетерогенный винил Forbo Eternal Material.</li>\n</ul>\n<p><strong>Общий объем:</strong> 1 600 м².</p>\n<p>Хотите создать в своем офисе что-то похожее? Напишите нам — мы проконсультируем и поможем подобрать материалы.</p>",
+                            "en": "<h3>Floor covering</h3>\n<p>The floor covering for the office was specified by MDT. The ZIKZAK Architects designers zoned the space in several ways, the floor among them, so we chose materials that work together as closely as possible and lay without steps or visible transitions.</p>\n<p><strong>Materials:</strong></p>\n<ul>\n<li>Forbo Tessera Layout &amp; Outline carpet tile;</li>\n<li>Forbo Tessera Cloudscape carpet tile;</li>\n<li>Forbo Sphera Energetic homogeneous vinyl;</li>\n<li>Forbo Eternal Material heterogeneous vinyl.</li>\n</ul>\n<p><strong>Total area:</strong> 1,600 m².</p>\n<p>Would you like something similar in your own office? Get in touch — we will advise you and help you choose the materials.</p>"
+                        }
+                    },
+                    {
+                        "bl__item-type": "collage",
+                        "bl__item-sl": [
+                            "@13423",
+                            "@13425"
                         ]
                     }
                 ]
@@ -450,27 +870,55 @@
             },
             "thumbnail": "@media:proj-law-25",
             "acf": {
-                "proj__prev": "@media:proj-law-24",
+                "proj__prev": "@media:proj-law-25",
                 "proj__us-gr": "@311",
                 "bl__list": [
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> юридична компанія<br><strong>Локація:</strong> БЦ Trilogy, Лімасол, Кіпр<br><strong>Комплектація:</strong> Omni Space і Zest — компанії групи MDT</p>\n<p>Офіс поєднує фабричні меблі європейських брендів і меблі, виготовлені на замовлення. Omni Space підібрала меблі для робочих зон, переговорних і зон відпочинку, а також outdoor-меблі, які продовжують стилістику інтер’єру на відкритих зонах.</p>\n<p>Zest виготовила робочі столи з підйомними механізмами та металевими накладками, що піднімаються разом із конструкцією, стіл із двома підйомними стільницями, а також шафи з поєднанням ДСП, фрезерованого МДФ і вставок з нержавіючої сталі. LED-підсвітка підкреслює архітектуру меблів.</p>\n<p>У результаті вийшов ергономічний і витривалий простір, де меблі працюють як інструмент для комфортної щоденної роботи.</p>",
-                            "ru": "<p><strong>Клиент:</strong> юридическая компания<br><strong>Локация:</strong> БЦ Trilogy, Лимасол, Кипр<br><strong>Комплектация:</strong> Omni Space и Zest — компании группы MDT</p>\n<p>Офис сочетает фабричную мебель европейских брендов и мебель, изготовленную на заказ. Omni Space подобрала мебель для рабочих зон, переговорных и зон отдыха, а также outdoor-мебель, которая продолжает стилистику интерьера на открытых зонах.</p>\n<p>Zest изготовила рабочие столы с подъемными механизмами и металлическими накладками, которые поднимаются вместе с конструкцией, стол с двумя подъемными столешницами, а также шкафы из ДСП, фрезерованного МДФ и вставок из нержавеющей стали. LED-подсветка подчеркивает архитектуру мебели.</p>\n<p>В результате получилось эргономичное и долговечное пространство, где мебель работает как инструмент для комфортной ежедневной работы.</p>",
-                            "en": "<p><strong>Client:</strong> law firm<br><strong>Location:</strong> Trilogy Business Centre, Limassol, Cyprus<br><strong>Furnishing:</strong> Omni Space and Zest, MDT group companies</p>\n<p>The office combines factory furniture from European brands with custom-made pieces. Omni Space selected furniture for the work areas, meeting rooms and lounges, as well as outdoor furniture that carries the interior style onto the open-air areas.</p>\n<p>Zest manufactured height-adjustable desks with metal trims that rise together with the frame, a desk with two independently lifting tops, and cabinets combining chipboard, milled MDF and stainless-steel inserts. LED lighting highlights the architecture of the furniture.</p>\n<p>The result is an ergonomic, durable workspace where the furniture is a tool for comfortable everyday work.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> юридична фірма<br><strong>Локація:</strong> БЦ Trilogy, Лімасол, Кіпр<br><strong>Площа:</strong> 460 м²<br><strong>Завдання:</strong> комплектація меблів для внутрішніх просторів та outdoor-зони<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<h3>Про проєкт</h3>\n<p>Ми забезпечили меблеві рішення для основних робочих зон, переговорних і зон відпочинку, а також підібрали outdoor-меблі, що гармонійно продовжують стиль інтер’єру.</p>\n<p>У центрі проєкту — поєднання функціональності, витриманої естетики та якості європейських брендів.</p>\n<p>Кожне рішення — про комфорт у роботі та візуальну цілісність простору.</p>\n<p>Вдячні клієнту за довіру та можливість реалізувати цей проєкт разом.</p>",
+                            "ru": "<p><strong>Клиент:</strong> юридическая фирма<br><strong>Локация:</strong> БЦ Trilogy, Лимасол, Кипр<br><strong>Площадь:</strong> 460 м²<br><strong>Задача:</strong> комплектация мебели для внутренних пространств и outdoor-зоны<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<h3>О проекте</h3>\n<p>Мы обеспечили мебельные решения для основных рабочих зон, переговорных и зон отдыха, а также подобрали outdoor-мебель, которая гармонично продолжает стиль интерьера.</p>\n<p>В центре проекта — сочетание функциональности, выдержанной эстетики и качества европейских брендов.</p>\n<p>Каждое решение — о комфорте в работе и визуальной целостности пространства.</p>\n<p>Благодарим клиента за доверие и возможность реализовать этот проект вместе.</p>",
+                            "en": "<p><strong>Client:</strong> law firm<br><strong>Location:</strong> Trilogy Business Centre, Limassol, Cyprus<br><strong>Area:</strong> 460 m²<br><strong>Scope:</strong> furniture supply for the indoor spaces and outdoor areas<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<h3>About the project</h3>\n<p>We provided furniture solutions for the key workspaces, meeting rooms and lounge areas, and selected outdoor pieces that seamlessly extend the interior aesthetics.</p>\n<p>At the heart of the project lies the balance between functionality, refined design and the quality of European brands.</p>\n<p>Every detail is thoughtfully curated to ensure comfort, efficiency and a cohesive visual identity of the space.</p>\n<p>We are grateful to our client for the trust and the opportunity to bring this project to life.</p>"
                         }
                     },
                     {
                         "bl__item-type": "slider",
                         "bl__item-sl": [
-                            "@media:proj-law-25",
+                            "@media:proj-law-01",
                             "@media:proj-law-02",
+                            "@media:proj-law-03",
+                            "@media:proj-law-04",
+                            "@media:proj-law-05",
+                            "@media:proj-law-06",
+                            "@media:proj-law-07",
+                            "@media:proj-law-08",
                             "@media:proj-law-09",
+                            "@media:proj-law-10",
+                            "@media:proj-law-11",
+                            "@media:proj-law-12",
+                            "@media:proj-law-13",
                             "@media:proj-law-14",
+                            "@media:proj-law-15",
+                            "@media:proj-law-16",
+                            "@media:proj-law-17",
+                            "@media:proj-law-18",
+                            "@media:proj-law-19",
+                            "@media:proj-law-20",
                             "@media:proj-law-21",
+                            "@media:proj-law-22",
+                            "@media:proj-law-23",
+                            "@media:proj-law-24",
+                            "@media:proj-law-26",
+                            "@media:proj-law-27",
                             "@media:proj-law-28",
-                            "@media:proj-law-31"
+                            "@media:proj-law-29",
+                            "@media:proj-law-30",
+                            "@media:proj-law-31",
+                            "@media:proj-law-32",
+                            "@media:proj-law-33",
+                            "@media:proj-law-34",
+                            "@media:proj-law-35",
+                            "@media:proj-law-36"
                         ]
                     }
                 ]
@@ -479,37 +927,72 @@
         {
             "create": {
                 "type": "projects",
-                "slug": "it-ofis-limasol",
+                "slug": {
+                    "uk": "ofis-pryvatnoyi-kompaniyi-4",
+                    "ru": "ofis-pryvatnoyi-kompaniyi-4",
+                    "en": "private-company-office-3"
+                },
                 "title": {
-                    "uk": "IT-офіс, Лімасол",
-                    "ru": "IT-офис, Лимасол",
-                    "en": "IT company office, Limassol"
+                    "uk": "Офіс приватної компанії",
+                    "ru": "Офис частной компании",
+                    "en": "Private company office"
                 }
             },
             "thumbnail": "@media:proj-it1800-02",
             "acf": {
-                "proj__prev": "@media:proj-it1800-04",
+                "proj__prev": "@media:proj-it1800-02",
                 "proj__us-gr": "@311",
                 "bl__list": [
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> IT-компанія<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Площа:</strong> 2 100 м²<br><strong>Дизайн:</strong> ZIKZAK Architects<br><strong>Комплектація:</strong> Zest і Omni Space — компанії групи MDT</p>\n<p>Комплектація офісу під ключ — від підбору рішень до монтажу. Zest виготовила меблі для робочих місць, конференц-залів, кухонь, зон відпочинку, принт- і кава-пойнтів: робочі та конференц-столи, м’які меблі, вбудовані шафи, локери, тумби, стінові й акустичні панелі, двері прихованого монтажу та металеві стельові конструкції. Omni Space доповнила простір фабричними меблями європейських брендів.</p>\n<p>Для меблів використали фарбований і шпонований МДФ, ДСП, метал, скло, штучний і натуральний камінь та HPL-пластик. Великий обсяг робіт і складні дизайнерські рішення вимагали високої точності на кожному етапі — проєкт реалізували вчасно.</p>",
-                            "ru": "<p><strong>Клиент:</strong> IT-компания<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Площадь:</strong> 2 100 м²<br><strong>Дизайн:</strong> ZIKZAK Architects<br><strong>Комплектация:</strong> Zest и Omni Space — компании группы MDT</p>\n<p>Комплектация офиса под ключ — от подбора решений до монтажа. Zest изготовила мебель для рабочих мест, конференц-залов, кухонь, зон отдыха, принт- и кофе-пойнтов: рабочие и конференц-столы, мягкую мебель, встроенные шкафы, локеры, тумбы, стеновые и акустические панели, двери скрытого монтажа и металлические потолочные конструкции. Omni Space дополнила пространство фабричной мебелью европейских брендов.</p>\n<p>Для мебели использовали окрашенный и шпонированный МДФ, ДСП, металл, стекло, искусственный и натуральный камень и HPL-пластик. Большой объем работ и сложные дизайнерские решения требовали высокой точности на каждом этапе — проект реализовали вовремя.</p>",
-                            "en": "<p><strong>Client:</strong> IT company<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Area:</strong> 2,100 m²<br><strong>Design:</strong> ZIKZAK Architects<br><strong>Furnishing:</strong> Zest and Omni Space, MDT group companies</p>\n<p>A turnkey office fit-out, from selecting solutions to installation. Zest manufactured furniture for the workstations, conference rooms, kitchens, lounges and print and coffee points: work and conference tables, soft seating, built-in storage, lockers, pedestals, wall and acoustic panels, flush-mounted doors and metal ceiling structures. Omni Space complemented the space with factory furniture from European brands.</p>\n<p>The furniture was made from painted and veneered MDF, chipboard, metal, glass, artificial and natural stone, and HPL laminate. The scale of the work and complex design solutions demanded precision at every stage, and the project was delivered on time.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> IT-офіс<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Площа:</strong> 1 800 м²<br><strong>Завдання:</strong> комплектація офісного простору під ключ — від підбору рішень до монтажу, підлогове покриття, фальшпідлога та скляні перегородки<br><strong>Меблі:</strong> Omni Space — компанія групи MDT<br><strong>Підлогове покриття, фальшпідлога, скляні перегородки:</strong> MDT</p>\n<h3>Меблі</h3>\n<p>Ми зібрали рішення, які працюють на бізнес, атмосферу і людей.</p>\n<ul>\n<li>Ергономіка для команд</li>\n<li>Робочі зони, переговорні, лаунжі</li>\n<li>Меблі — європейські бренди</li>\n<li>Повна логістика та супровід</li>\n</ul>\n<p>Цей офіс — приклад, як функціональність і естетика можуть співіснувати в масштабі.</p>",
+                            "ru": "<p><strong>Клиент:</strong> IT-офис<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Площадь:</strong> 1 800 м²<br><strong>Задача:</strong> комплектация офисного пространства под ключ — от подбора решений до монтажа, напольное покрытие, фальшпол и стеклянные перегородки<br><strong>Мебель:</strong> Omni Space — компания группы MDT<br><strong>Напольное покрытие, фальшпол, стеклянные перегородки:</strong> MDT</p>\n<h3>Мебель</h3>\n<p>Мы собрали решения, которые работают на бизнес, атмосферу и людей.</p>\n<ul>\n<li>Эргономика для команд</li>\n<li>Рабочие зоны, переговорные, лаунжи</li>\n<li>Мебель — европейские бренды</li>\n<li>Полная логистика и сопровождение</li>\n</ul>\n<p>Этот офис — пример того, как функциональность и эстетика могут сосуществовать в масштабе.</p>",
+                            "en": "<p><strong>Client:</strong> IT office<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Area:</strong> 1,800 m²<br><strong>Task:</strong> full-cycle office furnishing — from selection to final installation, plus the floor covering, raised floor and glass partitions<br><strong>Furniture:</strong> Omni Space, an MDT group company<br><strong>Floor covering, raised floor, glass partitions:</strong> MDT</p>\n<h3>Furniture</h3>\n<p>We delivered solutions that work for business, atmosphere and people.</p>\n<ul>\n<li>Ergonomics for teams</li>\n<li>Work zones, meeting rooms, lounge areas</li>\n<li>Furniture from European brands</li>\n<li>Full logistics and project coordination</li>\n</ul>\n<p>This office is an example of how functionality and aesthetics can scale together.</p>"
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
-                            "@media:proj-it1800-02",
+                            "@media:proj-it1800-05",
+                            "@media:proj-it1800-04",
+                            "@media:proj-it1800-06",
                             "@media:proj-it1800-03",
-                            "@media:proj-zit-01",
-                            "@media:proj-zit-09",
-                            "@media:proj-zit-11",
-                            "@media:proj-zit-16",
-                            "@media:proj-zit-19",
-                            "@media:proj-zit-25"
+                            "@media:proj-it1800-07"
+                        ]
+                    },
+                    {
+                        "bl__item-type": "text",
+                        "bl__item-text": {
+                            "uk": "<h3>Підлогове покриття</h3>\n<p><strong>Матеріали:</strong></p>\n<ul>\n<li>Allura Flex Sand Cement — 605 м²</li>\n<li>Allura Flex Natural Serene Oak — 426 м²</li>\n<li>Forbo Tessera Diffusion Magnetic Flux — 296 м²</li>\n<li>Allura Decibel Limestone Stromboli — 190 м²</li>\n<li>Tessera Infused Morning Cloud — 152 м²</li>\n<li>Forbo Allura Flex Light Cement — 234 м²</li>\n<li>Tessera Infused Coral Dream — 68 м²</li>\n<li>Sphera SD Light Neutral Grey — 67 м²</li>\n<li>Forbo Allura Flex Charcoal Concrete — 22 м²</li>\n<li>Forbo Sphera SD — 10 м²</li>\n</ul>\n<p>Основне покриття — Allura Flex та Allura Decibel — це модульні вінілові покриття вільного монтажу, які поєднують естетику натуральних матеріалів із довговічністю та простотою укладання. Tessera Infused — килимове покриття, яке забезпечує м’якість і додаткову акустику в робочих зонах.</p>",
+                            "ru": "<h3>Напольное покрытие</h3>\n<p><strong>Материалы:</strong></p>\n<ul>\n<li>Allura Flex Sand Cement — 605 м²</li>\n<li>Allura Flex Natural Serene Oak — 426 м²</li>\n<li>Forbo Tessera Diffusion Magnetic Flux — 296 м²</li>\n<li>Allura Decibel Limestone Stromboli — 190 м²</li>\n<li>Tessera Infused Morning Cloud — 152 м²</li>\n<li>Forbo Allura Flex Light Cement — 234 м²</li>\n<li>Tessera Infused Coral Dream — 68 м²</li>\n<li>Sphera SD Light Neutral Grey — 67 м²</li>\n<li>Forbo Allura Flex Charcoal Concrete — 22 м²</li>\n<li>Forbo Sphera SD — 10 м²</li>\n</ul>\n<p>Основное покрытие — Allura Flex и Allura Decibel — это модульные виниловые покрытия свободной укладки, которые сочетают эстетику натуральных материалов с долговечностью и простотой монтажа. Tessera Infused — ковровое покрытие, которое обеспечивает мягкость и дополнительную акустику в рабочих зонах.</p>",
+                            "en": "<h3>Floor covering</h3>\n<p><strong>Materials:</strong></p>\n<ul>\n<li>Allura Flex Sand Cement — 605 m²</li>\n<li>Allura Flex Natural Serene Oak — 426 m²</li>\n<li>Forbo Tessera Diffusion Magnetic Flux — 296 m²</li>\n<li>Allura Decibel Limestone Stromboli — 190 m²</li>\n<li>Tessera Infused Morning Cloud — 152 m²</li>\n<li>Forbo Allura Flex Light Cement — 234 m²</li>\n<li>Tessera Infused Coral Dream — 68 m²</li>\n<li>Sphera SD Light Neutral Grey — 67 m²</li>\n<li>Forbo Allura Flex Charcoal Concrete — 22 m²</li>\n<li>Forbo Sphera SD — 10 m²</li>\n</ul>\n<p>The main coverings, Allura Flex and Allura Decibel, are loose-lay modular vinyl floors that combine the look of natural materials with durability and easy installation. Tessera Infused is a carpet covering that brings softness and additional acoustic performance to the working areas.</p>"
+                        }
+                    },
+                    {
+                        "bl__item-type": "collage",
+                        "bl__item-sl": [
+                            "@13538",
+                            "@13524",
+                            "@13540",
+                            "@13542"
+                        ]
+                    },
+                    {
+                        "bl__item-type": "text",
+                        "bl__item-text": {
+                            "uk": "<h3>Фальшпідлога</h3>\n<p>Система CBI – CR зі стрингерами 25×30 мм. Загалом реалізовано 2 284 м² фальшпідлоги.</p>\n<p>Система CBI – CR — це ДСП-плити високої щільності, повністю вкриті капсулою з гальванізованої сталі. Таке покриття захищає плиту від вологи та механічних пошкоджень, забезпечуючи довговічність і стабільність конструкції.</p>\n<h3>Скляні перегородки</h3>\n<ul>\n<li>Алюмінієва профільна система з фарбуванням за RAL</li>\n<li>Двоконтурне скління для покращеної звукоізоляції</li>\n<li>Загартоване скло на всю висоту конструкції для безпеки та стильного вигляду</li>\n</ul>\n<p>Скляні перегородки розширюють простір і підсилюють природне освітлення офісу, зберігаючи акустичний комфорт завдяки двоконтурному склінню.</p>",
+                            "ru": "<h3>Фальшпол</h3>\n<p>Система CBI – CR со стрингерами 25×30 мм. Всего реализовано 2 284 м² фальшпола.</p>\n<p>Система CBI – CR — это ДСП-плиты высокой плотности, полностью покрытые капсулой из гальванизированной стали. Такое покрытие защищает плиту от влаги и механических повреждений, обеспечивая долговечность и стабильность конструкции.</p>\n<h3>Стеклянные перегородки</h3>\n<ul>\n<li>Алюминиевая профильная система с покраской по RAL</li>\n<li>Двухконтурное остекление для улучшенной звукоизоляции</li>\n<li>Закаленное стекло на всю высоту конструкции для безопасности и стильного вида</li>\n</ul>\n<p>Стеклянные перегородки расширяют пространство и усиливают естественное освещение офиса, сохраняя акустический комфорт благодаря двухконтурному остеклению.</p>",
+                            "en": "<h3>Raised floor</h3>\n<p>CBI – CR system with 25×30 mm stringers. 2,284 m² of raised flooring was installed in total.</p>\n<p>The CBI – CR system consists of high-density chipboard panels entirely encased in a galvanised steel capsule. That casing protects the panel from moisture and mechanical damage, giving the structure longevity and stability.</p>\n<h3>Glass partitions</h3>\n<ul>\n<li>An aluminium profile system finished to a RAL colour</li>\n<li>Double glazing for improved sound insulation</li>\n<li>Full-height toughened glass for safety and a stylish look</li>\n</ul>\n<p>Glass partitions open a space up and increase the office’s natural light while maintaining acoustic comfort through the double glazing.</p>"
+                        }
+                    },
+                    {
+                        "bl__item-type": "collage",
+                        "bl__item-sl": [
+                            "@13530",
+                            "@13528",
+                            "@13532",
+                            "@13534"
                         ]
                     }
                 ]
@@ -525,27 +1008,29 @@
                     "en": "Cobalt design studio office, Limassol"
                 }
             },
-            "thumbnail": "@media:proj-cobalt-01",
+            "thumbnail": "@media:proj-cobalt-03",
             "acf": {
-                "proj__prev": "@media:proj-cobalt-06",
+                "proj__prev": "@media:proj-cobalt-03",
                 "proj__us-gr": "@311",
                 "bl__list": [
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> студія дизайну інтер’єрів Cobalt<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Площа:</strong> 70 м²<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<p>Цей офіс — візитівка самої студії Cobalt, яка проєктує комерційні та приватні інтер’єри. Завдання — укомплектувати простір відповідно до дизайн-проєкту в стислі терміни та в межах бюджету.</p>\n<p>Ми поставили робочі та переговорні крісла польської фабрики Bejot — стильні, функціональні й органічні в інтер’єрі, де важить кожен квадратний метр.</p>",
-                            "ru": "<p><strong>Клиент:</strong> студия дизайна интерьеров Cobalt<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Площадь:</strong> 70 м²<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<p>Этот офис — визитная карточка самой студии Cobalt, которая проектирует коммерческие и частные интерьеры. Задача — укомплектовать пространство в соответствии с дизайн-проектом в сжатые сроки и в рамках бюджета.</p>\n<p>Мы поставили рабочие и переговорные кресла польской фабрики Bejot — стильные, функциональные и органичные в интерьере, где важен каждый квадратный метр.</p>",
-                            "en": "<p><strong>Client:</strong> Cobalt interior design studio<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Area:</strong> 70 m²<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<p>This office is a showcase for Cobalt itself, a studio that designs commercial and residential interiors. The brief was to furnish the space to the design project on a tight schedule and budget.</p>\n<p>We supplied task and meeting chairs by the Polish manufacturer Bejot — stylish, functional and a natural fit for an interior where every square metre counts.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> офіс дизайн-студії Cobalt<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Площа:</strong> 70 м²<br><strong>Завдання:</strong> в обмежений термін і бюджет зробити комплектацію офісного простору згідно з дизайн-проєктом<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<h3>Про проєкт</h3>\n<p>Цей офіс — візитівка самої студії Cobalt, яка спеціалізується на дизайні комерційних та приватних інтер’єрів.</p>\n<p>Команда Omni Space долучилася до реалізації проєкту, забезпечивши поставку ергономічних крісел для роботи та переговорів.</p>\n<strong>Що ми доставили:</strong> робочі та переговорні крісла від польської фабрики Bejot — стильні, функціональні, ідеально інтегровані в інтер’єр простору, де кожен квадратний метр має значення.",
+                            "ru": "<p><strong>Клиент:</strong> офис дизайн-студии Cobalt<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Площадь:</strong> 70 м²<br><strong>Задача:</strong> в ограниченные сроки и бюджет выполнить комплектацию офисного пространства согласно дизайн-проекту<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<h3>О проекте</h3>\n<p>Этот офис — визитная карточка самой студии Cobalt, которая специализируется на дизайне коммерческих и частных интерьеров.</p>\n<p>Команда Omni Space присоединилась к реализации проекта, обеспечив поставку эргономичных кресел для работы и переговоров.</p>\n<strong>Что мы доставили:</strong> рабочие и переговорные кресла польской фабрики Bejot — стильные, функциональные, идеально интегрированные в интерьер пространства, где каждый квадратный метр имеет значение.",
+                            "en": "<p><strong>Client:</strong> Cobalt Design Studio<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Area:</strong> 70 m²<br><strong>Task:</strong> to furnish the office space in line with the design project, within a limited timeframe and budget<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<h3>About the project</h3>\n<p>This office is a showcase for Cobalt Studio itself — a team specialising in commercial and residential interior design.</p>\n<p>The Omni Space team joined the project by supplying ergonomic chairs for both the workspaces and the meeting areas.</p>\n<strong>What we delivered:</strong> task and meeting chairs by the Polish brand Bejot — stylish, functional and perfectly integrated into an interior where every square metre counts."
                         }
                     },
                     {
                         "bl__item-type": "slider",
                         "bl__item-sl": [
                             "@media:proj-cobalt-01",
-                            "@media:proj-cobalt-03",
+                            "@media:proj-cobalt-02",
+                            "@media:proj-cobalt-04",
+                            "@media:proj-cobalt-05",
                             "@media:proj-cobalt-06",
                             "@media:proj-cobalt-07",
-                            "@media:proj-cobalt-05"
+                            "@media:proj-cobalt-08"
                         ]
                     }
                 ]
@@ -563,29 +1048,57 @@
             },
             "thumbnail": "@media:proj-law2-01",
             "acf": {
-                "proj__prev": "@media:proj-law2-28",
+                "proj__prev": "@media:proj-law2-01",
                 "proj__us-gr": "@311",
                 "bl__list": [
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> юридична компанія<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<p>Офіс юридичної компанії в Лімасолі став результатом роботи кількох команд. Omni Space виконала часткову комплектацію простору: підібрала меблі європейських фабрик, що поєднують функціональність, якість і сучасну естетику.</p>\n<p>Наша мета — щоб кожен елемент гармонійно вписувався в архітектуру офісу та підтримував комфортне робоче середовище для команди.</p>",
-                            "ru": "<p><strong>Клиент:</strong> юридическая компания<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<p>Офис юридической компании в Лимасоле стал результатом работы нескольких команд. Omni Space выполнила частичную комплектацию пространства: подобрала мебель европейских фабрик, которая сочетает функциональность, качество и современную эстетику.</p>\n<p>Наша цель — чтобы каждый элемент гармонично вписывался в архитектуру офиса и поддерживал комфортную рабочую среду для команды.</p>",
-                            "en": "<p><strong>Client:</strong> law firm<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<p>This law firm office in Limassol was the work of several teams. Omni Space handled part of the furnishing, selecting furniture from European manufacturers that combines function, quality and a contemporary look.</p>\n<p>The aim was for every piece to sit naturally within the office architecture and support a comfortable working environment for the team.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> юридична фірма<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Завдання:</strong> часткова комплектація офісного простору меблями<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<h3>Про проєкт</h3>\n<p>Офіс юридичної компанії у Лімасолі став результатом роботи кількох команд, і ми раді бути частиною цього процесу.</p>\n<p>Команда Omni Space реалізувала часткову комплектацію простору — підібрала меблі від європейських фабрик, що поєднують функціональність, якість і сучасну естетику.</p>\n<p>Наша мета — щоб кожен елемент гармонійно вписувався в архітектуру офісу та підтримував комфортне робоче середовище для команди GR8 Tech.</p>",
+                            "ru": "<p><strong>Клиент:</strong> юридическая фирма<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Задача:</strong> частичная комплектация офисного пространства мебелью<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<h3>О проекте</h3>\n<p>Офис юридической компании в Лимасоле стал результатом работы нескольких команд, и мы рады быть частью этого процесса.</p>\n<p>Команда Omni Space реализовала частичную комплектацию пространства — подобрала мебель европейских фабрик, которая сочетает функциональность, качество и современную эстетику.</p>\n<p>Наша цель — чтобы каждый элемент гармонично вписывался в архитектуру офиса и поддерживал комфортную рабочую среду для команды GR8 Tech.</p>",
+                            "en": "<p><strong>Client:</strong> law firm<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Scope:</strong> partial office furniture fit-out<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<h3>About the project</h3>\n<p>This law firm office in Limassol is the result of several teams’ work, and we are delighted to be part of the process.</p>\n<p>The Omni Space team handled a partial fit-out, selecting furniture from European manufacturers that combines functionality, quality and contemporary aesthetics.</p>\n<p>Our goal was for every element to complement the office design seamlessly and support a comfortable, efficient workspace for the GR8 Tech team.</p>"
                         }
                     },
                     {
                         "bl__item-type": "slider",
                         "bl__item-sl": [
-                            "@media:proj-law2-01",
-                            "@media:proj-law2-28",
+                            "@media:proj-law2-02",
+                            "@media:proj-law2-03",
                             "@media:proj-law2-04",
-                            "@media:proj-law2-20",
+                            "@media:proj-law2-05",
                             "@media:proj-law2-06",
-                            "@media:proj-law2-24",
-                            "@media:proj-law2-32",
+                            "@media:proj-law2-07",
+                            "@media:proj-law2-08",
+                            "@media:proj-law2-09",
+                            "@media:proj-law2-10",
+                            "@media:proj-law2-11",
+                            "@media:proj-law2-12",
                             "@media:proj-law2-13",
-                            "@media:proj-law2-38"
+                            "@media:proj-law2-14",
+                            "@media:proj-law2-15",
+                            "@media:proj-law2-16",
+                            "@media:proj-law2-17",
+                            "@media:proj-law2-18",
+                            "@media:proj-law2-19",
+                            "@media:proj-law2-20",
+                            "@media:proj-law2-21",
+                            "@media:proj-law2-22",
+                            "@media:proj-law2-23",
+                            "@media:proj-law2-24",
+                            "@media:proj-law2-25",
+                            "@media:proj-law2-26",
+                            "@media:proj-law2-27",
+                            "@media:proj-law2-28",
+                            "@media:proj-law2-29",
+                            "@media:proj-law2-30",
+                            "@media:proj-law2-31",
+                            "@media:proj-law2-32",
+                            "@media:proj-law2-33",
+                            "@media:proj-law2-34",
+                            "@media:proj-law2-36",
+                            "@media:proj-law2-37",
+                            "@media:proj-law2-38",
+                            "@media:proj-law2-39"
                         ]
                     }
                 ]
@@ -605,7 +1118,7 @@
                     "en": "400 m² IT office, Limassol"
                 }
             },
-            "thumbnail": "@media:proj-it400-04",
+            "thumbnail": "@media:proj-it400-01",
             "acf": {
                 "proj__prev": "@media:proj-it400-01",
                 "proj__us-gr": "@311",
@@ -613,18 +1126,17 @@
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<p><strong>Клієнт:</strong> IT-компанія<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Площа:</strong> 400 м²<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<p>Omni Space взяла участь у частковій комплектації нового офісу IT-компанії: підібрала меблі європейських брендів, організувала робочі зони, переговорні та лаунжі, а також забезпечила доставку й монтаж.</p>\n<p>Результат — функціональний і комфортний офіс, готовий до щоденної роботи команди, де меблі сприяють продуктивності та зручності.</p>",
-                            "ru": "<p><strong>Клиент:</strong> IT-компания<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Площадь:</strong> 400 м²<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<p>Omni Space приняла участие в частичной комплектации нового офиса IT-компании: подобрала мебель европейских брендов, организовала рабочие зоны, переговорные и лаунжи, а также обеспечила доставку и монтаж.</p>\n<p>Результат — функциональный и комфортный офис, готовый к ежедневной работе команды, где мебель способствует продуктивности и удобству.</p>",
-                            "en": "<p><strong>Client:</strong> IT company<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Area:</strong> 400 m²<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<p>Omni Space took part in furnishing a new office for an IT company: it selected furniture from European brands, laid out the work areas, meeting rooms and lounges, and handled delivery and installation.</p>\n<p>The result is a functional, comfortable office ready for the team’s everyday work, with furniture that supports productivity and ease.</p>"
+                            "uk": "<p><strong>Клієнт:</strong> IT-офіс<br><strong>Локація:</strong> Лімасол, Кіпр<br><strong>Площа:</strong> 400 м²<br><strong>Робочих місць:</strong> 60<br><strong>Термін реалізації:</strong> 8 тижнів<br><strong>Завдання:</strong> комплектація офісного простору меблями<br><strong>Комплектація:</strong> Omni Space — компанія групи MDT</p>\n<h3>Про проєкт</h3>\n<p>Omni Space взяла участь у частковій комплектації нового офісу IT-компанії.</p>\n<p>Ми підібрали меблі європейських брендів, організували робочі зони, переговорні та лаунжі, а також забезпечили доставку та монтаж.</p>\n<p>Результат — функціональний та комфортний офіс, готовий до щоденної роботи команди, де меблі сприяють продуктивності та зручності.</p>",
+                            "ru": "<p><strong>Клиент:</strong> IT-офис<br><strong>Локация:</strong> Лимасол, Кипр<br><strong>Площадь:</strong> 400 м²<br><strong>Рабочих мест:</strong> 60<br><strong>Срок реализации:</strong> 8 недель<br><strong>Задача:</strong> комплектация офисного пространства мебелью<br><strong>Комплектация:</strong> Omni Space — компания группы MDT</p>\n<h3>О проекте</h3>\n<p>Omni Space приняла участие в частичной комплектации нового офиса IT-компании.</p>\n<p>Мы подобрали мебель европейских брендов, организовали рабочие зоны, переговорные и лаунжи, а также обеспечили доставку и монтаж.</p>\n<p>Результат — функциональный и комфортный офис, готовый к ежедневной работе команды, где мебель способствует продуктивности и удобству.</p>",
+                            "en": "<p><strong>Client:</strong> IT office<br><strong>Location:</strong> Limassol, Cyprus<br><strong>Area:</strong> 400 m²<br><strong>Workplaces:</strong> 60<br><strong>Timeline:</strong> 8 weeks<br><strong>Scope:</strong> office furniture fit-out<br><strong>Furnishing:</strong> Omni Space, an MDT group company</p>\n<h3>About the project</h3>\n<p>Omni Space took part in the partial fit-out of a new office for an IT company.</p>\n<p>We selected furniture from European brands, organised the workstations, meeting rooms and lounge areas, and managed delivery and installation.</p>\n<p>The result is a functional, comfortable office, ready for the team’s daily work, where the furniture supports both productivity and convenience.</p>"
                         }
                     },
                     {
                         "bl__item-type": "slider",
                         "bl__item-sl": [
-                            "@media:proj-it400-01",
-                            "@media:proj-it400-04",
                             "@media:proj-it400-02",
                             "@media:proj-it400-03",
+                            "@media:proj-it400-04",
                             "@media:proj-it400-05",
                             "@media:proj-it400-06"
                         ]

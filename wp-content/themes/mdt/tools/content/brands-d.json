@@ -377,7 +377,9 @@
                 ],
                 "p__g": [
                     "@media:p-i4mariani-royal-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.i4mariani.com/product/royal/"
             }
         },
         {
@@ -421,7 +423,9 @@
                 ],
                 "p__g": [
                     "@media:p-i4mariani-congress-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.i4mariani.com/product/congress/"
             }
         },
         {
@@ -478,7 +482,9 @@
                 "p__g": [
                     "@media:p-i4mariani-sella-lounge-1",
                     "@media:p-i4mariani-sella-lounge-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.i4mariani.com/product/sella-lounge/"
             }
         },
         {
@@ -505,10 +511,14 @@
                         "bl__item-cl-list": [
                             "@product:i4mariani-royal",
                             "@product:i4mariani-congress",
-                            "@product:i4mariani-sella-lounge"
+                            "@product:i4mariani-meteora",
+                            "@product:i4mariani-sella-lounge",
+                            "@product:i4mariani-silhouette"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.i4mariani.com/"
             }
         },
         {
@@ -565,7 +575,9 @@
                 "p__g": [
                     "@media:p-flexform-feel-good-1",
                     "@media:p-flexform-feel-good-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.flexform.it/en/products/indoor/all-products/armchairs/feel-good"
             }
         },
         {
@@ -622,7 +634,9 @@
                 "p__g": [
                     "@media:p-flexform-desco-1",
                     "@media:p-flexform-desco-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.flexform.it/en/products/indoor/all-products/tables/desco"
             }
         },
         {
@@ -679,7 +693,9 @@
                 "p__g": [
                     "@media:p-flexform-oasis-1",
                     "@media:p-flexform-oasis-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.flexform.it/en/products/outdoor/all-products/sofas/sectional-sofas/oasis"
             }
         },
         {
@@ -706,10 +722,13 @@
                         "bl__item-cl-list": [
                             "@product:flexform-feel-good",
                             "@product:flexform-desco",
-                            "@product:flexform-oasis"
+                            "@product:flexform-oasis",
+                            "@product:flexform-vulcano"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.flexform.it/"
             }
         },
         {
@@ -753,7 +772,9 @@
                 ],
                 "p__g": [
                     "@media:p-poliform-concorde-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.poliform.it/en/products/concorde-desks/"
             }
         },
         {
@@ -810,7 +831,9 @@
                 "p__g": [
                     "@media:p-poliform-attimo-1",
                     "@media:p-poliform-attimo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.poliform.it/us/products/attimo-armchair/"
             }
         },
         {
@@ -854,7 +877,9 @@
                 ],
                 "p__g": [
                     "@media:p-poliform-curve-outdoor-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.poliform.it/us/products/curve-table-outdoor/"
             }
         },
         {
@@ -884,7 +909,9 @@
                             "@product:poliform-curve-outdoor"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.poliform.it/"
             }
         },
         {
@@ -928,7 +955,9 @@
                 ],
                 "p__g": [
                     "@media:p-bralco-sile-4-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/prodotti/scrivania/"
             }
         },
         {
@@ -972,7 +1001,9 @@
                 ],
                 "p__g": [
                     "@media:p-bralco-feel-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/prodotti/sedia_feel/"
             }
         },
         {
@@ -998,10 +1029,16 @@
                         "bl__item-type": "cl",
                         "bl__item-cl-list": [
                             "@product:bralco-sile-4",
-                            "@product:bralco-feel"
+                            "@product:bralco-sile-meeting",
+                            "@product:bralco-feel",
+                            "@product:bralco-my-belle",
+                            "@product:bralco-my-belle-low",
+                            "@product:bralco-loopy-desk"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/"
             }
         },
         {
@@ -1058,7 +1095,9 @@
                 "p__g": [
                     "@media:p-okamura-contessa-ii-1",
                     "@media:p-okamura-contessa-ii-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.okamura.com/products/contessa-ii/"
             }
         },
         {
@@ -1127,7 +1166,9 @@
                 "p__g": [
                     "@media:p-okamura-finora-1",
                     "@media:p-okamura-finora-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.okamura.com/products/finora/"
             }
         },
         {
@@ -1184,7 +1225,9 @@
                 "p__g": [
                     "@media:p-okamura-risefit-iii-1",
                     "@media:p-okamura-risefit-iii-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.okamura.com/products/risefit-iii/"
             }
         },
         {
@@ -1211,10 +1254,13 @@
                         "bl__item-cl-list": [
                             "@product:okamura-contessa-ii",
                             "@product:okamura-finora",
-                            "@product:okamura-risefit-iii"
+                            "@product:okamura-risefit-iii",
+                            "@product:okamura-sylphy"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.okamura.com/"
             }
         },
         {
@@ -1271,7 +1317,9 @@
                 "p__g": [
                     "@media:p-bontempi-echo-1",
                     "@media:p-bontempi-echo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bontempi.it/en/echo-2075/"
             }
         },
         {
@@ -1316,7 +1364,9 @@
                 "p__g": [
                     "@media:p-bontempi-tessa-1",
                     "@media:p-bontempi-tessa-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bontempi.it/en/tessa-1599/"
             }
         },
         {
@@ -1345,7 +1395,9 @@
                             "@product:bontempi-tessa"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bontempi.it/"
             }
         },
         {
@@ -1402,7 +1454,9 @@
                 "p__g": [
                     "@media:p-arper-catifa-53-1",
                     "@media:p-arper-catifa-53-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.arper.com/en_GB/collections/catifa-53.html"
             }
         },
         {
@@ -1447,7 +1501,9 @@
                 "p__g": [
                     "@media:p-arper-kiik-1",
                     "@media:p-arper-kiik-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.arper.com/en_GB/collections/kiik.html"
             }
         },
         {
@@ -1504,7 +1560,9 @@
                 "p__g": [
                     "@media:p-arper-nuur-1",
                     "@media:p-arper-nuur-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.arper.com/en_GB/collections/nuur.html"
             }
         },
         {
@@ -1549,7 +1607,9 @@
                 "p__g": [
                     "@media:p-arper-parentesit-1",
                     "@media:p-arper-parentesit-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.arper.com/en_GB/collections/parentesit.html"
             }
         },
         {
@@ -1580,7 +1640,9 @@
                             "@product:arper-parentesit"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.arper.com/"
             }
         },
         {
@@ -1637,7 +1699,9 @@
                 "p__g": [
                     "@media:p-sancal-tortuga-1",
                     "@media:p-sancal-tortuga-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://sancal.com/en/lounge-chair-tortuga/"
             }
         },
         {
@@ -1694,7 +1758,9 @@
                 "p__g": [
                     "@media:p-sancal-collar-1",
                     "@media:p-sancal-collar-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://sancal.com/en/office-chair-collar/"
             }
         },
         {
@@ -1751,7 +1817,9 @@
                 "p__g": [
                     "@media:p-sancal-bold-1",
                     "@media:p-sancal-bold-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://sancal.com/en/table-bold/"
             }
         },
         {
@@ -1781,7 +1849,9 @@
                             "@product:sancal-bold"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://sancal.com/"
             }
         },
         {
@@ -1825,7 +1895,9 @@
                 ],
                 "p__g": [
                     "@media:p-bla-station-bob-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://blastation.com/family/bob"
             }
         },
         {
@@ -1870,7 +1942,9 @@
                 "p__g": [
                     "@media:p-bla-station-arc-1",
                     "@media:p-bla-station-arc-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://blastation.com/family/acoustic-family"
             }
         },
         {
@@ -1899,7 +1973,9 @@
                             "@product:bla-station-arc"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://blastation.com/"
             }
         }
     ]

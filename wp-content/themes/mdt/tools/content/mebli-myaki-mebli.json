@@ -1,9 +1,18 @@
 {
     "_readme": [
         "Page «М’які меблі» (/category/mebli/myaki-mebli/) and its products. uk written from manufacturer data; ru and en are translations.",
-        "Products and photos: bejot.eu (source per image under \"media\"). Page photo: Omni Space law-firm project, Trilogy (see mebli-common.json)."
+        "Products and photos: bejot.eu (source per image under \"media\"). Page photo: Omni Space law-firm project, Trilogy (see mebli-common.json).",
+        "Six products from the client (Nov 2026): Audo The Seal, Noti Daaz, Marelli Kyle, Bejot Booi:workstation BO WS, Diemme Musa, Bejot Tables:ovall TB OA M H; photos supplied by the client (Musa cropped to 1000:832, The Seal and Daaz extended to it; Ovall re-framed 2026-12-04 at the client's request so the whole table incl. its base shows: p-bejot-ovall-2, sides of the sofa/floor stretched slightly to reach the ratio), facts from the linked manufacturer pages.",
+        "2026-12-03: the client put True Design Sibillino and Not in place of the 7th and 8th cards (Bejot Fora_office and Clip, which leave this page's card list but stay published). Sibillino's lifestyle photo cropped to the sofa at 1000:832; Not's white-background photo extended to it. Texts from the manufacturer pages.",
+        "2026-12-07: page photo replaced with a client-supplied lounge photo (cat-myaki-mebli-1: brown modular sofa, armchairs and side table in front of a green neon wall); proj-law-24 stays in the project gallery.",
+        "2026-12-07: Noti Daaz card photo replaced with a client-supplied one (p-noti-daaz-2: terracotta corner sofa with a coffee table; the plain floor at the bottom stretched to reach 1000:832, nothing cropped)."
     ],
     "media": {
+        "cat-myaki-mebli-1": {
+            "file": "cat-myaki-mebli-1.jpg",
+            "title": "Лаунж-зона з модульним диваном і кріслами",
+            "source": "client-supplied photo, 2026-12-07"
+        },
         "p-bejot-fora-office-1": {
             "file": "p-bejot-fora-office-1.jpg",
             "title": "Bejot Fora_office FO 423",
@@ -53,6 +62,46 @@
             "file": "p-bejot-nubi-2.jpg",
             "title": "Bejot Nubi NB PO18",
             "source": "https://www.bejot.eu/en/product/nubi-pouffes-and-sofas/model/nb-po18"
+        },
+        "p-audo-the-seal-1": {
+            "file": "p-audo-the-seal-1.jpg",
+            "title": "Audo The Seal",
+            "source": "https://audocph.com/products/the-seal-lounge-chair-low-back"
+        },
+        "p-noti-daaz-2": {
+            "file": "p-noti-daaz-2.jpg",
+            "title": "Noti Daaz",
+            "source": "client-supplied photo, 2026-12-07 (collection page: https://www.noti.pl/en/furniture/collections/daaz)"
+        },
+        "p-marelli-kyle-1": {
+            "file": "p-marelli-kyle-1.jpg",
+            "title": "Marelli Kyle",
+            "source": "https://giuliomarelli.com/products/kyle/?lang=en"
+        },
+        "p-bejot-booi-ws-1": {
+            "file": "p-bejot-booi-ws-1.jpg",
+            "title": "Bejot Booi:workstation BO WS",
+            "source": "https://www.bejot.eu/en/product/booi-workstation-acoustic-armchair/model/bo-ws"
+        },
+        "p-diemme-musa-1": {
+            "file": "p-diemme-musa-1.jpg",
+            "title": "Diemme Musa",
+            "source": "https://www.diemmeoffice.com/en/collections/musa/"
+        },
+        "p-bejot-ovall-2": {
+            "file": "p-bejot-ovall-2.jpg",
+            "title": "Bejot Tables:ovall TB OA M H",
+            "source": "https://www.bejot.eu/en/product/tables-ovall-side-tables/model/tb-oa-m-h"
+        },
+        "p-true-design-sibillino-1": {
+            "file": "p-true-design-sibillino-1.jpg",
+            "title": "True Design Sibillino",
+            "source": "https://www.truedesign.it/en/products/sibillino/"
+        },
+        "p-true-design-not-1": {
+            "file": "p-true-design-not-1.jpg",
+            "title": "True Design Not",
+            "source": "https://www.truedesign.it/en/products/not/"
         }
     },
     "defaults": {
@@ -151,7 +200,9 @@
                 "p__g": [
                     "@media:p-bejot-fora-office-1",
                     "@media:p-bejot-fora-office-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/fora-ofice-modular-sofas/model/fo-423"
             }
         },
         {
@@ -233,7 +284,9 @@
                 "p__g": [
                     "@media:p-bejot-clip-1",
                     "@media:p-bejot-clip-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/clip-lounge-sofas/model/cl-502"
             }
         },
         {
@@ -295,7 +348,9 @@
                 "p__g": [
                     "@media:p-bejot-barbara-1",
                     "@media:p-bejot-barbara-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/barbara-timeless-lounge-chair/model/br-230"
             }
         },
         {
@@ -365,7 +420,9 @@
                 "p__g": [
                     "@media:p-bejot-vieni-1",
                     "@media:p-bejot-vieni-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/vieni-lounge-chairs/model/ve-w-742"
             }
         },
         {
@@ -447,16 +504,542 @@
                 "p__g": [
                     "@media:p-bejot-nubi-1",
                     "@media:p-bejot-nubi-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/nubi-pouffes-and-sofas/model/nb-po18"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "audo-the-seal",
+                "title": "Audo The Seal"
+            },
+            "thumbnail": "@media:p-audo-the-seal-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "The Seal — лаунж-крісло за дизайном Іба Кофод-Ларсена: оббита чаша ніби ширяє в дерев’яному каркасі з виразно нахиленими підлокітниками. Це версія з низькою спинкою; є також модель із високою. Каркас — дуб або горіх, оббивка — тканина чи шкіра.",
+                    "ru": "The Seal — лаунж-кресло по дизайну Иба Кофод-Ларсена: обитая чаша словно парит в деревянном каркасе с выразительно наклоненными подлокотниками. Это версия с низкой спинкой; есть также модель с высокой. Каркас — дуб или орех, обивка — ткань или кожа.",
+                    "en": "The Seal is a lounge chair designed by Ib Kofod-Larsen: an upholstered shell that seems to float in a wooden frame with distinctively angled arms. This is the low-back version; a high-back model is also available. The frame is oak or walnut, upholstered in fabric or leather."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Audo Copenhagen (Данія)",
+                            "ru": "Audo Copenhagen (Дания)",
+                            "en": "Audo Copenhagen (Denmark)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Лаунж-крісло",
+                            "ru": "Лаунж-кресло",
+                            "en": "Lounge chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Ib Kofod-Larsen"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "дуб або горіх",
+                            "ru": "дуб или орех",
+                            "en": "oak or walnut"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-audo-the-seal-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://audocph.com/products/the-seal-lounge-chair-low-back"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "noti-daaz",
+                "title": "Noti Daaz"
+            },
+            "thumbnail": "@media:p-noti-daaz-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Daaz — модульний диван Noti за дизайном Пйотра Кухцінського, невимушене прочитання класичного честерфілда. М’які лінії, заокруглені підлокітники й спинки та багато модулів дають змогу скласти і невелику групу, і велику відкриту композицію. Оббивка — тканина.",
+                    "ru": "Daaz — модульный диван Noti по дизайну Петра Кухциньского, непринужденное прочтение классического честерфилда. Мягкие линии, скругленные подлокотники и спинки и множество модулей позволяют собрать и небольшую группу, и большую открытую композицию. Обивка — ткань.",
+                    "en": "Daaz is a modular Noti sofa designed by Piotr Kuchciński, a casual take on the classic Chesterfield. Soft lines, curved armrests and backs and a wide choice of modules make up anything from a small set to a large open layout. Upholstered in fabric."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Noti (Польща)",
+                            "ru": "Noti (Польша)",
+                            "en": "Noti (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Модульний диван",
+                            "ru": "Модульный диван",
+                            "en": "Modular sofa"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Piotr Kuchciński"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Оббивка",
+                            "ru": "Обивка",
+                            "en": "Upholstery"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "тканина",
+                            "ru": "ткань",
+                            "en": "fabric"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-noti-daaz-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/daaz"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "marelli-kyle",
+                "title": "Marelli Kyle"
+            },
+            "thumbnail": "@media:p-marelli-kyle-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Kyle — скульптурний мінімалістичний столик, який ставлять поруч із диваном. Основа — єдиний металевий лист, зігнутий і зварений, стільниця — мармур. Є багато поєднань матеріалів і кольорів.",
+                    "ru": "Kyle — скульптурный минималистичный столик, который ставят рядом с диваном. Основание — единый металлический лист, согнутый и сваренный, столешница — мрамор. Есть множество сочетаний материалов и цветов.",
+                    "en": "Kyle is a sculptural, minimalist table made to stand beside a sofa. The base is a single sheet of metal, folded and welded, and the top is marble. It comes in a wide range of material and colour combinations."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Marelli (Італія)",
+                            "ru": "Marelli (Италия)",
+                            "en": "Marelli (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Приставний столик",
+                            "ru": "Приставной столик",
+                            "en": "Side table"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Стільниця",
+                            "ru": "Столешница",
+                            "en": "Tabletop"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "мармур",
+                            "ru": "мрамор",
+                            "en": "marble"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Основа",
+                            "ru": "Основание",
+                            "en": "Base"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "метал",
+                            "ru": "металл",
+                            "en": "metal"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-marelli-kyle-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://giuliomarelli.com/products/kyle/?lang=en"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bejot-booi-workstation-bo-ws",
+                "title": "Bejot Booi:workstation BO WS"
+            },
+            "thumbnail": "@media:p-bejot-booi-ws-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Booi:workstation — компактне робоче місце: крісло й рухома стільниця за вигнутою акустичною стінкою, що закриває користувача майже з усіх боків. Передбачено LED-світильник і розетку 230 В. Чаша крісла — повністю оббита або зі шпоном дуба чи американського горіха.",
+                    "ru": "Booi:workstation — компактное рабочее место: кресло и подвижная столешница за изогнутой акустической стенкой, закрывающей пользователя почти со всех сторон. Предусмотрены LED-светильник и розетка 230 В. Чаша кресла — полностью обитая или со шпоном дуба либо американского ореха.",
+                    "en": "Booi:workstation is a compact workplace: an armchair and a movable tabletop behind a curved acoustic wall that shields the user on nearly all sides, with an LED light and a 230 V socket. The seat shell is fully upholstered or veneered in oak or American walnut."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bejot (Польща)",
+                            "ru": "Bejot (Польша)",
+                            "en": "Bejot (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Акустичне крісло",
+                            "ru": "Акустическое кресло",
+                            "en": "Acoustic armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "сталь, порошкове фарбування",
+                            "ru": "сталь, порошковая покраска",
+                            "en": "powder-coated steel"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bejot-booi-ws-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/booi-workstation-acoustic-armchair/model/bo-ws"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "diemme-musa",
+                "title": "Diemme Musa"
+            },
+            "thumbnail": "@media:p-diemme-musa-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Musa — лаунж-крісло Diemme з високою спинкою для кабінетів керівників, лаунж-зон і житлових інтер’єрів, дизайн Джорджо Гуріолі (2023). Сидіння й спинка рухаються завдяки важелю під сидінням; крісло обертається на чотирипроменевій алюмінієвій базі. Оббивка — тканина або шкіра, є відповідний пуф.",
+                    "ru": "Musa — лаунж-кресло Diemme с высокой спинкой для кабинетов руководителей, лаунж-зон и жилых интерьеров, дизайн Джорджо Гуриоли (2023). Сиденье и спинка двигаются благодаря рычагу под сиденьем; кресло вращается на четырехлучевой алюминиевой базе. Обивка — ткань или кожа, есть соответствующий пуф.",
+                    "en": "Musa is a high-backed Diemme lounge chair for executive offices, lounge areas and homes, designed by Giorgio Gurioli (2023). The seat and back move with a lever under the seat, and the chair swivels on a four-spoke aluminium base. Upholstered in fabric or leather, with a matching pouf."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Diemme (Італія)",
+                            "ru": "Diemme (Италия)",
+                            "en": "Diemme (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Лаунж-крісло",
+                            "ru": "Лаунж-кресло",
+                            "en": "Lounge chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Giorgio Gurioli"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Оббивка",
+                            "ru": "Обивка",
+                            "en": "Upholstery"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "тканина або шкіра",
+                            "ru": "ткань или кожа",
+                            "en": "fabric or leather"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-diemme-musa-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/musa/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bejot-tables-ovall-tb-oa-m-h",
+                "title": "Bejot Tables:ovall TB OA M H"
+            },
+            "thumbnail": "@media:p-bejot-ovall-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Tables:ovall — легкі приставні столики за дизайном Каспера Мосе, які просто пересунути до дивана чи крісла. Овальна стільниця, залежно від моделі, — метал або масив дуба, основа — метал із порошковим фарбуванням. У колекції є дві фіксовані висоти й модель із регулюванням.",
+                    "ru": "Tables:ovall — легкие приставные столики по дизайну Каспера Мосе, которые просто передвинуть к дивану или креслу. Овальная столешница, в зависимости от модели, — металл или массив дуба, основание — металл с порошковой покраской. В коллекции есть две фиксированные высоты и модель с регулировкой.",
+                    "en": "Tables:ovall are light side tables designed by Kasper Mose, easy to move up to a sofa or armchair. Depending on the model the oval top is metal or solid oak, on a powder-coated metal base. The collection has two fixed heights and a height-adjustable version."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bejot (Польща)",
+                            "ru": "Bejot (Польша)",
+                            "en": "Bejot (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Приставний столик",
+                            "ru": "Приставной столик",
+                            "en": "Side table"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Kasper Mose"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Стільниця",
+                            "ru": "Столешница",
+                            "en": "Tabletop"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "метал або масив дуба",
+                            "ru": "металл или массив дуба",
+                            "en": "metal or solid oak"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bejot-ovall-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/tables-ovall-side-tables/model/tb-oa-m-h"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "true-design-sibillino",
+                "title": "True Design Sibillino"
+            },
+            "thumbnail": "@media:p-true-design-sibillino-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Sibillino — колекція м’яких меблів True Design від студії E-ggs, компактніша версія лінії Sibylla: дво- й тримісні дивани, зокрема вигнуті, та крісло, що обертається на 360°. Дерев’яний каркас обтягнуто поліуретановою піною різної щільності, сидіння лежить на еластичних ременях, а прострочені лінії оболонки підкреслюють округлу форму. Підходить для лаунж-зон, офісів і готелів.",
+                    "ru": "Sibillino — коллекция мягкой мебели True Design от студии E-ggs, более компактная версия линии Sibylla: двух- и трехместные диваны, в том числе изогнутые, и кресло, вращающееся на 360°. Деревянный каркас обтянут пенополиуретаном разной плотности, сиденье лежит на эластичных ремнях, а прострочка оболочки подчеркивает округлую форму. Подходит для лаунж-зон, офисов и отелей.",
+                    "en": "Sibillino is a True Design soft seating collection by E-ggs studio, a more compact take on the Sibylla line: two- and three-seater sofas, including curved ones, and an armchair that swivels through 360°. The wooden frame is wrapped in polyurethane foam of different densities, the seat rests on elastic straps, and stitched lines on the shell bring out its rounded shape. It suits lounges, offices and hotels."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "True Design (Італія)",
+                            "ru": "True Design (Италия)",
+                            "en": "True Design (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Дивани та крісло",
+                            "ru": "Диваны и кресло",
+                            "en": "Sofas and armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "E-ggs"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "дерев’яний каркас, поліуретанова піна",
+                            "ru": "деревянный каркас, пенополиуретан",
+                            "en": "wooden frame, polyurethane foam"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-true-design-sibillino-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/sibillino/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "true-design-not",
+                "title": "True Design Not"
+            },
+            "thumbnail": "@media:p-true-design-not-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Not — сімейство крісел True Design від студії E-ggs з м’якою оболонкою, що огортає тіло, і простроченими лініями. Сталевий каркас покрито формованою поліуретановою піною; спинка буває різної висоти, а основа — на чотирьох металевих ніжках, на полозі, дерев’яна або поворотна. До лаунж-крісел можна додати пуф. Підходить для офісів, лаунж-зон і готелів.",
+                    "ru": "Not — семейство кресел True Design от студии E-ggs с мягкой обволакивающей оболочкой и прострочкой. Стальной каркас покрыт формованным пенополиуретаном; спинка бывает разной высоты, а основание — на четырех металлических ножках, на полозьях, деревянное или поворотное. К лаунж-креслам можно добавить пуф. Подходит для офисов, лаунж-зон и отелей.",
+                    "en": "Not is a True Design family of armchairs by E-ggs studio, with a soft, enveloping shell and stitched lines. The steel frame is covered in moulded polyurethane foam; backs come in several heights, and the base can be four metal legs, a sled, wood or a swivel. Lounge versions can be paired with an ottoman. It suits offices, lounges and hotels."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "True Design (Італія)",
+                            "ru": "True Design (Италия)",
+                            "en": "True Design (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Крісло",
+                            "ru": "Кресло",
+                            "en": "Armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "E-ggs"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "сталевий каркас, поліуретанова піна",
+                            "ru": "стальной каркас, пенополиуретан",
+                            "en": "steel frame, polyurethane foam"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-true-design-not-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/not/"
             }
         },
         {
             "target": "category:mebli/myaki-mebli",
-            "thumbnail": "@media:proj-law-24",
+            "thumbnail": "@media:cat-myaki-mebli-1",
             "thumbnail_alt": {
-                "uk": "Лаунж-зона з м’якими меблями в офісі юридичної компанії, Лімасол",
-                "ru": "Лаунж-зона с мягкой мебелью в офисе юридической компании, Лимасол",
-                "en": "Lounge with soft seating at a law firm office, Limassol"
+                "uk": "Лаунж-зона в офісі з модульним диваном, м’якими кріслами та журнальним столиком",
+                "ru": "Лаунж-зона в офисе с модульным диваном, мягкими креслами и журнальным столиком",
+                "en": "Office lounge with a modular sofa, soft armchairs and a side table"
             },
             "meta": {
                 "rank_math_title": {
@@ -477,9 +1060,9 @@
                     "en": "Soft seating for offices and public spaces"
                 },
                 "lp__intro": {
-                    "uk": "Сучасний офіс — це не лише робочі місця: значна частина спілкування відбувається в <strong>лаунж-зонах, на рецепції та в куточках для неформальних зустрічей</strong>. Саме тут м’які меблі задають атмосферу простору й показують, як компанія ставиться до людей. MDT пропонує <strong>модульні дивани, лаунж-крісла та пуфи Bejot</strong> — від систем для командної роботи з акустичними панелями до знакових крісел для лобі.",
-                    "ru": "Современный офис — это не только рабочие места: значительная часть общения происходит в <strong>лаунж-зонах, на ресепшн и в уголках для неформальных встреч</strong>. Именно здесь мягкая мебель задает атмосферу пространства и показывает, как компания относится к людям. MDT предлагает <strong>модульные диваны, лаунж-кресла и пуфы Bejot</strong> — от систем для командной работы с акустическими панелями до знаковых кресел для лобби.",
-                    "en": "A modern office is more than desks: much of the conversation happens in <strong>lounges, at reception and in corners for informal meetings</strong>. This is where soft seating sets the atmosphere and shows how a company treats its people. MDT offers <strong>Bejot modular sofas, lounge chairs and poufs</strong>, from team-work systems with acoustic panels to signature armchairs for the lobby."
+                    "uk": "Сучасний офіс — це не лише робочі місця: значна частина спілкування відбувається в <strong>лаунж-зонах, на рецепції та в куточках для неформальних зустрічей</strong>. Саме тут м’які меблі задають атмосферу простору й показують, як компанія ставиться до людей. MDT пропонує <strong>модульні дивани, лаунж-крісла та пуфи</strong> — від систем для командної роботи з акустичними панелями до знакових крісел для лобі.",
+                    "ru": "Современный офис — это не только рабочие места: значительная часть общения происходит в <strong>лаунж-зонах, на ресепшн и в уголках для неформальных встреч</strong>. Именно здесь мягкая мебель задает атмосферу пространства и показывает, как компания относится к людям. MDT предлагает <strong>модульные диваны, лаунж-кресла и пуфы</strong> — от систем для командной работы с акустическими панелями до знаковых кресел для лобби.",
+                    "en": "A modern office is more than desks: much of the conversation happens in <strong>lounges, at reception and in corners for informal meetings</strong>. This is where soft seating sets the atmosphere and shows how a company treats its people. MDT offers <strong>modular sofas, lounge chairs and poufs</strong>, from team-work systems with acoustic panels to signature armchairs for the lobby."
                 },
                 "lp__products-title": {
                     "uk": "Моделі м’яких меблів",
@@ -487,8 +1070,14 @@
                     "en": "Soft seating models"
                 },
                 "lp__products": [
-                    "@product:bejot-fora-office-fo-423",
-                    "@product:bejot-clip-cl-502",
+                    "@product:audo-the-seal",
+                    "@product:noti-daaz",
+                    "@product:marelli-kyle",
+                    "@product:bejot-booi-workstation-bo-ws",
+                    "@product:diemme-musa",
+                    "@product:bejot-tables-ovall-tb-oa-m-h",
+                    "@product:true-design-sibillino",
+                    "@product:true-design-not",
                     "@product:bejot-barbara-br-230",
                     "@product:bejot-vieni-ve-w-742",
                     "@product:bejot-nubi-nb-po18",
@@ -562,8 +1151,8 @@
                     "@suppliers:bla-station"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
@@ -586,7 +1175,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-mediakompaniyi",
+                        "lp__proj-post": "@projects:ofis-produktovoyi-kompaniyi",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -609,7 +1198,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-danone",
+                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-kompaniyi-danone",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",

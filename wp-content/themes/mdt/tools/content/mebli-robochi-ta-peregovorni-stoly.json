@@ -1,9 +1,20 @@
 {
     "_readme": [
         "Page «Робочі та переговорні столи» (/category/mebli/robochi-ta-peregovorni-stoly/) and its products. uk written from manufacturer data; ru and en are translations.",
-        "Products and photos: bejot.eu (source per image under \"media\"). Made-to-order section: zest.furniture project pages (Trilogy, IT office Limassol). Page photo: Omni Space Danone project (see mebli-common.json)."
+        "Products and photos: bejot.eu (source per image under \"media\"). Made-to-order section: zest.furniture project pages (Trilogy, IT office Limassol). Page photo: Omni Space Danone project (see mebli-common.json).",
+        "2026-11-23: the client set the page's product list to the 7 tables in lp__products and supplied their main photos (screenshots of the manufacturer pages, saved as *-1/-3 jpg). Orte OT 2L Y, Ogi Y, Sile Meeting, Essens and Meteora were added then; the older tables stay on their brand pages.",
+        "2026-11-24: the client added Bralco Loopy Desk as the 8th table (photo: the client's screenshot).",
+        "2026-11-24: card photos of MDD Ogi Y, Bralco Sile Meeting, Inclass Essens, i 4 Mariani Meteora and Bralco Loopy Desk centre-cropped to the card shape (1000:832) so the interior shots fill the frame (*-2.jpg replace *-1.jpg).",
+        "2026-11-24: the client cut the Brands block to 23 brands. Hidden from the list (supplier pages kept; re-add to lp__brands to restore): Audo (was after ISKU), and Mogg, Tonelli Design, Cantori, Frag, Joyf, Woo (were between Archiutti and Tivoli).",
+        "2026-11-28: card 3 switched from MDD Ogi Y to MDD Ogi U at the client's request (photo p-mdd-ogi-u-1 from https://mdd.eu/en/desks/ogi-u-single/, centre-cropped to 1000:832). The product post keeps its slug mdd-ogi-y-single; only title, photo, description and ext__url changed.",
+        "2026-12-04: page photo replaced with the client's office photo (cat-robochi-stoly-1; the Danone photo stays in the project block). In the guide, the Bejot Tables:hr name and the Zest made-to-order paragraph (Trilogy, IT office) were removed at the client's request. 2026-12-07: page photo replaced again with a new client photo (cat-robochi-stoly-2: desk, monitor and task chair in front of a felt world-map wall). Replaced again the same day (cat-robochi-stoly-3: walnut desk with black A-frame legs and modesty panel, grey task chair, black high-back chair, felt acoustic wall panels). Replaced once more the same day (cat-robochi-stoly-4: wider shot of the same office, with windows, monitor and the felt world-map wall)."
     ],
     "media": {
+        "cat-robochi-stoly-4": {
+            "file": "cat-robochi-stoly-4.jpg",
+            "title": "Кабінет із робочим столом і акустичними панелями",
+            "source": "client-supplied photo, 2026-12-07"
+        },
         "p-bejot-tables-hr-1": {
             "file": "p-bejot-tables-hr-1.jpg",
             "title": "Bejot Tables:hr TB HRE",
@@ -43,6 +54,41 @@
             "file": "p-bejot-cross-2.jpg",
             "title": "Bejot Tables:cross TB CC 80",
             "source": "https://www.bejot.eu/en/product/tables-cross-meeting-tables/model/tb-cc-cs-csc-80"
+        },
+        "p-bejot-tables-hr-3": {
+            "file": "p-bejot-tables-hr-3.jpg",
+            "title": "Bejot Tables:hr TB HRE",
+            "source": "https://www.bejot.eu/en/product/tables-hr-height-adjustable-desks/model/tb-hre"
+        },
+        "p-bejot-orte-2l-y-1": {
+            "file": "p-bejot-orte-2l-y-1.jpg",
+            "title": "Bejot Orte OT 2L Y",
+            "source": "https://www.bejot.eu/en/product/orte-tables-and-desks/model/ot-2l-y"
+        },
+        "p-mdd-ogi-u-1": {
+            "file": "p-mdd-ogi-u-1.jpg",
+            "title": "MDD Ogi U",
+            "source": "https://mdd.eu/en/desks/ogi-u-single/"
+        },
+        "p-bralco-sile-meeting-2": {
+            "file": "p-bralco-sile-meeting-2.jpg",
+            "title": "Bralco Sile Meeting",
+            "source": "https://www.bralco.it/en/products/sile-meeting-tables/"
+        },
+        "p-inclass-essens-2": {
+            "file": "p-inclass-essens-2.jpg",
+            "title": "Inclass Essens",
+            "source": "https://inclass.es/collection/essens/"
+        },
+        "p-i4mariani-meteora-2": {
+            "file": "p-i4mariani-meteora-2.jpg",
+            "title": "i 4 Mariani Meteora",
+            "source": "https://www.i4mariani.com/ru/product/meteora-2/"
+        },
+        "p-bralco-loopy-desk-2": {
+            "file": "p-bralco-loopy-desk-2.jpg",
+            "title": "Bralco Loopy Desk",
+            "source": "https://www.bralco.it/en/products/loopy-desk/"
         }
     },
     "defaults": {
@@ -68,7 +114,7 @@
                 "slug": "bejot-tables-hr-tb-hre",
                 "title": "Bejot Tables:hr TB HRE"
             },
-            "thumbnail": "@media:p-bejot-tables-hr-1",
+            "thumbnail": "@media:p-bejot-tables-hr-3",
             "acf": {
                 "p__descr": {
                     "uk": "Tables:hr — робочі столи з електричним регулюванням висоти, створені за ідеєю «sit & stand». Просте й швидке регулювання кнопкою або через мобільний застосунок заохочує частіше змінювати положення — це додає енергії та продуктивності. Вбудований контролер запам’ятовує чотири улюблені висоти стільниці, дисплей показує поточну висоту, а застосунок нагадує встати.",
@@ -143,9 +189,12 @@
                     }
                 ],
                 "p__g": [
+                    "@media:p-bejot-tables-hr-3",
                     "@media:p-bejot-tables-hr-1",
                     "@media:p-bejot-tables-hr-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/tables-hr-height-adjustable-desks/model/tb-hre"
             }
         },
         {
@@ -231,7 +280,9 @@
                 "p__g": [
                     "@media:p-bejot-conf3-1",
                     "@media:p-bejot-conf3-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/tables-conference-tables/model/tb-conf3"
             }
         },
         {
@@ -313,7 +364,9 @@
                 "p__g": [
                     "@media:p-bejot-orte-4l-1",
                     "@media:p-bejot-orte-4l-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/orte-tables-and-desks/model/ot-4l"
             }
         },
         {
@@ -399,16 +452,326 @@
                 "p__g": [
                     "@media:p-bejot-cross-1",
                     "@media:p-bejot-cross-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/tables-cross-meeting-tables/model/tb-cc-cr-180"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bejot-orte-ot-2l-y",
+                "title": "Bejot Orte OT 2L Y"
+            },
+            "thumbnail": "@media:p-bejot-orte-2l-y-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Orte OT 2L Y — складаний стіл на колесах для конференц-залів і навчальних аудиторій, які часто доводиться перепланувати. Стільниця відкидається вертикально, тож столи щільно ставляться один за одним і легко переміщуються, а два колеса мають гальма. З’єднувачі не дають стільницям розходитися, коли столи ставлять у ряд.",
+                    "ru": "Orte OT 2L Y — складной стол на колёсах для конференц-залов и учебных аудиторий, которые часто приходится перепланировать. Столешница откидывается вертикально, поэтому столы плотно ставятся один за другим и легко перемещаются, а два колеса оснащены тормозами. Соединители не дают столешницам расходиться, когда столы ставят в ряд.",
+                    "en": "Orte OT 2L Y is a folding table on castors for conference and training rooms that are rearranged often. The top flips up vertically, so the tables nest closely together and move easily, and two of the castors have brakes. Connectors keep the tops aligned when tables are set in a row."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bejot (Польща)",
+                            "ru": "Bejot (Польша)",
+                            "en": "Bejot (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Складаний конференц-стіл",
+                            "ru": "Складной конференц-стол",
+                            "en": "Folding conference table"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Beata Wilk-Naskręt"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bejot-orte-2l-y-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/orte-tables-and-desks/model/ot-2l-y"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "mdd-ogi-y-single",
+                "title": "MDD Ogi U"
+            },
+            "thumbnail": "@media:p-mdd-ogi-u-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Ogi U — робочий стіл простого стилю для офісу та дому. Стільниця доступна в класичних кольорах, а широкий вибір аксесуарів (акустичні екрани, медіабокси, кабельні канали) дозволяє підлаштувати робоче місце під конкретні задачі.",
+                    "ru": "Ogi U — рабочий стол простого стиля для офиса и дома. Столешница доступна в классических цветах, а широкий выбор аксессуаров (акустические экраны, медиабоксы, кабель-каналы) позволяет настроить рабочее место под конкретные задачи.",
+                    "en": "Ogi U is a simply styled desk for offices and homes. The top comes in classic colours, and a wide range of accessories (acoustic screens, media boxes, cable trays) lets you fit the workstation to the job."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "MDD (Польща)",
+                            "ru": "MDD (Польша)",
+                            "en": "MDD (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робочий стіл",
+                            "ru": "Рабочий стол",
+                            "en": "Desk"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-mdd-ogi-u-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/desks/ogi-u-single/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bralco-sile-meeting",
+                "title": "Bralco Sile Meeting"
+            },
+            "thumbnail": "@media:p-bralco-sile-meeting-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Sile — переговорний стіл, що додає стилю й солідності кабінету керівника чи переговорній. Сучасний дизайн поєднується з продуманими рішеннями для підключення техніки, тож зустрічі проходять зручно. Доступний у широкому виборі оздоблень.",
+                    "ru": "Sile — переговорный стол, который придаёт стиль и солидность кабинету руководителя или переговорной. Современный дизайн сочетается с продуманными решениями для подключения техники, поэтому встречи проходят удобно. Доступен в широком выборе отделок.",
+                    "en": "Sile is a meeting table that brings style and prestige to an executive office or meeting room. Its contemporary design comes with well-thought-out connectivity, making meetings convenient. Available in a wide range of finishes."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bralco (Італія)",
+                            "ru": "Bralco (Италия)",
+                            "en": "Bralco (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорний стіл",
+                            "ru": "Переговорный стол",
+                            "en": "Meeting table"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bralco-sile-meeting-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/products/sile-meeting-tables/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "inclass-essens",
+                "title": "Inclass Essens"
+            },
+            "thumbnail": "@media:p-inclass-essens-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Essens — колекція столів за дизайном Джонатана Прествіча (Jonathan Prestwich): два основні об’єми в рівновазі утворюють скульптурну опору. Шість типів опор із поліетилену, що повністю переробляється, дозволяють зібрати стіл з однією стільницею або секційний стіл будь-якої довжини. Опори приховують кабелі, а стільниці можна оснастити розетками, зарядними пристроями й підключеннями.",
+                    "ru": "Essens — коллекция столов по дизайну Джонатана Прествича (Jonathan Prestwich): два основных объёма в равновесии образуют скульптурную опору. Шесть типов опор из полностью перерабатываемого полиэтилена позволяют собрать стол с одной столешницей или секционный стол любой длины. Опоры скрывают кабели, а столешницы можно оснастить розетками, зарядными устройствами и подключениями.",
+                    "en": "Essens is a table collection designed by Jonathan Prestwich, in which two essential volumes in balance form a sculptural base. Six types of fully recyclable polyethylene bases let you build a table with a single top or a sectional table of any length. The bases hide the cables, and the tops can take sockets, chargers and connections."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Inclass (Іспанія)",
+                            "ru": "Inclass (Испания)",
+                            "en": "Inclass (Spain)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Переговорний стіл",
+                            "ru": "Переговорный стол",
+                            "en": "Meeting table"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Jonathan Prestwich"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-inclass-essens-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/essens/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "i4mariani-meteora",
+                "title": "i 4 Mariani Meteora"
+            },
+            "thumbnail": "@media:p-i4mariani-meteora-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Meteora Office — колекція архітектора Гвідо Фалескіні (Guido Faleschini), що походить із проєкту початку 1980-х і повернулася в оновленому вигляді з новими цінними матеріалами. До оббивки сідельною шкірою та чорного ламінату додалося оздоблення Essence Ebony. Великі столи, шафи й конференц-столи з багатими матеріалами й деталями створені для кабінетів керівників.",
+                    "ru": "Meteora Office — коллекция архитектора Гвидо Фалескини (Guido Faleschini), которая восходит к проекту начала 1980-х и вернулась в обновлённом виде с новыми ценными материалами. К обивке седельной кожей и чёрному ламинату добавилась отделка Essence Ebony. Большие столы, шкафы и конференц-столы с богатыми материалами и деталями созданы для кабинетов руководителей.",
+                    "en": "Meteora Office is a collection by architect Guido Faleschini, based on a design from the early 1980s and brought back with new, precious materials. Alongside saddle-leather upholstery and black laminate, it now comes in Essence Ebony. Its large desks, cabinets and conference tables, rich in materials and detail, are made for executive offices."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "i 4 Mariani (Італія)",
+                            "ru": "i 4 Mariani (Италия)",
+                            "en": "i 4 Mariani (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-стіл",
+                            "ru": "Конференц-стол",
+                            "en": "Conference table"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Guido Faleschini"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-i4mariani-meteora-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.i4mariani.com/ru/product/meteora-2/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "bralco-loopy-desk",
+                "title": "Bralco Loopy Desk"
+            },
+            "thumbnail": "@media:p-bralco-loopy-desk-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Loopy Desk — робочий стіл від Джанантоніо Періна та Джорджо Топана з металевими опорами у формі замкненої рамки. Стіл гнучко налаштовується: його можна зібрати в бенч зі звукопоглинальними екранами, доповнити тумбою для документів і кольоровими кабельними лотками. Стільниці — шпон, меламін або загартоване скло, каркаси — у п’яти кольорах.",
+                    "ru": "Loopy Desk — рабочий стол от Джанантонио Перина и Джорджо Топана с металлическими опорами в форме замкнутой рамы. Стол гибко настраивается: его можно собрать в бенч со звукопоглощающими экранами, дополнить тумбой для документов и цветными кабельными лотками. Столешницы — шпон, меламин или закалённое стекло, каркасы — в пяти цветах.",
+                    "en": "Loopy Desk, designed by Gianantonio Perin and Giorgio Topan, is a desk on closed-loop metal legs. It is highly configurable: it can form a bench with sound-absorbing screens and take a fully equipped vertical file and coloured cable trays. Tops come in veneer, melamine or tempered glass, and frames in five colours."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bralco (Італія)",
+                            "ru": "Bralco (Италия)",
+                            "en": "Bralco (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Робочий стіл",
+                            "ru": "Рабочий стол",
+                            "en": "Desk"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Gianantonio Perin, Giorgio Topan"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bralco-loopy-desk-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/products/loopy-desk/"
             }
         },
         {
             "target": "category:mebli/robochi-ta-peregovorni-stoly",
-            "thumbnail": "@media:proj-danone-02",
+            "thumbnail": "@media:cat-robochi-stoly-4",
             "thumbnail_alt": {
-                "uk": "Робочі столи в open space офісу Danone, Київ",
-                "ru": "Рабочие столы в open space офиса Danone, Киев",
-                "en": "Desks in the Danone office open space, Kyiv"
+                "uk": "Кабінет із робочим столом, офісним кріслом і акустичними панелями",
+                "ru": "Кабинет с рабочим столом, офисным креслом и акустическими панелями",
+                "en": "Private office with a desk, office chair and acoustic panels"
             },
             "meta": {
                 "rank_math_title": {
@@ -429,9 +792,9 @@
                     "en": "Desks and meeting tables"
                 },
                 "lp__intro": {
-                    "uk": "Стіл — центр будь-якого робочого місця й будь-якої зустрічі. MDT пропонує <strong>робочі столи з електричним регулюванням висоти</strong> для режиму sit &amp; stand, <strong>переговорні та конференц-столи</strong> з медіапортами й модульні системи, що стикуються під будь-яку кількість учасників. Окрім фабричних моделей Bejot, ми виготовляємо <strong>столи за індивідуальним проєктом</strong> — на виробництві Zest, компанії групи MDT.",
-                    "ru": "Стол — центр любого рабочего места и любой встречи. MDT предлагает <strong>рабочие столы с электрической регулировкой высоты</strong> для режима sit &amp; stand, <strong>переговорные и конференц-столы</strong> с медиапортами и модульные системы, которые стыкуются под любое количество участников. Помимо фабричных моделей Bejot, мы изготавливаем <strong>столы по индивидуальному проекту</strong> — на производстве Zest, компании группы MDT.",
-                    "en": "The table is the centre of every workstation and every meeting. MDT offers <strong>electric height-adjustable desks</strong> for sit &amp; stand working, <strong>meeting and conference tables</strong> with media ports, and modular systems that link up for any number of people. Alongside Bejot factory models, we make <strong>tables to your own design</strong> at Zest, an MDT group company."
+                    "uk": "Стіл — центр будь-якого робочого місця й будь-якої зустрічі. MDT пропонує <strong>робочі столи з електричним регулюванням висоти</strong> для режиму sit &amp; stand, <strong>переговорні та конференц-столи</strong> з медіапортами й модульні системи, що стикуються під будь-яку кількість учасників. Окрім фабричних моделей, ми виготовляємо <strong>столи за індивідуальним проєктом</strong> — на власному виробництві групи MDT.",
+                    "ru": "Стол — центр любого рабочего места и любой встречи. MDT предлагает <strong>рабочие столы с электрической регулировкой высоты</strong> для режима sit &amp; stand, <strong>переговорные и конференц-столы</strong> с медиапортами и модульные системы, которые стыкуются под любое количество участников. Помимо фабричных моделей, мы изготавливаем <strong>столы по индивидуальному проекту</strong> — на собственном производстве группы MDT.",
+                    "en": "The table is the centre of every workstation and every meeting. MDT offers <strong>electric height-adjustable desks</strong> for sit &amp; stand working, <strong>meeting and conference tables</strong> with media ports, and modular systems that link up for any number of people. Alongside factory models, we make <strong>tables to your own design</strong> at the MDT group’s own workshop."
                 },
                 "lp__products-title": {
                     "uk": "Моделі столів",
@@ -440,32 +803,13 @@
                 },
                 "lp__products": [
                     "@product:bejot-tables-hr-tb-hre",
-                    "@product:bejot-tables-conference-tb-conf3",
-                    "@product:bejot-orte-ot-4l",
-                    "@product:bejot-tables-cross-tb-cr-180",
-                    "@product:mdd-ogi-drive",
-                    "@product:isku-myflow-office-table",
-                    "@product:true-design-e-quo-table",
-                    "@product:bralco-sile-4",
-                    "@product:okamura-risefit-iii",
-                    "@product:profim-revo-t180",
-                    "@product:archiutti-ellan-meeting",
-                    "@product:i4mariani-congress",
-                    "@product:sancal-bold",
-                    "@product:arper-nuur",
-                    "@product:midj-leo",
-                    "@product:tivoli-kars",
-                    "@product:mogg-hero",
-                    "@product:cantori-milton",
-                    "@product:tonelli-metropolis-xxl",
-                    "@product:bontempi-echo",
-                    "@product:joyf-aero",
+                    "@product:bejot-orte-ot-2l-y",
+                    "@product:mdd-ogi-y-single",
                     "@product:mdd-viga",
-                    "@product:archiutti-ellan",
-                    "@product:i4mariani-royal",
-                    "@product:poliform-concorde",
-                    "@product:frag-dante",
-                    "@product:audo-eclipse-desk"
+                    "@product:bralco-sile-meeting",
+                    "@product:inclass-essens",
+                    "@product:i4mariani-meteora",
+                    "@product:bralco-loopy-desk"
                 ],
                 "lp__brands-title": {
                     "uk": "Бренди",
@@ -480,19 +824,12 @@
                     "@suppliers:noti",
                     "@suppliers:inclass",
                     "@suppliers:isku",
-                    "@suppliers:audo",
                     "@suppliers:ditre-italia",
                     "@suppliers:true-design",
                     "@suppliers:midj",
                     "@suppliers:marelli",
                     "@suppliers:scab",
                     "@suppliers:archiutti",
-                    "@suppliers:mogg",
-                    "@suppliers:tonelli-design",
-                    "@suppliers:cantori",
-                    "@suppliers:frag",
-                    "@suppliers:joyf",
-                    "@suppliers:woo",
                     "@suppliers:tivoli",
                     "@suppliers:diza",
                     "@suppliers:i4mariani",
@@ -505,8 +842,8 @@
                     "@suppliers:sancal"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
@@ -529,7 +866,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:it-ofis-limasol",
+                        "lp__proj-post": "@projects:ofis-pryvatnoyi-kompaniyi-4",
                         "lp__proj-city": {
                             "uk": "Лімасол",
                             "ru": "Лимасол",
@@ -546,13 +883,13 @@
                             "en": "Desks and conference tables (Zest)"
                         },
                         "lp__proj-area": {
-                            "uk": "2 100 м²",
-                            "ru": "2 100 м²",
-                            "en": "2,100 m²"
+                            "uk": "1 800 м²",
+                            "ru": "1 800 м²",
+                            "en": "1,800 m²"
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-danone",
+                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-kompaniyi-danone",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -579,9 +916,9 @@
                     {
                         "bl__item-type": "text",
                         "bl__item-text": {
-                            "uk": "<h2>Як вибрати робочі та переговорні столи</h2>\n<p>Робочий стіл обирають під людину й тип роботи, переговорний — під кількість учасників і формат зустрічей. В обох випадках важливі розмір, висота, матеріал стільниці та те, як до столу підводиться електрика.</p>\n<h3>Робочі столи: розмір і sit &amp; stand</h3>\n<p>Для комфортної роботи з одним-двома моніторами стільниця має бути щонайменше 140×80 см, для двох великих моніторів і документів — 160×80 см. Столи з електричним регулюванням висоти дозволяють чергувати роботу сидячи й стоячи: це зменшує навантаження на спину й додає енергії протягом дня. Моделі з пам’яттю положень, як Bejot Tables:hr, повертають улюблену висоту одним натиском.</p>\n<h3>Переговорні столи: скільки місць</h3>\n<p>Розраховуйте 60–70 см довжини стільниці на одну людину. Стіл 180 см зручно вміщує 6 учасників, 240 см — 8, а для більших нарад столи з’єднують у ряди або П-подібну конфігурацію. Залиште щонайменше 90–100 см між столом і стіною, щоб вільно відсувати крісла.</p>\n<h3>Електрика та медіа</h3>\n<p>Медіапорт у стільниці (розетки, USB, HDMI, RJ45) і кабель-канали під нею зберігають порядок на столі й у переговорній. Передбачте їх ще на етапі планування — разом з розташуванням розеток у підлозі чи стінах.</p>\n<h3>Матеріал стільниці</h3>\n<ul>\n<li><strong>Ламінат і HPL</strong> — практичні, зносостійкі, легко чистяться.</li>\n<li><strong>Масив і шпон дуба</strong> — теплі на дотик, підкреслюють статус переговорної.</li>\n</ul>\n<h3>Столи за індивідуальним проєктом</h3>\n<p>Коли фабричні розміри чи форми не підходять, ми виготовляємо столи на замовлення на виробництві Zest. Так, для офісу в БЦ Trilogy у Лімасолі Zest виготовила робочі столи з підйомними механізмами та металевими накладками, що піднімаються разом із конструкцією, і стіл з двома незалежними підйомними стільницями. Для IT-офісу площею 2 100 м² — робочі та конференц-столи за проєктом ZIKZAK Architects із МДФ, шпону, HPL, металу та каменю.</p>\n<p>MDT допоможе спланувати робочі місця й переговорні, підібрати фабричні столи або виготовити їх за вашим проєктом — разом із кріслами, акустикою та покриттям для підлоги.</p>",
-                            "ru": "<h2>Как выбрать рабочие и переговорные столы</h2>\n<p>Рабочий стол выбирают под человека и тип работы, переговорный — под количество участников и формат встреч. В обоих случаях важны размер, высота, материал столешницы и то, как к столу подводится электричество.</p>\n<h3>Рабочие столы: размер и sit &amp; stand</h3>\n<p>Для комфортной работы с одним-двумя мониторами столешница должна быть не меньше 140×80 см, для двух больших мониторов и документов — 160×80 см. Столы с электрической регулировкой высоты позволяют чередовать работу сидя и стоя: это снижает нагрузку на спину и добавляет энергии в течение дня. Модели с памятью положений, как Bejot Tables:hr, возвращают любимую высоту одним нажатием.</p>\n<h3>Переговорные столы: сколько мест</h3>\n<p>Рассчитывайте 60–70 см длины столешницы на одного человека. Стол 180 см удобно вмещает 6 участников, 240 см — 8, а для больших совещаний столы соединяют в ряды или П-образную конфигурацию. Оставьте не менее 90–100 см между столом и стеной, чтобы свободно отодвигать кресла.</p>\n<h3>Электричество и медиа</h3>\n<p>Медиапорт в столешнице (розетки, USB, HDMI, RJ45) и кабель-каналы под ней сохраняют порядок на столе и в переговорной. Предусмотрите их еще на этапе планирования — вместе с расположением розеток в полу или стенах.</p>\n<h3>Материал столешницы</h3>\n<ul>\n<li><strong>Ламинат и HPL</strong> — практичные, износостойкие, легко чистятся.</li>\n<li><strong>Массив и шпон дуба</strong> — теплые на ощупь, подчеркивают статус переговорной.</li>\n</ul>\n<h3>Столы по индивидуальному проекту</h3>\n<p>Когда фабричные размеры или формы не подходят, мы изготавливаем столы на заказ на производстве Zest. Так, для офиса в БЦ Trilogy в Лимасоле Zest изготовила рабочие столы с подъемными механизмами и металлическими накладками, которые поднимаются вместе с конструкцией, и стол с двумя независимыми подъемными столешницами. Для IT-офиса площадью 2 100 м² — рабочие и конференц-столы по проекту ZIKZAK Architects из МДФ, шпона, HPL, металла и камня.</p>\n<p>MDT поможет спланировать рабочие места и переговорные, подобрать фабричные столы или изготовить их по вашему проекту — вместе с креслами, акустикой и напольным покрытием.</p>",
-                            "en": "<h2>How to choose desks and meeting tables</h2>\n<p>A desk is chosen for the person and the type of work; a meeting table for the number of people and the meeting format. In both cases size, height, top material and how power reaches the table all matter.</p>\n<h3>Desks: size and sit &amp; stand</h3>\n<p>For comfortable work with one or two monitors the top should be at least 140×80 cm; for two large monitors and paperwork, 160×80 cm. Electric height-adjustable desks let you alternate between sitting and standing, easing the load on your back and boosting energy through the day. Models with memory positions, like Bejot Tables:hr, return to your preferred height at the touch of a button.</p>\n<h3>Meeting tables: how many seats</h3>\n<p>Allow 60–70 cm of table length per person. A 180 cm table seats 6 comfortably and a 240 cm table seats 8; for larger meetings, tables are linked into rows or a U-shape. Leave at least 90–100 cm between the table and the wall so chairs can be pulled out freely.</p>\n<h3>Power and media</h3>\n<p>A media port in the top (power, USB, HDMI, RJ45) and cable trays underneath keep the desk and meeting room tidy. Plan them early, together with floor or wall sockets.</p>\n<h3>Top material</h3>\n<ul>\n<li><strong>Laminate and HPL</strong> — practical, hard-wearing and easy to clean.</li>\n<li><strong>Solid oak and oak veneer</strong> — warm to the touch and give a meeting room presence.</li>\n</ul>\n<h3>Made-to-order tables</h3>\n<p>When factory sizes or shapes don’t fit, we make tables to order at Zest. For an office in the Trilogy business centre in Limassol, Zest built height-adjustable desks with metal trims that rise with the frame, and a table with two independently lifting tops. For a 2,100 m² IT office, it made desks and conference tables to a ZIKZAK Architects design in MDF, veneer, HPL, metal and stone.</p>\n<p>MDT helps you plan workstations and meeting rooms and choose factory tables or have them made to your design — together with chairs, acoustics and flooring.</p>"
+                            "uk": "<h2>Як вибрати робочі та переговорні столи</h2>\n<p>Робочий стіл обирають під людину й тип роботи, переговорний — під кількість учасників і формат зустрічей. В обох випадках важливі розмір, висота, матеріал стільниці та те, як до столу підводиться електрика.</p>\n<h3>Робочі столи: розмір і sit &amp; stand</h3>\n<p>Для комфортної роботи з одним-двома моніторами стільниця має бути щонайменше 140×80 см, для двох великих моніторів і документів — 160×80 см. Столи з електричним регулюванням висоти дозволяють чергувати роботу сидячи й стоячи: це зменшує навантаження на спину й додає енергії протягом дня. Моделі з пам’яттю положень повертають улюблену висоту одним натиском.</p>\n<h3>Переговорні столи: скільки місць</h3>\n<p>Розраховуйте 60–70 см довжини стільниці на одну людину. Стіл 180 см зручно вміщує 6 учасників, 240 см — 8, а для більших нарад столи з’єднують у ряди або П-подібну конфігурацію. Залиште щонайменше 90–100 см між столом і стіною, щоб вільно відсувати крісла.</p>\n<h3>Електрика та медіа</h3>\n<p>Медіапорт у стільниці (розетки, USB, HDMI, RJ45) і кабель-канали під нею зберігають порядок на столі й у переговорній. Передбачте їх ще на етапі планування — разом з розташуванням розеток у підлозі чи стінах.</p>\n<h3>Матеріал стільниці</h3>\n<ul>\n<li><strong>Ламінат і HPL</strong> — практичні, зносостійкі, легко чистяться.</li>\n<li><strong>Масив і шпон дуба</strong> — теплі на дотик, підкреслюють статус переговорної.</li>\n</ul>\n<h3>Столи за індивідуальним проєктом</h3>\n<p>MDT допоможе спланувати робочі місця й переговорні, підібрати фабричні столи або виготовити їх за вашим проєктом — разом із кріслами, акустикою та покриттям для підлоги.</p>",
+                            "ru": "<h2>Как выбрать рабочие и переговорные столы</h2>\n<p>Рабочий стол выбирают под человека и тип работы, переговорный — под количество участников и формат встреч. В обоих случаях важны размер, высота, материал столешницы и то, как к столу подводится электричество.</p>\n<h3>Рабочие столы: размер и sit &amp; stand</h3>\n<p>Для комфортной работы с одним-двумя мониторами столешница должна быть не меньше 140×80 см, для двух больших мониторов и документов — 160×80 см. Столы с электрической регулировкой высоты позволяют чередовать работу сидя и стоя: это снижает нагрузку на спину и добавляет энергии в течение дня. Модели с памятью положений возвращают любимую высоту одним нажатием.</p>\n<h3>Переговорные столы: сколько мест</h3>\n<p>Рассчитывайте 60–70 см длины столешницы на одного человека. Стол 180 см удобно вмещает 6 участников, 240 см — 8, а для больших совещаний столы соединяют в ряды или П-образную конфигурацию. Оставьте не менее 90–100 см между столом и стеной, чтобы свободно отодвигать кресла.</p>\n<h3>Электричество и медиа</h3>\n<p>Медиапорт в столешнице (розетки, USB, HDMI, RJ45) и кабель-каналы под ней сохраняют порядок на столе и в переговорной. Предусмотрите их еще на этапе планирования — вместе с расположением розеток в полу или стенах.</p>\n<h3>Материал столешницы</h3>\n<ul>\n<li><strong>Ламинат и HPL</strong> — практичные, износостойкие, легко чистятся.</li>\n<li><strong>Массив и шпон дуба</strong> — теплые на ощупь, подчеркивают статус переговорной.</li>\n</ul>\n<h3>Столы по индивидуальному проекту</h3>\n<p>MDT поможет спланировать рабочие места и переговорные, подобрать фабричные столы или изготовить их по вашему проекту — вместе с креслами, акустикой и напольным покрытием.</p>",
+                            "en": "<h2>How to choose desks and meeting tables</h2>\n<p>A desk is chosen for the person and the type of work; a meeting table for the number of people and the meeting format. In both cases size, height, top material and how power reaches the table all matter.</p>\n<h3>Desks: size and sit &amp; stand</h3>\n<p>For comfortable work with one or two monitors the top should be at least 140×80 cm; for two large monitors and paperwork, 160×80 cm. Electric height-adjustable desks let you alternate between sitting and standing, easing the load on your back and boosting energy through the day. Models with memory positions return to your preferred height at the touch of a button.</p>\n<h3>Meeting tables: how many seats</h3>\n<p>Allow 60–70 cm of table length per person. A 180 cm table seats 6 comfortably and a 240 cm table seats 8; for larger meetings, tables are linked into rows or a U-shape. Leave at least 90–100 cm between the table and the wall so chairs can be pulled out freely.</p>\n<h3>Power and media</h3>\n<p>A media port in the top (power, USB, HDMI, RJ45) and cable trays underneath keep the desk and meeting room tidy. Plan them early, together with floor or wall sockets.</p>\n<h3>Top material</h3>\n<ul>\n<li><strong>Laminate and HPL</strong> — practical, hard-wearing and easy to clean.</li>\n<li><strong>Solid oak and oak veneer</strong> — warm to the touch and give a meeting room presence.</li>\n</ul>\n<h3>Made-to-order tables</h3>\n<p>MDT helps you plan workstations and meeting rooms and choose factory tables or have them made to your design — together with chairs, acoustics and flooring.</p>"
                         }
                     }
                 ],

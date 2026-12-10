@@ -243,7 +243,9 @@
                 "p__g": [
                     "@media:p-offecct-circulus-1",
                     "@media:p-offecct-circulus-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://store.flokk.com/global/en-gb/products/offecct-circulus"
             }
         },
         {
@@ -311,7 +313,9 @@
                 ],
                 "p__g": [
                     "@media:p-offecct-spiegel-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://store.flokk.com/global/en-gb/products/offecct-spiegel"
             }
         },
         {
@@ -340,7 +344,9 @@
                             "@product:offecct-spiegel"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.flokk.com/brands/offecct"
             }
         },
         {
@@ -397,7 +403,9 @@
                 "p__g": [
                     "@media:p-joyf-breeze-1",
                     "@media:p-joyf-breeze-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://joyf.design/seatings/lounge-chairs/breeze-lounge-chair-sea-green"
             }
         },
         {
@@ -441,7 +449,9 @@
                 ],
                 "p__g": [
                     "@media:p-joyf-aero-1"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://joyf.design/tables/aero-dining-table-100-burgundi"
             }
         },
         {
@@ -467,10 +477,13 @@
                         "bl__item-type": "cl",
                         "bl__item-cl-list": [
                             "@product:joyf-breeze",
-                            "@product:joyf-aero"
+                            "@product:joyf-aero",
+                            "@product:joyf-pool"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://joyf.design/"
             }
         },
         {
@@ -551,7 +564,9 @@
                 "p__g": [
                     "@media:p-woo-sumo-1",
                     "@media:p-woo-sumo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://woo.furniture/shop/sumo-armchair/"
             }
         },
         {
@@ -632,7 +647,9 @@
                 "p__g": [
                     "@media:p-woo-foam-1",
                     "@media:p-woo-foam-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://woo.furniture/shop/foam-coffee-table/"
             }
         },
         {
@@ -661,7 +678,9 @@
                             "@product:woo-foam"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://woo.furniture/"
             }
         },
         {
@@ -742,7 +761,9 @@
                 "p__g": [
                     "@media:p-tivoli-kars-1",
                     "@media:p-tivoli-kars-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.tivoli.com.ua/product-page/kars-1"
             }
         },
         {
@@ -811,7 +832,9 @@
                 "p__g": [
                     "@media:p-tivoli-striha-lounge-1",
                     "@media:p-tivoli-striha-lounge-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.tivoli.com.ua/product-page/lounge-striha"
             }
         },
         {
@@ -840,7 +863,9 @@
                             "@product:tivoli-striha-lounge"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.tivoli.com.ua/"
             }
         },
         {
@@ -897,7 +922,9 @@
                 "p__g": [
                     "@media:p-4corners-combo-sofa-1",
                     "@media:p-4corners-combo-sofa-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://4corners.space/shop-ru/combo-sofa-2"
             }
         },
         {
@@ -954,7 +981,9 @@
                 "p__g": [
                     "@media:p-4corners-koloda-1",
                     "@media:p-4corners-koloda-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://4corners.space/shop-ru/log-chair"
             }
         },
         {
@@ -980,10 +1009,13 @@
                         "bl__item-type": "cl",
                         "bl__item-cl-list": [
                             "@product:4corners-combo-sofa",
-                            "@product:4corners-koloda"
+                            "@product:4corners-koloda",
+                            "@product:4corners-sled"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://4corners.space/"
             }
         },
         {
@@ -1028,7 +1060,9 @@
                 "p__g": [
                     "@media:p-diza-harbuz-lounge-1",
                     "@media:p-diza-harbuz-lounge-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diza.co/uk/portfolio-item/harbuz-launzh/"
             }
         },
         {
@@ -1073,7 +1107,9 @@
                 "p__g": [
                     "@media:p-diza-ox-1",
                     "@media:p-diza-ox-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diza.co/uk/portfolio-item/stil-ox/"
             }
         },
         {
@@ -1102,7 +1138,9 @@
                             "@product:diza-ox"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diza.co/"
             }
         }
     ]

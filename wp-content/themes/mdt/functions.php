@@ -420,9 +420,207 @@ function mdt_landing_field_group() {
     ),
   );
 }
+// Project pages (single-projects.php): a «Колаж фото» block type. It reuses the slider's gallery field
+// (bl__item-sl) but shows the photos uncropped in masonry columns. Both fields live in the DB field group,
+// so the choice and the gallery's visibility rule are added here.
+add_filter( 'acf/load_field/key=field_5fd7106998b68', function ( $field ) {
+  $field['choices']['collage'] = 'Колаж фото';
+  return $field;
+} );
+add_filter( 'acf/load_field/key=field_5fd714ca1b557', function ( $field ) {
+  if ( is_array( $field['conditional_logic'] ) ) {
+    $field['conditional_logic'][] = array( array( 'field' => 'field_5fd7106998b68', 'operator' => '==', 'value' => 'collage' ) );
+  }
+  return $field;
+} );
+
+/**
+ * Lay out a «Колаж фото» block: split the photos, in order, into columns and give each column its own width
+ * so that every column ends at the same height. The block is a clean rectangle and no photo is cropped.
+ *
+ * Three columns when they come out balanced (widest column at most 1.35× the narrowest), otherwise two; two or
+ * three photos sit in one row. Each column's width is "A% + B px" so it stays exact at any container width.
+ *
+ * @param array $images ACF gallery items.
+ * @param int   $gap    Gap between photos and between columns, px (must match catalog.css).
+ * @return array[] Columns: ['images' => [...], 'width' => CSS width]; each image gets 'src' (1536x1536 image src).
+ */
+function mdt_collage_columns( $images, $gap = 24 ) {
+  $images = array_values( $images );
+  $count  = count( $images );
+  $ratio  = array();
+  foreach ( $images as $i => $image ) {
+    // The served file, not ACF's width/height: those come from the theme's cropped `full` size (1920x1080).
+    $images[ $i ]['src'] = wp_get_attachment_image_src( $image['ID'], '1536x1536' );
+    $ratio[]             = $images[ $i ]['src'][1] ? $images[ $i ]['src'][2] / $images[ $i ]['src'][1] : 1;
+  }
+  // Column widths for split points $cuts at container width $w (for choosing), plus the CSS terms.
+  $measure = function ( $cuts, $w ) use ( $ratio, $count, $gap ) {
+    $bounds = array_merge( array( 0 ), $cuts, array( $count ) );
+    $k      = count( $bounds ) - 1;
+    $cols   = array();
+    $inv    = 0;
+    $extra  = 0;
+    for ( $c = 0; $c < $k; $c++ ) {
+      $sum    = array_sum( array_slice( $ratio, $bounds[ $c ], $bounds[ $c + 1 ] - $bounds[ $c ] ) );
+      $n      = $bounds[ $c + 1 ] - $bounds[ $c ];
+      $cols[] = array( $bounds[ $c ], $n, $sum );
+      $inv   += 1 / $sum;
+      $extra += ( $n - 1 ) / $sum;
+    }
+    $shift = $gap * ( $extra - ( $k - 1 ) ); // column height = (W + shift) / inv
+    foreach ( $cols as $c => $col ) {
+      $cols[ $c ][3] = 100 / ( $inv * $col[2] );                                // % of the container
+      $cols[ $c ][4] = ( $shift / $inv - ( $col[1] - 1 ) * $gap ) / $col[2];    // + px
+      $cols[ $c ][5] = $w * $cols[ $c ][3] / 100 + $cols[ $c ][4];
+    }
+    $widths = array_column( $cols, 5 );
+    return array( max( $widths ) / max( 1, min( $widths ) ), $cols );
+  };
+  $best = function ( $k ) use ( $measure, $count ) {
+    $found = null;
+    $split = function ( $from, $left, $cuts ) use ( &$split, &$found, $measure, $count ) {
+      if ( $left === 0 ) {
+        $m = $measure( $cuts, 1170 );
+        if ( ! $found || $m[0] < $found[0] ) {
+          $found = $m;
+        }
+        return;
+      }
+      for ( $i = $from; $i <= $count - $left; $i++ ) {
+        $split( $i + 1, $left - 1, array_merge( $cuts, array( $i ) ) );
+      }
+    };
+    $split( 1, $k - 1, array() );
+    return $found;
+  };
+  if ( $count <= 3 ) {
+    $layout = $best( $count );
+  } else {
+    $layout = $best( 3 );
+    if ( $layout[0] > 1.35 ) {
+      $layout = $best( 2 );
+    }
+  }
+  $columns = array();
+  foreach ( $layout[1] as $col ) {
+    $columns[] = array(
+      'images' => array_slice( $images, $col[0], $col[1] ),
+      'width'  => sprintf( 'calc(%.4f%% %s %.2fpx)', $col[3], $col[4] < 0 ? '-' : '+', abs( $col[4] ) ),
+    );
+  }
+  return $columns;
+}
+
 add_action( 'acf/init', function () {
   acf_add_local_field_group( mdt_landing_field_group() );
+  acf_add_local_field_group( mdt_external_field_group() );
+  acf_add_local_field_group( array(
+    'key'        => 'group_mdt_contacts',
+    'title'      => 'Контакти: CEO',
+    'location'   => array( array( array( 'param' => 'page_template', 'operator' => '==', 'value' => 'tpl__contacts.php' ) ) ),
+    'menu_order' => 10,
+    'fields'     => array(
+      array( 'key' => 'field_mdt_ct_ph2_label', 'name' => 'ct__ph-2-label', 'label' => 'Підпис до другого телефону', 'type' => 'text',
+        'instructions' => 'Показується поруч із номером на сторінці контактів і у футері, наприклад «CEO Тетяна Абба».', 'wpml_cf_preferences' => 2 ),
+      array( 'key' => 'field_mdt_ct_email2', 'name' => 'ct__email-2', 'label' => 'Другий E-mail', 'type' => 'email',
+        'instructions' => 'Показується під основним E-mail на сторінці контактів, з тим самим підписом, що й другий телефон.', 'wpml_cf_preferences' => 1 ),
+    ),
+  ) );
 } );
+
+/**
+ * Products and suppliers without a page of their own («Без власної сторінки»): the post stays in
+ * every listing (category cards, brand logos, supplier product lists), but every link to it points
+ * to the manufacturer's website, its own URL redirects there, and it is left out of the sitemap.
+ * Used for the brands and products added in 2026 from the «Фабрики MDT» table and the booth/
+ * furniture pages. Set in tools/content/*.json ("ext__on", "ext__url"), editable in wp-admin.
+ */
+function mdt_external_field_group() {
+  return array(
+    'key'        => 'group_mdt_external',
+    'title'      => 'Власна сторінка',
+    'location'   => array(
+      array( array( 'param' => 'post_type', 'operator' => '==', 'value' => 'product' ) ),
+      array( array( 'param' => 'post_type', 'operator' => '==', 'value' => 'suppliers' ) ),
+    ),
+    'position'   => 'side',
+    'menu_order' => 0,
+    'fields'     => array(
+      array( 'key' => 'field_mdt_ext_on', 'name' => 'ext__on', 'label' => 'Без власної сторінки', 'type' => 'true_false', 'ui' => 1,
+        'instructions' => 'Сторінка не відкривається і не індексується: усі посилання на неї ведуть на сайт виробника.',
+        'wpml_cf_preferences' => 1 ),
+      array( 'key' => 'field_mdt_ext_url', 'name' => 'ext__url', 'label' => 'Сайт виробника', 'type' => 'url',
+        'conditional_logic' => array( array( array( 'field' => 'field_mdt_ext_on', 'operator' => '==', 'value' => '1' ) ) ),
+        'wpml_cf_preferences' => 1 ),
+    ),
+  );
+}
+
+/** Manufacturer URL for a product/supplier flagged «Без власної сторінки», or ''. */
+function mdt_external_url( $post ) {
+  $post = get_post( $post );
+  if ( ! $post || ! in_array( $post->post_type, array( 'product', 'suppliers' ), true ) || ! get_post_meta( $post->ID, 'ext__on', true ) ) {
+    return '';
+  }
+  return (string) get_post_meta( $post->ID, 'ext__url', true );
+}
+
+/**
+ * Links go to the manufacturer. Only once the page starts rendering (template_redirect) or in
+ * admin-ajax (Ajax Load More renders cards through it): WPML checks the requested URL against
+ * get_permalink() while parsing the query, and an external URL there makes it 301 to /wp-admin/.
+ * That also leaves wp-admin (the editor's "View" link and permalink box) and the CLI tools, which
+ * compare and write real slugs, with the real URL.
+ */
+function mdt_external_permalink( $url, $post ) {
+  if ( ! did_action( 'template_redirect' ) && ! wp_doing_ajax() ) {
+    return $url;
+  }
+  $ext = mdt_external_url( $post );
+  if ( $ext ) {
+    $GLOBALS['mdt_external_urls'][ $ext ] = true;
+  }
+  return $ext ? $ext : $url;
+}
+add_filter( 'post_type_link', 'mdt_external_permalink', 99, 2 );
+
+add_action( 'template_redirect', function () {
+  if ( ! is_singular( array( 'product', 'suppliers' ) ) ) {
+    return;
+  }
+  $ext = mdt_external_url( get_queried_object() );
+  if ( $ext ) {
+    header( 'X-Robots-Tag: noindex, nofollow' );
+    wp_redirect( $ext, 302, 'MDT' ); // 302: the page may get its own content back later.
+    exit;
+  }
+}, 1 );
+
+// Out of the sitemap. Rank Math already drops entries whose get_permalink() is external, but say
+// so explicitly rather than rely on that; $object is a plain row object, not a WP_Post.
+add_filter( 'rank_math/sitemap/entry', function ( $entry, $type, $object ) {
+  return ( $type === 'post' && isset( $object->ID ) && mdt_external_url( (int) $object->ID ) ) ? false : $entry;
+}, 10, 3 );
+
+// Manufacturer links open in a new tab. Only the URLs this page rendered through the filter above
+// are touched, so other external links keep their behaviour. Runs before the theme's ready handler,
+// so slider clones inherit the attributes.
+add_action( 'wp_footer', function () {
+  if ( empty( $GLOBALS['mdt_external_urls'] ) ) {
+    return;
+  }
+  ?>
+  <script>
+    (function () {
+      var urls = <?php echo wp_json_encode( array_keys( $GLOBALS['mdt_external_urls'] ) ); ?>;
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        if (urls.indexOf(a.getAttribute('href')) !== -1) { a.target = '_blank'; a.rel = 'noopener'; }
+      });
+    })();
+  </script>
+  <?php
+}, 99 );
 
 function admin_style() {
   wp_enqueue_style('admin-styles', get_template_directory_uri().'/assets/static/css/admin.css');

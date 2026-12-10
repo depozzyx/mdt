@@ -176,6 +176,28 @@ h2.sc__title {
     object-fit: cover;
 }
 
+/* Project photos crop from the top, keeping the furniture at the bottom of the frame in view. */
+.lp__proj .img__bl img {
+    object-position: bottom;
+}
+
+/* Product cards on landing pages show the whole photo in a fixed 610:508 frame (the old pr-prev crop shape). */
+.lp__products .img__bl {
+    background: #fff;
+}
+
+.lp__products .img__bl img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 610 / 508;
+    object-fit: contain;
+}
+
+/* The white title can now sit on a pale letterbox band instead of the photo. */
+.lp__products .card__title {
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
 .lp__tile-text {
     margin-top: 22px;
     color: rgba(52, 52, 52, 0.88);
@@ -309,5 +331,99 @@ h2.sc__title {
 @media (max-width: 767px) {
     .lp__intro .lp__slogan {
         font-size: 20px;
+    }
+}
+
+/* Label next to the second phone on the contacts page: wrap as a whole, not mid-name. */
+.contacts__ph-label {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/*
+ * "Developed by" credit in the footer: logo instead of text. The studio name stays in the markup
+ * for search engines and screen readers. The spacing lives on .footer__main because .footer__bottom
+ * is absolutely positioned on desktop and used to touch the contact button above it.
+ */
+.made__logo {
+    display: inline-block;
+    width: 104px;
+    height: 26px;
+    margin: -2px 0 0 4px;
+    vertical-align: middle;
+}
+
+.made__name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.made a {
+    position: relative;
+}
+
+@media (min-width: 1024px) {
+    .footer__main {
+        padding-bottom: 28px;
+    }
+
+    .footer__bottom {
+        align-items: center !important; /* the logo is taller than the text beside it */
+    }
+}
+
+/* Tablet: the credit column is sized for a short text and would push the logo off-screen. */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .footer__bottom .footer__col-2 {
+        flex: 1 1 auto;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .footer__bottom .footer__col-3 {
+        flex: 0 0 auto;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+        white-space: nowrap;
+    }
+}
+
+/* Project pages: «Колаж фото» block (single-projects.php) — uncropped photos in columns whose widths
+   (set inline by mdt_collage_columns(), which assumes the 24px gap) make every column end at the same height. */
+.media__collage {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.media__collage-col {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.media__collage-item,
+.media__collage-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 767px) {
+    .media__collage,
+    .media__collage-col {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .media__collage-col {
+        width: 100% !important;
     }
 }

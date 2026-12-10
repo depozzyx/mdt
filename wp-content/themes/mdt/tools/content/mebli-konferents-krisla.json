@@ -1,7 +1,8 @@
 {
     "_readme": [
         "Page «Конференц крісла» (/category/mebli/konferents-krisla/) and its products. uk written from manufacturer data; ru and en are translations.",
-        "Products and photos: bejot.eu and ldseating.com (source per image under \"media\"). Page photo: Omni Space project (see mebli-common.json)."
+        "Products and photos: bejot.eu and ldseating.com (source per image under \"media\"). Page photo: Omni Space project (see mebli-common.json).",
+        "2026-11-28: the client sent photos and links for Noti Eke, Diemme Match, Bejot Split SP 215 (new green photo), MDD Baltic 2 Classic, LD Seating Arcus 251-Z and Diemme Miss; these lead the cards in that order, followed by the existing Volo, Momo and Seance. Client photos were used as sent (Eke and Baltic widened to 1000:832 by stretching their edge columns); the Miss photo is miss-03 from diemmeoffice.com, cropped. Texts are from each manufacturer page. Noti, Diemme and MDD were added to the brands block."
     ],
     "media": {
         "p-bejot-volo-1": {
@@ -43,6 +44,36 @@
             "file": "p-ld-seance-3.jpg",
             "title": "LD Seating Seance",
             "source": "https://www.ldseating.com/en/seance"
+        },
+        "p-noti-eke-1": {
+            "file": "p-noti-eke-1.jpg",
+            "title": "Noti Eke",
+            "source": "https://www.noti.pl/en/furniture/collections/eke"
+        },
+        "p-diemme-match-1": {
+            "file": "p-diemme-match-1.jpg",
+            "title": "Diemme Match",
+            "source": "https://www.diemmeoffice.com/en/collections/match/"
+        },
+        "p-bejot-split-6": {
+            "file": "p-bejot-split-6.jpg",
+            "title": "Bejot Split SP 215",
+            "source": "https://www.bejot.eu/en/product/split-plastic-chairs/model/sp-215"
+        },
+        "p-mdd-baltic-2-1": {
+            "file": "p-mdd-baltic-2-1.jpg",
+            "title": "MDD Baltic 2 Classic",
+            "source": "https://mdd.eu/en/seating/baltic-2-classic-chair-sledge-base/"
+        },
+        "p-ld-arcus-251z-1": {
+            "file": "p-ld-arcus-251z-1.jpg",
+            "title": "LD Seating Arcus 251-Z",
+            "source": "https://ldseating.com/en/arcus/251-z"
+        },
+        "p-diemme-miss-1": {
+            "file": "p-diemme-miss-1.jpg",
+            "title": "Diemme Miss",
+            "source": "https://www.diemmeoffice.com/en/collections/miss/"
         }
     },
     "defaults": {
@@ -145,7 +176,9 @@
                 "p__g": [
                     "@media:p-bejot-volo-1",
                     "@media:p-bejot-volo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/volo-lightweight-conference-chairs/model/vo-215"
             }
         },
         {
@@ -219,7 +252,9 @@
                 "p__g": [
                     "@media:p-bejot-momo-1",
                     "@media:p-bejot-momo-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/momo-conference-chairs/model/mo-260"
             }
         },
         {
@@ -228,7 +263,7 @@
                 "slug": "bejot-split-sp-215",
                 "title": "Bejot Split SP 215"
             },
-            "thumbnail": "@media:p-bejot-split-1",
+            "thumbnail": "@media:p-bejot-split-6",
             "acf": {
                 "p__descr": {
                     "uk": "Split — легкі й міцні пластикові конференц-стільці за дизайном італійця Франческо Меди (Francesco Meda). М’яка гнучка чаша забезпечує комфорт, а стійкі ніжки — міцність. Стільці добре штабелюються й підходять і для приміщень, і для відкритих просторів. Доступні в шести кольорах.",
@@ -299,9 +334,12 @@
                     }
                 ],
                 "p__g": [
+                    "@media:p-bejot-split-6",
                     "@media:p-bejot-split-1",
                     "@media:p-bejot-split-5"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/split-plastic-chairs/model/sp-215"
             }
         },
         {
@@ -375,7 +413,315 @@
                 "p__g": [
                     "@media:p-ld-seance-1",
                     "@media:p-ld-seance-3"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ldseating.com/en/seance"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "noti-eke",
+                "title": "Noti Eke"
+            },
+            "thumbnail": "@media:p-noti-eke-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Eke — легкий стілець Noti за дизайном Нікодема Шпунара. Виразна деталь каркаса — «вузол» із переплетених гнутих труб, а сильні кути ніжок і спинки дали колекції назву. Є версії з фанерою під шпоном дуба, з м’яким сидінням і з повністю оббитою спинкою в тканинах Noti; без оббивки стільці штабелюються.",
+                    "ru": "Eke — легкий стул Noti по дизайну Никодема Шпунара. Выразительная деталь каркаса — «узел» из переплетенных гнутых труб, а сильные углы ножек и спинки дали коллекции название. Есть версии из фанеры под шпоном дуба, с мягким сиденьем и с полностью обитой спинкой в тканях Noti; без обивки стулья штабелируются.",
+                    "en": "Eke is a light Noti chair designed by Nikodem Szpunar. Its distinctive frame detail is a knot of intertwined bent tubes, and the strong angles of the legs and back gave the family its name. It comes in oak-veneered plywood, with an upholstered seat, or with a fully upholstered back in Noti fabrics; the non-upholstered version stacks."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Noti (Польща)",
+                            "ru": "Noti (Польша)",
+                            "en": "Noti (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Nikodem Szpunar"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "фарбована сталь",
+                            "ru": "окрашенная сталь",
+                            "en": "painted steel"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-noti-eke-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/eke"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "diemme-match",
+                "title": "Diemme Match"
+            },
+            "thumbnail": "@media:p-diemme-match-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Match — універсальний стілець Diemme для спільних просторів, що поєднує функціональність і персоналізацію. Лаконічний стиль і гнучка конструкція підходять для навчальних аудиторій, переговорних, коворкінгів, їдалень і зон очікування; є версія з пюпітром для записів.",
+                    "ru": "Match — универсальный стул Diemme для общих пространств, сочетающий функциональность и персонализацию. Лаконичный стиль и гибкая конструкция подходят для учебных аудиторий, переговорных, коворкингов, столовых и зон ожидания; есть версия с пюпитром для записей.",
+                    "en": "Match is a versatile Diemme chair for shared spaces that combines function with customisation. Its essential style and adaptable structure suit classrooms, meeting rooms, coworking areas, canteens and waiting rooms; a version with a writing tablet is available."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Diemme (Італія)",
+                            "ru": "Diemme (Италия)",
+                            "en": "Diemme (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Scagnellato & Ferrarese"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-diemme-match-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/match/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "mdd-baltic-2-classic",
+                "title": "MDD Baltic 2 Classic"
+            },
+            "thumbnail": "@media:p-mdd-baltic-2-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Baltic 2 Classic — елегантний м’який стілець MDD на легкій дротяній основі-полозі. Оббите сидіння з м’якою подушкою зберігає комфорт у будь-якому сценарії, а штабельована основа робить стілець зручним для конференц-залів, навчальних просторів і ресторанів, де розстановку часто змінюють.",
+                    "ru": "Baltic 2 Classic — элегантный мягкий стул MDD на легком проволочном основании-полозе. Обитое сиденье с мягкой подушкой сохраняет комфорт в любом сценарии, а штабелируемое основание делает стул удобным для конференц-залов, учебных пространств и ресторанов, где расстановку часто меняют.",
+                    "en": "Baltic 2 Classic is an elegant upholstered MDD chair on a light wire sledge base. The upholstered seat with a soft cushion stays comfortable in any setting, and the stackable base makes it practical for conference, education and restaurant spaces that are often rearranged."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "MDD (Польща)",
+                            "ru": "MDD (Польша)",
+                            "en": "MDD (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": ".mdd"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Штабелювання",
+                            "ru": "Штабелирование",
+                            "en": "Stacking"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "до 5 шт.",
+                            "ru": "до 5 шт.",
+                            "en": "up to 5"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-mdd-baltic-2-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/seating/baltic-2-classic-chair-sledge-base/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-arcus-251-z",
+                "title": "LD Seating Arcus 251-Z"
+            },
+            "thumbnail": "@media:p-ld-arcus-251z-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Arcus 251-Z — штабельоване конференц-крісло LD Seating за дизайном Мартіна Баллендата: оббите сидіння, сітчаста спинка, підлокітники та консольна сталева основа. Легко змінні опори, гарантія 5 років.",
+                    "ru": "Arcus 251-Z — штабелируемое конференц-кресло LD Seating по дизайну Мартина Баллендата: обитое сиденье, сетчатая спинка, подлокотники и консольное стальное основание. Легко заменяемые опоры, гарантия 5 лет.",
+                    "en": "Arcus 251-Z is a stackable LD Seating conference chair designed by Martin Ballendat, with an upholstered seat, mesh backrest, armrests and a steel cantilever base. Easily replaceable glides and a 5-year warranty."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Martin Ballendat"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Штабелювання",
+                            "ru": "Штабелирование",
+                            "en": "Stacking"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "так",
+                            "ru": "да",
+                            "en": "yes"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-arcus-251z-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/arcus/251-z"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "diemme-miss",
+                "title": "Diemme Miss"
+            },
+            "thumbnail": "@media:p-diemme-miss-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Miss — сучасне мінімалістичне крісло Diemme з динамічними витонченими лініями. Широке сидіння та гнучка спинка підтримують поставу й забезпечують комфорт; колекція має версії на хрестовині, полозі, ніжках і з підлокітниками.",
+                    "ru": "Miss — современное минималистичное кресло Diemme с динамичными утонченными линиями. Широкое сиденье и гибкая спинка поддерживают осанку и обеспечивают комфорт; в коллекции есть версии на крестовине, полозьях, ножках и с подлокотниками.",
+                    "en": "Miss is a modern, minimalist Diemme chair with dynamic, refined lines. A generous seat and a flexible backrest support posture and keep you comfortable; the family includes star-base, sled-base, four-leg and armchair versions."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Diemme (Італія)",
+                            "ru": "Diemme (Италия)",
+                            "en": "Diemme (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Конференц-крісло",
+                            "ru": "Конференц-кресло",
+                            "en": "Conference chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Diemme Lab"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-diemme-miss-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.diemmeoffice.com/en/collections/miss/"
             }
         },
         {
@@ -405,9 +751,9 @@
                     "en": "Conference chairs for halls and auditoriums"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Конференц-крісла</strong> потрібні там, де простір часто змінює формат: сьогодні — презентація на 80 гостей, завтра — воркшоп у командах. Тому для конференц-залів, аудиторій і навчальних класів важливі <strong>легкість, штабелювання та з’єднання в ряди</strong>. MDT пропонує <strong>конференц-крісла Bejot і LD Seating</strong> — від легких пластикових стільців до оббитих моделей і лав для холів.",
-                    "ru": "<strong>Конференц-кресла</strong> нужны там, где пространство часто меняет формат: сегодня — презентация на 80 гостей, завтра — воркшоп в командах. Поэтому для конференц-залов, аудиторий и учебных классов важны <strong>легкость, штабелирование и соединение в ряды</strong>. MDT предлагает <strong>конференц-кресла Bejot и LD Seating</strong> — от легких пластиковых стульев до обитых моделей и скамей для холлов.",
-                    "en": "<strong>Conference chairs</strong> are needed wherever a space keeps changing format: a presentation for 80 guests today, a team workshop tomorrow. That is why conference halls, auditoriums and training rooms need chairs that are <strong>light, stackable and can be linked in rows</strong>. MDT offers <strong>Bejot and LD Seating conference chairs</strong>, from lightweight plastic chairs to upholstered models and benches for lobbies."
+                    "uk": "<strong>Конференц-крісла</strong> потрібні там, де простір часто змінює формат: сьогодні — презентація на 80 гостей, завтра — воркшоп у командах. Тому для конференц-залів, аудиторій і навчальних класів важливі <strong>легкість, штабелювання та з’єднання в ряди</strong>. MDT пропонує <strong>конференц-крісла</strong> — від легких пластикових стільців до оббитих моделей і лав для холів.",
+                    "ru": "<strong>Конференц-кресла</strong> нужны там, где пространство часто меняет формат: сегодня — презентация на 80 гостей, завтра — воркшоп в командах. Поэтому для конференц-залов, аудиторий и учебных классов важны <strong>легкость, штабелирование и соединение в ряды</strong>. MDT предлагает <strong>конференц-кресла</strong> — от легких пластиковых стульев до обитых моделей и скамей для холлов.",
+                    "en": "<strong>Conference chairs</strong> are needed wherever a space keeps changing format: a presentation for 80 guests today, a team workshop tomorrow. That is why conference halls, auditoriums and training rooms need chairs that are <strong>light, stackable and can be linked in rows</strong>. MDT offers <strong>conference chairs</strong>, from lightweight plastic chairs to upholstered models and benches for lobbies."
                 },
                 "lp__products-title": {
                     "uk": "Моделі конференц-крісел",
@@ -415,9 +761,14 @@
                     "en": "Conference chair models"
                 },
                 "lp__products": [
+                    "@product:noti-eke",
+                    "@product:diemme-match",
+                    "@product:bejot-split-sp-215",
+                    "@product:mdd-baltic-2-classic",
+                    "@product:ld-seating-arcus-251-z",
+                    "@product:diemme-miss",
                     "@product:bejot-volo-vo-215",
                     "@product:bejot-momo-mo-260",
-                    "@product:bejot-split-sp-215",
                     "@product:ld-seating-seance"
                 ],
                 "lp__brands-title": {
@@ -427,16 +778,19 @@
                 },
                 "lp__brands": [
                     "@suppliers:bejot",
-                    "@suppliers:ld-seating"
+                    "@suppliers:ld-seating",
+                    "@suppliers:noti",
+                    "@suppliers:diemme",
+                    "@suppliers:mdd"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
                     {
-                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-mediakompaniyi",
+                        "lp__proj-post": "@projects:ofis-produktovoyi-kompaniyi",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -459,7 +813,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-danone",
+                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-kompaniyi-danone",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -482,7 +836,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:it-ofis-limasol",
+                        "lp__proj-post": "@projects:ofis-pryvatnoyi-kompaniyi-4",
                         "lp__proj-city": {
                             "uk": "Лімасол",
                             "ru": "Лимасол",
@@ -499,9 +853,9 @@
                             "en": "Conference rooms"
                         },
                         "lp__proj-area": {
-                            "uk": "2 100 м²",
-                            "ru": "2 100 м²",
-                            "en": "2,100 m²"
+                            "uk": "1 800 м²",
+                            "ru": "1 800 м²",
+                            "en": "1,800 m²"
                         }
                     }
                 ],

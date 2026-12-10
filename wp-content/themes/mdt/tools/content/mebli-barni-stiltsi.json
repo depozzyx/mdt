@@ -1,9 +1,17 @@
 {
     "_readme": [
         "Page «Барні стільці» (/category/mebli/barni-stiltsi/) and its products. uk written from manufacturer data; ru and en are translations.",
-        "Products and photos: bejot.eu (source per image under \"media\"). Page photo: Zest/Omni Space project (see mebli-common.json)."
+        "Products and photos: bejot.eu (source per image under \"media\"). Page photo: Zest/Omni Space project (see mebli-common.json).",
+        "Six products from the client (Nov 2026): Noti Kap, LD Seating Pin H850, MDD Team, 4Corners Sled, MIDJ Qua-ndo H75, Inclass Arum; photos supplied by the client (Pin and Arum cropped to 1000:832, the others extended to it), facts from the linked manufacturer pages. Kap, Sled and Arum are normal-height chairs, listed here at the client's request.",
+        "2026-12-03: the client put Audo The Penguin (fully upholstered dining chair, normal height, at the client's request) and LD Seating Sunrise 153-Q-750 in place of the last two cards (Bejot Spin SN-W-H and Lift LF 10R, which leave this page's card list but stay published). Penguin's lifestyle photo cropped to 1000:832; Sunrise's white-background photo extended to it. Facts from the manufacturer pages.",
+        "2026-12-07: page photo replaced with a client-supplied photo (cat-barni-stiltsi-1: office kitchen with a bar counter and four black bar stools); the old one (proj-zit-25, Zest IT office) was a project photo in mebli-common.json until the 2026-12-07 project rewrite and has been removed."
     ],
     "media": {
+        "cat-barni-stiltsi-1": {
+            "file": "cat-barni-stiltsi-1.jpg",
+            "title": "Офісна кухня з барною стійкою та барними стільцями",
+            "source": "client-supplied photo, 2026-12-07"
+        },
         "p-bejot-orte-h-1": {
             "file": "p-bejot-orte-h-1.jpg",
             "title": "Bejot Orte OT H",
@@ -43,6 +51,46 @@
             "file": "p-bejot-lift-2.jpg",
             "title": "Bejot Lift LF 10R",
             "source": "https://www.bejot.eu/en/product/lift-bar-stools/model/lf-10r"
+        },
+        "p-noti-kap-1": {
+            "file": "p-noti-kap-1.jpg",
+            "title": "Noti Kap",
+            "source": "client photo, Nov 2026; product: https://www.noti.pl/en/furniture/collections/kap"
+        },
+        "p-ld-pin-h850-1": {
+            "file": "p-ld-pin-h850-1.jpg",
+            "title": "LD Seating Pin H850",
+            "source": "client photo, Nov 2026; product: https://ldseating.com/en/pin/h850"
+        },
+        "p-mdd-team-stool-1": {
+            "file": "p-mdd-team-stool-1.jpg",
+            "title": "MDD Team",
+            "source": "client photo, Nov 2026; product: https://mdd.eu/en/seating/team-stool-upholstered/?con=S1-M012_T1-4519-500046&symbol=TE01HF"
+        },
+        "p-4corners-sled-1": {
+            "file": "p-4corners-sled-1.jpg",
+            "title": "4Corners Sled",
+            "source": "client photo, Nov 2026; product: https://4corners.space/shop-ru/sled"
+        },
+        "p-midj-qua-ndo-h75-1": {
+            "file": "p-midj-qua-ndo-h75-1.jpg",
+            "title": "MIDJ Qua-ndo H75",
+            "source": "client photo, Nov 2026; product: https://www.midj.com/product/quando-h75-m-ts/01tSW00000BY3yeYAD?redirect=false"
+        },
+        "p-inclass-arum-1": {
+            "file": "p-inclass-arum-1.jpg",
+            "title": "Inclass Arum",
+            "source": "client photo, Nov 2026; product: https://inclass.es/collection/arum/"
+        },
+        "p-audo-the-penguin-1": {
+            "file": "p-audo-the-penguin-1.jpg",
+            "title": "Audo The Penguin",
+            "source": "client photo, Dec 2026; product: https://audocph.com/products/the-penguin-dining-chair-fully-upholstered"
+        },
+        "p-ld-sunrise-153-q-750-1": {
+            "file": "p-ld-sunrise-153-q-750-1.jpg",
+            "title": "LD Seating Sunrise 153-Q-750",
+            "source": "client photo, Dec 2026; product: https://ldseating.com/en/sunrise/153-q-750"
         }
     },
     "defaults": {
@@ -141,7 +189,9 @@
                 "p__g": [
                     "@media:p-bejot-orte-h-1",
                     "@media:p-bejot-orte-h-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/orte-bar-stools/model/ot-h"
             }
         },
         {
@@ -227,7 +277,9 @@
                 "p__g": [
                     "@media:p-bejot-epocc-h-1",
                     "@media:p-bejot-epocc-h-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/epocc-bar-stools/model/ep-h"
             }
         },
         {
@@ -309,7 +361,9 @@
                 "p__g": [
                     "@media:p-bejot-spin-h-1",
                     "@media:p-bejot-spin-h-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/spin-bar-stools/model/sn-w-h"
             }
         },
         {
@@ -407,16 +461,610 @@
                 "p__g": [
                     "@media:p-bejot-lift-1",
                     "@media:p-bejot-lift-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bejot.eu/en/product/lift-bar-stools/model/lf-10r"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "noti-kap",
+                "title": "Noti Kap"
+            },
+            "thumbnail": "@media:p-noti-kap-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Kap — колекція стільців Noti за дизайном Studio Kabo & Pydo. Сидіння й спинка розділені та з’єднані виразною деталлю-«крапкою», а спинка рухається разом із тілом. Корпус — поліпропілен зі скловолокном: без оббивки, з м’якою накладкою на сидінні або повністю оббитий. Є версії на ніжках, з підлокітниками та на поворотних основах.",
+                    "ru": "Kap — коллекция стульев Noti по дизайну Studio Kabo & Pydo. Сиденье и спинка разделены и соединены выразительной деталью-«точкой», а спинка двигается вместе с телом. Корпус — полипропилен со стекловолокном: без обивки, с мягкой накладкой на сиденье или полностью обитый. Есть версии на ножках, с подлокотниками и на поворотных основаниях.",
+                    "en": "Kap is a Noti chair collection designed by Studio Kabo & Pydo. The seat and back are separate and joined by a distinctive dot-shaped detail, and the back follows the movement of the body. The shell is glass-fibre-reinforced polypropylene: plain, with an upholstered seat pad or fully upholstered. There are versions on legs, with armrests and on swivel bases."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Noti (Польща)",
+                            "ru": "Noti (Польша)",
+                            "en": "Noti (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Стілець",
+                            "ru": "Стул",
+                            "en": "Chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Studio Kabo & Pydo"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Сидіння та спинка",
+                            "ru": "Сиденье и спинка",
+                            "en": "Seat and back"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "поліпропілен зі скловолокном; опція — оббивка тканиною або шкірою",
+                            "ru": "полипропилен со стекловолокном; опция — обивка тканью или кожей",
+                            "en": "glass-fibre-reinforced polypropylene; fabric or leather upholstery optional"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-noti-kap-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.noti.pl/en/furniture/collections/kap"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-pin-h850",
+                "title": "LD Seating Pin H850"
+            },
+            "thumbnail": "@media:p-ld-pin-h850-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Pin — поворотний табурет LD Seating для барних стійок, рецепцій і високих столів. Висота регулюється, а основа дозволяє балансувати з нахилом до 10° — сидіти зручно, а корпус залишається в русі.",
+                    "ru": "Pin — поворотный табурет LD Seating для барных стоек, ресепшн и высоких столов. Высота регулируется, а основание позволяет балансировать с наклоном до 10° — сидеть удобно, а тело остается в движении.",
+                    "en": "Pin is a swivel stool by LD Seating for bar counters, receptions and high tables. Its height is adjustable, and the base allows balancing with a tilt of up to 10°, so sitting is comfortable while the body stays active."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Поворотний барний табурет",
+                            "ru": "Поворотный барный табурет",
+                            "en": "Swivel bar stool"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "висота 600–850 мм, Ш 400 × Г 400 мм",
+                            "ru": "высота 600–850 мм, Ш 400 × Г 400 мм",
+                            "en": "height 600–850 mm, W 400 × D 400 mm"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Основа",
+                            "ru": "Основание",
+                            "en": "Base"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "чорна кругла, нахил до 10°",
+                            "ru": "черное круглое, наклон до 10°",
+                            "en": "black round, tilts up to 10°"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-pin-h850-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/pin/h850"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "mdd-team-stool",
+                "title": "MDD Team"
+            },
+            "thumbnail": "@media:p-mdd-team-stool-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Team — високий оббитий стілець MDD на чотирьох сталевих ніжках із підніжкою. Доступний у двох висотах — барній (TE01HF) та напівбарній (TE11HF); колір каркаса обирають за RAL, оббивку — з колекцій тканин або шкіри.",
+                    "ru": "Team — высокий обитый стул MDD на четырех стальных ножках с подножкой. Доступен в двух высотах — барной (TE01HF) и полубарной (TE11HF); цвет каркаса выбирают по RAL, обивку — из коллекций тканей или кожи.",
+                    "en": "Team is an upholstered MDD high stool on four steel legs with a footrest. It comes in two heights, bar (TE01HF) and kitchen (TE11HF); the frame colour is chosen from RAL and the upholstery from fabric or leather collections."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "MDD (Польща)",
+                            "ru": "MDD (Польша)",
+                            "en": "MDD (Poland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Барний стілець",
+                            "ru": "Барный стул",
+                            "en": "Bar stool"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "сталь, порошкове фарбування (RAL)",
+                            "ru": "сталь, порошковая окраска (RAL)",
+                            "en": "powder-coated steel (RAL)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Ш 500 × Г 430 × В 900 мм",
+                            "ru": "Ш 500 × Г 430 × В 900 мм",
+                            "en": "W 500 × D 430 × H 900 mm"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-mdd-team-stool-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://mdd.eu/en/seating/team-stool-upholstered/?con=S1-M012_T1-4519-500046&symbol=TE01HF"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "4corners-sled",
+                "title": "4Corners Sled"
+            },
+            "thumbnail": "@media:p-4corners-sled-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Sled — стілець українського бренду 4Corners за дизайном Влада Толочка. М’яке сидіння й спинка з ергономічним нахилом, металевий каркас на полозах і підлокітники. Колір тканини й металу обирають під інтер’єр.",
+                    "ru": "Sled — стул украинского бренда 4Corners по дизайну Влада Толочко. Мягкое сиденье и спинка с эргономичным наклоном, металлический каркас на полозьях и подлокотники. Цвет ткани и металла выбирают под интерьер.",
+                    "en": "Sled is a chair by the Ukrainian brand 4Corners, designed by Vlad Tolochko. It has a soft seat and back with an ergonomic tilt, a metal sled frame and armrests. The fabric and metal colours are chosen to suit the interior."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "4Corners (Україна)",
+                            "ru": "4Corners (Украина)",
+                            "en": "4Corners (Ukraine)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Стілець",
+                            "ru": "Стул",
+                            "en": "Chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Влад Толочко",
+                            "ru": "Влад Толочко",
+                            "en": "Vlad Tolochko"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "метал, кольори RAL 9005, 9016, 7016, 9001; інші — на замовлення",
+                            "ru": "металл, цвета RAL 9005, 9016, 7016, 9001; другие — под заказ",
+                            "en": "metal, RAL 9005, 9016, 7016, 9001; other colours to order"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Ш 600 × Г 540 × В 810 мм, сидіння 500 мм",
+                            "ru": "Ш 600 × Г 540 × В 810 мм, сиденье 500 мм",
+                            "en": "W 600 × D 540 × H 810 mm, seat 500 mm"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-4corners-sled-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://4corners.space/shop-ru/sled"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "midj-qua-ndo-h75",
+                "title": "MIDJ Qua-ndo H75"
+            },
+            "thumbnail": "@media:p-midj-qua-ndo-h75-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Qua-ndo — барний стілець MIDJ за дизайном Паоло Верньє (2022). Металевий каркас на чотирьох ніжках поєднано з м’яким сидінням і спинкою-валиком. Оббивка — тканина, велюр, екошкіра або шкіра; метал — у широкій палітрі кольорів.",
+                    "ru": "Qua-ndo — барный стул MIDJ по дизайну Паоло Вернье (2022). Металлический каркас на четырех ножках сочетается с мягким сиденьем и спинкой-валиком. Обивка — ткань, велюр, экокожа или кожа; металл — в широкой палитре цветов.",
+                    "en": "Qua-ndo is a MIDJ bar stool designed by Paolo Vernier (2022). A four-legged metal frame is combined with a padded seat and a bolster backrest. Upholstery options are fabric, velvet, faux leather or leather, and the metal comes in a wide range of colours."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "MIDJ (Італія)",
+                            "ru": "MIDJ (Италия)",
+                            "en": "MIDJ (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Барний стілець",
+                            "ru": "Барный стул",
+                            "en": "Bar stool"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Paolo Vernier"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Сидіння та спинка",
+                            "ru": "Сиденье и спинка",
+                            "en": "Seat and back"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "оббивка: тканина, велюр, екошкіра або шкіра",
+                            "ru": "обивка: ткань, велюр, экокожа или кожа",
+                            "en": "upholstered in fabric, velvet, faux leather or leather"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "метал",
+                            "ru": "металл",
+                            "en": "metal"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-midj-qua-ndo-h75-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.midj.com/product/quando-h75-m-ts/01tSW00000BY3yeYAD?redirect=false"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "inclass-arum",
+                "title": "Inclass Arum"
+            },
+            "thumbnail": "@media:p-inclass-arum-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Arum — крісло Inclass за дизайном Крістіана Горі. Сидіння нагадує річковий камінь, а спинка обіймає й переходить у підлокітники. Сталевий каркас, сидіння та спинка з поліпропілену в широкій палітрі кольорів; є версія з оббитим сидінням.",
+                    "ru": "Arum — кресло Inclass по дизайну Кристиана Гори. Сиденье напоминает речной камень, а спинка обнимает и переходит в подлокотники. Стальной каркас, сиденье и спинка из полипропилена в широкой палитре цветов; есть версия с обитым сиденьем.",
+                    "en": "Arum is an Inclass armchair designed by Cristian Gori. The seat recalls a river stone, and the embracing backrest flows into the armrests. It has a steel frame with a polypropylene seat and back in a wide range of colours; there is a version with an upholstered seat."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Inclass (Іспанія)",
+                            "ru": "Inclass (Испания)",
+                            "en": "Inclass (Spain)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Крісло",
+                            "ru": "Кресло",
+                            "en": "Armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Cristian Gori"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "сталь",
+                            "ru": "сталь",
+                            "en": "steel"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Сидіння та спинка",
+                            "ru": "Сиденье и спинка",
+                            "en": "Seat and back"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "поліпропілен; опція — оббите сидіння",
+                            "ru": "полипропилен; опция — обитое сиденье",
+                            "en": "polypropylene; upholstered seat optional"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-inclass-arum-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/arum/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "audo-the-penguin",
+                "title": "Audo The Penguin"
+            },
+            "thumbnail": "@media:p-audo-the-penguin-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "The Penguin — повністю оббитий обідній стілець Audo Copenhagen за дизайном Іба Кофод-Ларсена 1953 року, класика данського модерну середини століття. Вигнута спинка з гнутої фанери обіймає тіло й дає тривалий комфорт за столом, а тонкий сталевий каркас робить силует легким. Оббивка — тканина (зокрема Re-Wool і Hallingdal) або шкіра.",
+                    "ru": "The Penguin — полностью обитый обеденный стул Audo Copenhagen по дизайну Иба Кофод-Ларсена 1953 года, классика датского модерна середины века. Изогнутая спинка из гнутой фанеры обнимает тело и дает длительный комфорт за столом, а тонкий стальной каркас делает силуэт легким. Обивка — ткань (в том числе Re-Wool и Hallingdal) или кожа.",
+                    "en": "The Penguin is a fully upholstered dining chair by Audo Copenhagen, designed by Ib Kofod-Larsen in 1953 and a classic of mid-century Danish Modern. The curved moulded-plywood back cradles the body for lasting comfort at the table, while a slender steel frame keeps the silhouette light. Upholstery comes in fabric (including Re-Wool and Hallingdal) or leather."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Audo Copenhagen (Данія)",
+                            "ru": "Audo Copenhagen (Дания)",
+                            "en": "Audo Copenhagen (Denmark)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Обідній стілець",
+                            "ru": "Обеденный стул",
+                            "en": "Dining chair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Ib Kofod-Larsen"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "В 840 × Ш 570 × Г 570 мм, висота сидіння 470 мм",
+                            "ru": "В 840 × Ш 570 × Г 570 мм, высота сиденья 470 мм",
+                            "en": "H 840 × W 570 × D 570 mm, seat height 470 mm"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Каркас",
+                            "ru": "Каркас",
+                            "en": "Frame"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "сталь з порошковим покриттям, гнута фанера",
+                            "ru": "сталь с порошковым покрытием, гнутая фанера",
+                            "en": "powder-coated steel, moulded plywood"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-audo-the-penguin-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://audocph.com/products/the-penguin-dining-chair-fully-upholstered"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ld-seating-sunrise-153-q-750",
+                "title": "LD Seating Sunrise 153-Q-750"
+            },
+            "thumbnail": "@media:p-ld-sunrise-153-q-750-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Sunrise 153-Q-750 — барний стілець LD Seating з низькою спинкою та повністю оббитою оболонкою, без підлокітників. Легка основа-полоз зі сталевого дроту робить модель стриманою й акуратною біля стійки чи високого столу. Конфігуруються оббивка, підніжка та покриття основи.",
+                    "ru": "Sunrise 153-Q-750 — барный стул LD Seating с низкой спинкой и полностью обитой оболочкой, без подлокотников. Легкое основание-полоз из стальной проволоки делает модель сдержанной и аккуратной у стойки или высокого стола. Конфигурируются обивка, подставка для ног и покрытие основания.",
+                    "en": "Sunrise 153-Q-750 is an LD Seating bar stool with a low back and a fully upholstered shell, without armrests. A light steel-wire sled base keeps it neat and understated at a counter or high table. Upholstery, footrest and base finish are configurable."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "LD Seating (Чехія)",
+                            "ru": "LD Seating (Чехия)",
+                            "en": "LD Seating (Czech Republic)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Барний стілець",
+                            "ru": "Барный стул",
+                            "en": "Bar stool"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "В 940 × Ш 530 × Г 510 мм, висота сидіння 730 мм",
+                            "ru": "В 940 × Ш 530 × Г 510 мм, высота сиденья 730 мм",
+                            "en": "H 940 × W 530 × D 510 mm, seat height 730 mm"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Основа",
+                            "ru": "Основание",
+                            "en": "Base"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "полоз зі сталевого дроту, чорне порошкове покриття",
+                            "ru": "полоз из стальной проволоки, черное порошковое покрытие",
+                            "en": "steel-wire sled, black powder coat"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ld-sunrise-153-q-750-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://ldseating.com/en/sunrise/153-q-750"
             }
         },
         {
             "target": "category:mebli/barni-stiltsi",
-            "thumbnail": "@media:proj-zit-25",
+            "thumbnail": "@media:cat-barni-stiltsi-1",
             "thumbnail_alt": {
-                "uk": "Кухня-бар з барними стільцями в ІТ-офісі, Лімасол",
-                "ru": "Кухня-бар с барными стульями в ИТ-офисе, Лимасол",
-                "en": "Kitchen bar with bar stools in an IT office, Limassol"
+                "uk": "Офісна кухня з барною стійкою та барними стільцями",
+                "ru": "Офисная кухня с барной стойкой и барными стульями",
+                "en": "Office kitchen with a bar counter and bar stools"
             },
             "meta": {
                 "rank_math_title": {
@@ -437,9 +1085,9 @@
                     "en": "Bar stools for offices and hospitality"
                 },
                 "lp__intro": {
-                    "uk": "<strong>Барні стільці</strong> давно вийшли за межі барів: сьогодні вони стоять на офісних кухнях, у кав’ярнях, на рецепціях і біля високих столів для коротких зустрічей. Високе сидіння змінює ритм простору — розмова стає неформальнішою, а зона відпочинку — живішою. MDT пропонує <strong>барні стільці та високі табурети Bejot</strong> — від легких моделей на полозах до лофтових табуретів із масиву дуба й <strong>високих робочих стільців для режиму sit &amp; stand</strong>.",
-                    "ru": "<strong>Барные стулья</strong> давно вышли за пределы баров: сегодня они стоят на офисных кухнях, в кофейнях, на ресепшн и у высоких столов для коротких встреч. Высокое сиденье меняет ритм пространства — разговор становится неформальнее, а зона отдыха — живее. MDT предлагает <strong>барные стулья и высокие табуреты Bejot</strong> — от легких моделей на полозьях до лофтовых табуретов из массива дуба и <strong>высоких рабочих стульев для режима sit &amp; stand</strong>.",
-                    "en": "<strong>Bar stools</strong> have long since left the bar: today they stand in office kitchens, cafés, receptions and at high tables for quick meetings. A high seat changes the rhythm of a space — conversations become more informal and break areas livelier. MDT offers <strong>Bejot bar stools and high stools</strong>, from light sled-base models to loft-style solid-oak stools and <strong>high work stools for sit &amp; stand</strong>."
+                    "uk": "<strong>Барні стільці</strong> давно вийшли за межі барів: сьогодні вони стоять на офісних кухнях, у кав’ярнях, на рецепціях і біля високих столів для коротких зустрічей. Високе сидіння змінює ритм простору — розмова стає неформальнішою, а зона відпочинку — живішою. MDT пропонує <strong>барні стільці та високі табурети</strong> — від легких моделей на полозах до лофтових табуретів із масиву дуба й <strong>високих робочих стільців для режиму sit &amp; stand</strong>.",
+                    "ru": "<strong>Барные стулья</strong> давно вышли за пределы баров: сегодня они стоят на офисных кухнях, в кофейнях, на ресепшн и у высоких столов для коротких встреч. Высокое сиденье меняет ритм пространства — разговор становится неформальнее, а зона отдыха — живее. MDT предлагает <strong>барные стулья и высокие табуреты</strong> — от легких моделей на полозьях до лофтовых табуретов из массива дуба и <strong>высоких рабочих стульев для режима sit &amp; stand</strong>.",
+                    "en": "<strong>Bar stools</strong> have long since left the bar: today they stand in office kitchens, cafés, receptions and at high tables for quick meetings. A high seat changes the rhythm of a space — conversations become more informal and break areas livelier. MDT offers <strong>bar stools and high stools</strong>, from light sled-base models to loft-style solid-oak stools and <strong>high work stools for sit &amp; stand</strong>."
                 },
                 "lp__products-title": {
                     "uk": "Моделі барних стільців",
@@ -447,10 +1095,16 @@
                     "en": "Bar stool models"
                 },
                 "lp__products": [
+                    "@product:noti-kap",
+                    "@product:ld-seating-pin-h850",
+                    "@product:mdd-team-stool",
+                    "@product:4corners-sled",
+                    "@product:midj-qua-ndo-h75",
+                    "@product:inclass-arum",
                     "@product:bejot-orte-ot-h",
                     "@product:bejot-epocc-ep-h",
-                    "@product:bejot-spin-sn-w-h",
-                    "@product:bejot-lift-lf-10r"
+                    "@product:audo-the-penguin",
+                    "@product:ld-seating-sunrise-153-q-750"
                 ],
                 "lp__brands-title": {
                     "uk": "Бренди",
@@ -458,16 +1112,23 @@
                     "en": "Brands"
                 },
                 "lp__brands": [
-                    "@suppliers:bejot"
+                    "@suppliers:bejot",
+                    "@suppliers:noti",
+                    "@suppliers:ld-seating",
+                    "@suppliers:mdd",
+                    "@suppliers:4corners",
+                    "@suppliers:midj",
+                    "@suppliers:inclass",
+                    "@suppliers:audo"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
                     {
-                        "lp__proj-post": "@projects:it-ofis-limasol",
+                        "lp__proj-post": "@projects:ofis-pryvatnoyi-kompaniyi-4",
                         "lp__proj-city": {
                             "uk": "Лімасол",
                             "ru": "Лимасол",
@@ -484,13 +1145,13 @@
                             "en": "Kitchen bar, café"
                         },
                         "lp__proj-area": {
-                            "uk": "2 100 м²",
-                            "ru": "2 100 м²",
-                            "en": "2,100 m²"
+                            "uk": "1 800 м²",
+                            "ru": "1 800 м²",
+                            "en": "1,800 m²"
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-danone",
+                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-kompaniyi-danone",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",
@@ -513,7 +1174,7 @@
                         }
                     },
                     {
-                        "lp__proj-post": "@projects:ofis-mizhnarodnoyi-mediakompaniyi",
+                        "lp__proj-post": "@projects:ofis-produktovoyi-kompaniyi",
                         "lp__proj-city": {
                             "uk": "Київ",
                             "ru": "Киев",

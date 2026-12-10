@@ -1,7 +1,9 @@
 {
     "_readme": [
         "Page «Меблі для тераси» (/category/mebli/mebli-dlya-terasy/), its products and the Inclass supplier page. uk written from manufacturer data; ru and en are translations.",
-        "Products, photos and supplier text: inclass.es (collection pages, About us, Sustainability). Bejot Split is defined in mebli-konferents-krisla.json."
+        "Products, photos and supplier text: inclass.es (collection pages, About us, Sustainability). Bejot Split is defined in mebli-konferents-krisla.json.",
+        "2026-11-28: the client sent photos and links for Joyf Pool, Flexform Vulcano, Nardi Komodo, Ditre Italia Sanders Air, Stone Out, True Design Not Out, Ditre Italia Tao, Nardi Net and Ditre Italia Nathy; these lead the cards in that order, followed by the existing 15. Photos fitted to 1000:832 (lifestyle shots cropped, Not Out cropped to the middle at the client's request, Vulcano extended with its flat background; Komodo as sent). Texts from each manufacturer page; Tao's page has no description, so its text is general. Nardi has no supplier page, so it is not in the brands block.",
+        "2026-11-28: Nardi Net photo replaced with the client's white-background version (p-nardi-net-2; two yellow slivers at the edges painted white)."
     ],
     "media": {
         "logo-inclass": {
@@ -73,6 +75,51 @@
             "file": "p-inclass-barlis-2.jpg",
             "title": "Inclass Barlis Outdoor",
             "source": "https://inclass.es/collection/barlis-outdoor/"
+        },
+        "p-joyf-pool-1": {
+            "file": "p-joyf-pool-1.jpg",
+            "title": "Joyf Pool",
+            "source": "https://joyf.design/lounger-pool-0541"
+        },
+        "p-flexform-vulcano-1": {
+            "file": "p-flexform-vulcano-1.jpg",
+            "title": "Flexform Vulcano",
+            "source": "https://www.flexform.it/en/products/outdoor/all-products/sofas/sectional-sofas/vulcano"
+        },
+        "p-nardi-komodo-1": {
+            "file": "p-nardi-komodo-1.jpg",
+            "title": "Nardi Komodo",
+            "source": "https://www.nardioutdoor.com/en/products/sofas/komodo-poltrona_211_313.htm"
+        },
+        "p-ditre-sanders-air-1": {
+            "file": "p-ditre-sanders-air-1.jpg",
+            "title": "Ditre Italia Sanders Air",
+            "source": "https://www.ditreitalia.com/en/products/outdoor-armchairs-and-sunbed/sanders-air-2/"
+        },
+        "p-ditre-stone-out-1": {
+            "file": "p-ditre-stone-out-1.jpg",
+            "title": "Ditre Italia Stone Out",
+            "source": "https://www.ditreitalia.com/en/products/outdoor-complements/stone-out/"
+        },
+        "p-true-design-not-out-1": {
+            "file": "p-true-design-not-out-1.jpg",
+            "title": "True Design Not Out",
+            "source": "https://www.truedesign.it/en/products/not-out/"
+        },
+        "p-ditre-tao-1": {
+            "file": "p-ditre-tao-1.jpg",
+            "title": "Ditre Italia Tao",
+            "source": "https://www.ditreitalia.com/en/products/outdoor-sofas/tao/"
+        },
+        "p-nardi-net-2": {
+            "file": "p-nardi-net-2.jpg",
+            "title": "Nardi Net",
+            "source": "https://www.nardioutdoor.com/en/products/chairs/net_111_249.htm"
+        },
+        "p-ditre-nathy-1": {
+            "file": "p-ditre-nathy-1.jpg",
+            "title": "Ditre Italia Nathy",
+            "source": "https://www.ditreitalia.com/en/products/outdoor-armchairs-and-sunbed/nathy-2/"
         }
     },
     "defaults": {
@@ -171,7 +218,9 @@
                 "p__g": [
                     "@media:p-inclass-varya-1",
                     "@media:p-inclass-varya-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/varya-outdoor/"
             }
         },
         {
@@ -253,7 +302,9 @@
                 "p__g": [
                     "@media:p-inclass-taia-1",
                     "@media:p-inclass-taia-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/taia-outdoor/"
             }
         },
         {
@@ -335,7 +386,9 @@
                 "p__g": [
                     "@media:p-inclass-lea-1",
                     "@media:p-inclass-lea-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/lea-outdoor/"
             }
         },
         {
@@ -417,7 +470,9 @@
                 "p__g": [
                     "@media:p-inclass-oswell-1",
                     "@media:p-inclass-oswell-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/oswell-outdoor/"
             }
         },
         {
@@ -499,7 +554,9 @@
                 "p__g": [
                     "@media:p-inclass-barlis-1",
                     "@media:p-inclass-barlis-2"
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/collection/barlis-outdoor/"
             }
         },
         {
@@ -528,10 +585,576 @@
                             "@product:inclass-taia-outdoor",
                             "@product:inclass-lea-outdoor",
                             "@product:inclass-oswell-outdoor",
-                            "@product:inclass-barlis-outdoor"
+                            "@product:inclass-barlis-outdoor",
+                            "@product:inclass-essens",
+                            "@product:inclass-arum"
                         ]
                     }
-                ]
+                ],
+                "ext__on": 1,
+                "ext__url": "https://inclass.es/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "joyf-pool",
+                "title": "Joyf Pool"
+            },
+            "thumbnail": "@media:p-joyf-pool-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Pool — шезлонг Joyf, створений разом з українським дизайнером Дмитром Козіненком, що нагадує надувне коло з дитинства. М’які форми та легка конструкція дають відчуття невагомості, наповнення — гіпоалергенний пінополіуретан, а вбудований столик тримає напій, книжку чи снек під рукою. Підходить для дому, тераси й комерційних просторів.",
+                    "ru": "Pool — шезлонг Joyf, созданный вместе с украинским дизайнером Дмитрием Козиненко, напоминающий надувной круг из детства. Мягкие формы и легкая конструкция дают ощущение невесомости, наполнение — гипоаллергенный пенополиуретан, а встроенный столик держит напиток, книгу или снек под рукой. Подходит для дома, террасы и коммерческих пространств.",
+                    "en": "Pool is a Joyf lounger created with Ukrainian designer Dmytro Kozinenko that recalls a childhood inflatable ring. Soft shapes and a light structure give a sense of weightlessness, the filling is hypoallergenic polyurethane foam, and a built-in side table keeps a drink, book or snack within reach. For homes, terraces and commercial spaces."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Joyf (Україна)",
+                            "ru": "Joyf (Украина)",
+                            "en": "Joyf (Ukraine)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Шезлонг",
+                            "ru": "Шезлонг",
+                            "en": "Lounger"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Дмитро Козіненко",
+                            "ru": "Дмитрий Козиненко",
+                            "en": "Dmytro Kozinenko"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "алюмінієвий каркас, пінополіуретан, вулична тканина",
+                            "ru": "алюминиевый каркас, пенополиуретан, уличная ткань",
+                            "en": "aluminium frame, polyurethane foam, outdoor fabric"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "78 × 112 × 115 см",
+                            "ru": "78 × 112 × 115 см",
+                            "en": "78 × 112 × 115 cm"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-joyf-pool-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://joyf.design/lounger-pool-0541"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "flexform-vulcano",
+                "title": "Flexform Vulcano"
+            },
+            "thumbnail": "@media:p-flexform-vulcano-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Vulcano — модульна вулична система сидінь Flexform за дизайном Антоніо Чіттеріо (2019). Фірмове плетіння Flexform тут стало головним мотивом: основа з морської фанери, каркаси підлокітників і спинки з нержавіючої сталі 316, плетіння з поліпропіленового шнура або поліуретанової гуми. Композиції вільно складаються з окремих модулів.",
+                    "ru": "Vulcano — модульная уличная система сидений Flexform по дизайну Антонио Читтерио (2019). Фирменное плетение Flexform здесь стало главным мотивом: основание из морской фанеры, каркасы подлокотников и спинки из нержавеющей стали 316, плетение из полипропиленового шнура или полиуретановой резины. Композиции свободно собираются из отдельных модулей.",
+                    "en": "Vulcano is a Flexform outdoor seating system designed by Antonio Citterio (2019). Flexform’s signature weave becomes the main motif: a marine-plywood base, armrest and backrest frames in 316 stainless steel, and weaving in polypropylene cord or polyurethane rubber. Compositions are built freely from separate modules."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Flexform (Італія)",
+                            "ru": "Flexform (Италия)",
+                            "en": "Flexform (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Модульний диван",
+                            "ru": "Модульный диван",
+                            "en": "Modular sofa"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Antonio Citterio"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "морська фанера, нержавіюча сталь 316, плетіння",
+                            "ru": "морская фанера, нержавеющая сталь 316, плетение",
+                            "en": "marine plywood, 316 stainless steel, weave"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-flexform-vulcano-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.flexform.it/en/products/outdoor/all-products/sofas/sectional-sofas/vulcano"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "nardi-komodo",
+                "title": "Nardi Komodo"
+            },
+            "thumbnail": "@media:p-nardi-komodo-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Komodo — вуличне крісло Nardi з модульної системи м’яких сидінь, яку можна зібрати як завгодно. Каркас зі склонаповненого поліпропілену з УФ-стабілізаторами, спинку й підлокітники можна кріпити з будь-якого боку сидіння. Подушки знімні на блискавці, у тканинах Sunbrella та інших.",
+                    "ru": "Komodo — уличное кресло Nardi из модульной системы мягких сидений, которую можно собрать как угодно. Каркас из стеклонаполненного полипропилена с УФ-стабилизаторами, спинку и подлокотники можно крепить с любой стороны сиденья. Подушки съемные на молнии, в тканях Sunbrella и других.",
+                    "en": "Komodo is a Nardi outdoor armchair from a modular upholstered seating system that can be configured as you like. The frame is UV-stabilised fibreglass polypropylene, and the backrest and armrests attach to any side of the seat. Cushions are removable with zips, in Sunbrella and other fabrics."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Nardi (Італія)",
+                            "ru": "Nardi (Италия)",
+                            "en": "Nardi (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Вуличне крісло",
+                            "ru": "Уличное кресло",
+                            "en": "Outdoor armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "склонаповнений поліпропілен",
+                            "ru": "стеклонаполненный полипропилен",
+                            "en": "fibreglass polypropylene"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-nardi-komodo-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.nardioutdoor.com/en/products/sofas/komodo-poltrona_211_313.htm"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ditre-italia-sanders-air",
+                "title": "Ditre Italia Sanders Air"
+            },
+            "thumbnail": "@media:p-ditre-sanders-air-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Sanders Air — вулична версія одного з найвідоміших диванів Ditre Italia за дизайном Стефано Спессотто. До лінії входять дивани, низькі столики-платформи з масиву дерева та шезлонги.",
+                    "ru": "Sanders Air — уличная версия одного из самых известных диванов Ditre Italia по дизайну Стефано Спессотто. В линию входят диваны, низкие столики-платформы из массива дерева и шезлонги.",
+                    "en": "Sanders Air is the outdoor version of one of Ditre Italia’s most iconic sofas, designed by Stefano Spessotto. The line includes sofas, low solid-wood platform tables and sunbeds."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Ditre Italia (Італія)",
+                            "ru": "Ditre Italia (Италия)",
+                            "en": "Ditre Italia (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Шезлонг",
+                            "ru": "Шезлонг",
+                            "en": "Lounger"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Stefano Spessotto"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ditre-sanders-air-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/outdoor-armchairs-and-sunbed/sanders-air-2/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ditre-italia-stone-out",
+                "title": "Ditre Italia Stone Out"
+            },
+            "thumbnail": "@media:p-ditre-stone-out-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Stone Out — тріо журнальних столиків Ditre Italia за дизайном Стефано Спессотто, натхненне м’якими органічними формами річкової гальки. Столики ніби виточені з каменю й доповнюють форми та кольори всіх вуличних меблів Ditre Italia.",
+                    "ru": "Stone Out — трио журнальных столиков Ditre Italia по дизайну Стефано Спессотто, вдохновленное мягкими органическими формами речной гальки. Столики словно выточены из камня и дополняют формы и цвета всей уличной мебели Ditre Italia.",
+                    "en": "Stone Out is a trio of Ditre Italia coffee tables designed by Stefano Spessotto, inspired by the soft, organic shapes of river pebbles. As if carved from stone, they complement the forms and colours of all Ditre Italia outdoor furniture."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Ditre Italia (Італія)",
+                            "ru": "Ditre Italia (Италия)",
+                            "en": "Ditre Italia (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Журнальний столик",
+                            "ru": "Журнальный столик",
+                            "en": "Coffee table"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Stefano Spessotto"
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ditre-stone-out-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/outdoor-complements/stone-out/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "true-design-not-out",
+                "title": "True Design Not Out"
+            },
+            "thumbnail": "@media:p-true-design-not-out-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Not Out — вулична колекція True Design від студії E-ggs: стільці, крісла, диван і барні стільці. Каркас зі сталевого прутка з погодостійким фарбуванням і ніжки з поліпропілену; легкі лінії дозволяють штабелювати стільці, а знімна подушка сидіння доступна для всіх моделей.",
+                    "ru": "Not Out — уличная коллекция True Design от студии E-ggs: стулья, кресла, диван и барные стулья. Каркас из стального прутка с погодостойкой окраской и ножки из полипропилена; легкие линии позволяют штабелировать стулья, а съемная подушка сиденья доступна для всех моделей.",
+                    "en": "Not Out is a True Design outdoor collection by E-ggs studio: chairs, armchairs, a sofa and bar stools. The steel-rod frame has a weather-resistant finish and polypropylene feet; the light lines let the chairs stack, and a removable seat pad is available for every model."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "True Design (Італія)",
+                            "ru": "True Design (Италия)",
+                            "en": "True Design (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Барний стілець",
+                            "ru": "Барный стул",
+                            "en": "Bar stool"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "E-ggs"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "сталевий пруток, вулична фарба",
+                            "ru": "стальной пруток, уличная окраска",
+                            "en": "steel rod, outdoor finish"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-true-design-not-out-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.truedesign.it/en/products/not-out/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ditre-italia-tao",
+                "title": "Ditre Italia Tao"
+            },
+            "thumbnail": "@media:p-ditre-tao-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Tao — модульний вуличний диван Ditre Italia: окремі модулі складаються в прямі та кутові композиції. Оббивка — у колекції вуличних тканин Ditre Italia, конфігурацію можна підібрати в 3D-конфігураторі виробника.",
+                    "ru": "Tao — модульный уличный диван Ditre Italia: отдельные модули складываются в прямые и угловые композиции. Обивка — в коллекции уличных тканей Ditre Italia, конфигурацию можно подобрать в 3D-конфигураторе производителя.",
+                    "en": "Tao is a modular Ditre Italia outdoor sofa whose modules form straight and corner compositions. It is upholstered in Ditre Italia’s outdoor fabrics, and the layout can be planned in the maker’s 3D configurator."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Ditre Italia (Італія)",
+                            "ru": "Ditre Italia (Италия)",
+                            "en": "Ditre Italia (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Модульний диван",
+                            "ru": "Модульный диван",
+                            "en": "Modular sofa"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ditre-tao-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/outdoor-sofas/tao/"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "nardi-net",
+                "title": "Nardi Net"
+            },
+            "thumbnail": "@media:p-nardi-net-2",
+            "acf": {
+                "p__descr": {
+                    "uk": "Net — цільнолите вуличне крісло Nardi зі склонаповненого поліпропілену з радіальним візерунком квадратних отворів по всій поверхні. Матова фактура, нековзні гумові опори, матеріали придатні до переробки; подушка сидіння — на замовлення.",
+                    "ru": "Net — цельнолитое уличное кресло Nardi из стеклонаполненного полипропилена с радиальным узором квадратных отверстий по всей поверхности. Матовая фактура, нескользящие резиновые опоры, материалы пригодны для переработки; подушка сиденья — под заказ.",
+                    "en": "Net is a one-piece Nardi outdoor armchair in fibreglass polypropylene, decorated with a radial pattern of square perforations across the whole surface. Matt finish, non-slip rubber feet and recyclable materials; a seat cushion is available to order."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Nardi (Італія)",
+                            "ru": "Nardi (Италия)",
+                            "en": "Nardi (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Вуличне крісло",
+                            "ru": "Уличное кресло",
+                            "en": "Outdoor armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "склонаповнений поліпропілен",
+                            "ru": "стеклонаполненный полипропилен",
+                            "en": "fibreglass polypropylene"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Розміри",
+                            "ru": "Размеры",
+                            "en": "Dimensions"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "60,5 × 58,5 × 80 см",
+                            "ru": "60,5 × 58,5 × 80 см",
+                            "en": "60.5 × 58.5 × 80 cm"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-nardi-net-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.nardioutdoor.com/en/products/chairs/net_111_249.htm"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "ditre-italia-nathy-outdoor",
+                "title": "Ditre Italia Nathy"
+            },
+            "thumbnail": "@media:p-ditre-nathy-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Nathy — вулична версія ікони каталогу Ditre Italia за дизайном Габріеле та Оскара Буратті. Елегантний дерев’яний каркас круглого перерізу поєднано з ромбоподібним плетінням шнура. До колекції входять дивани й крісла для узгоджених зон відпочинку просто неба.",
+                    "ru": "Nathy — уличная версия иконы каталога Ditre Italia по дизайну Габриэле и Оскара Буратти. Элегантный деревянный каркас круглого сечения сочетается с ромбовидным плетением шнура. В коллекцию входят диваны и кресла для согласованных зон отдыха под открытым небом.",
+                    "en": "Nathy is the outdoor version of a Ditre Italia catalogue icon designed by Gabriele and Oscar Buratti. An elegant round-section wooden frame holds a refined diamond-pattern cord weave. The collection includes sofas and armchairs for coordinated outdoor spaces."
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Ditre Italia (Італія)",
+                            "ru": "Ditre Italia (Италия)",
+                            "en": "Ditre Italia (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Тип",
+                            "ru": "Тип",
+                            "en": "Type"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Вуличне крісло",
+                            "ru": "Уличное кресло",
+                            "en": "Outdoor armchair"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": "Gabriele & Oscar Buratti"
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріал",
+                            "ru": "Материал",
+                            "en": "Material"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "дерево, вуличний шнур",
+                            "ru": "дерево, уличный шнур",
+                            "en": "wood, outdoor cord"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-ditre-nathy-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.ditreitalia.com/en/products/outdoor-armchairs-and-sunbed/nathy-2/"
             }
         },
         {
@@ -561,9 +1184,9 @@
                     "en": "Furniture for terraces and outdoor spaces"
                 },
                 "lp__intro": {
-                    "uk": "Тераса, балкон чи патіо — це продовження інтер’єру, і меблі тут мають бути такими ж продуманими, як усередині. Водночас вони щодня працюють під сонцем, дощем і перепадами температур. MDT пропонує <strong>вуличні меблі Inclass Outdoor</strong> та <strong>Bejot</strong> — стільці, крісла, <strong>барні табурети й столи</strong> з поліпропілену та нержавіючої сталі для <strong>терас ресторанів і кафе, готелів, офісних патіо</strong> та приватних будинків.",
-                    "ru": "Терраса, балкон или патио — это продолжение интерьера, и мебель здесь должна быть такой же продуманной, как внутри. При этом она каждый день работает под солнцем, дождем и перепадами температур. MDT предлагает <strong>уличную мебель Inclass Outdoor</strong> и <strong>Bejot</strong> — стулья, кресла, <strong>барные табуреты и столы</strong> из полипропилена и нержавеющей стали для <strong>террас ресторанов и кафе, отелей, офисных патио</strong> и частных домов.",
-                    "en": "A terrace, balcony or patio is an extension of the interior, and its furniture deserves the same care as indoors — while facing sun, rain and temperature swings every day. MDT offers <strong>Inclass Outdoor</strong> and <strong>Bejot</strong> outdoor furniture: chairs, armchairs, <strong>bar stools and tables</strong> in polypropylene and stainless steel for <strong>restaurant and café terraces, hotels, office patios</strong> and private homes."
+                    "uk": "Тераса, балкон чи патіо — це продовження інтер’єру, і меблі тут мають бути такими ж продуманими, як усередині. Водночас вони щодня працюють під сонцем, дощем і перепадами температур. MDT пропонує <strong>вуличні меблі</strong> — стільці, крісла, <strong>барні табурети й столи</strong> з поліпропілену та нержавіючої сталі для <strong>терас ресторанів і кафе, готелів, офісних патіо</strong> та приватних будинків.",
+                    "ru": "Терраса, балкон или патио — это продолжение интерьера, и мебель здесь должна быть такой же продуманной, как внутри. При этом она каждый день работает под солнцем, дождем и перепадами температур. MDT предлагает <strong>уличную мебель</strong> — стулья, кресла, <strong>барные табуреты и столы</strong> из полипропилена и нержавеющей стали для <strong>террас ресторанов и кафе, отелей, офисных патио</strong> и частных домов.",
+                    "en": "A terrace, balcony or patio is an extension of the interior, and its furniture deserves the same care as indoors — while facing sun, rain and temperature swings every day. MDT offers <strong>outdoor furniture</strong>: chairs, armchairs, <strong>bar stools and tables</strong> in polypropylene and stainless steel for <strong>restaurant and café terraces, hotels, office patios</strong> and private homes."
                 },
                 "lp__products-title": {
                     "uk": "Моделі для тераси",
@@ -571,6 +1194,15 @@
                     "en": "Outdoor models"
                 },
                 "lp__products": [
+                    "@product:joyf-pool",
+                    "@product:flexform-vulcano",
+                    "@product:nardi-komodo",
+                    "@product:ditre-italia-sanders-air",
+                    "@product:ditre-italia-stone-out",
+                    "@product:true-design-not-out",
+                    "@product:ditre-italia-tao",
+                    "@product:nardi-net",
+                    "@product:ditre-italia-nathy-outdoor",
                     "@product:inclass-varya-outdoor",
                     "@product:inclass-taia-outdoor",
                     "@product:inclass-lea-outdoor",
@@ -608,8 +1240,8 @@
                     "@suppliers:bla-station"
                 ],
                 "lp__proj-title": {
-                    "uk": "Реалізовані об’єкти",
-                    "ru": "Реализованные объекты",
+                    "uk": "Реалізовані проєкти",
+                    "ru": "Реализованные проекты",
                     "en": "Completed projects"
                 },
                 "lp__proj": [
