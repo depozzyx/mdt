@@ -237,6 +237,26 @@ $(document).ready(function () {
         e.preventDefault();
     });
 
+    // Mobile menu. These three handlers are in production's built bundle but were missing from this
+    // source, so a local build had a dead burger and catalogue button.
+    $(document).on('click', '.toggle__cat-js', function (e) {
+        $('.main__nav-box').toggleClass('submenu-active');
+        $('.menu-nav__box').slideToggle();
+        e.preventDefault();
+    });
+
+    $(document).on('click', '.nav__bars', function (e) {
+        $('.main__nav').toggleClass('active');
+        $('body').toggleClass('menu-mode');
+        e.preventDefault();
+    });
+
+    $(document).on('click', '.close__nav', function (e) {
+        $('.main__nav').removeClass('active');
+        $('body').removeClass('menu-mode');
+        e.preventDefault();
+    });
+
     $(document).on('click', '.nav__cat-item-header a', function (e) {
         let parent = $(this).closest('.nav__cat-item');
         if(parent.hasClass('active')){

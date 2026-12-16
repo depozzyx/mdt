@@ -184,7 +184,7 @@
                             <?php foreach ($nav as $nav_item): ?>
                                 <?php if ($nav_item->object === 'category' && (int) $nav_item->object_id === (int) mdt_catalog_root_id()): ?>
                                     <li class="has-submenu <?php if (is_page($nav_item->object_id)) echo 'active'; ?>">
-                                        <a href="<?php echo get_permalink(mdt_catalog_root_id()); ?>">
+                                        <a href="#" class="toggle__cat-js">
                                             <span><?php echo $nav_item->title; ?></span>
                                             <i class="icon__arrow">
                                                 <svg viewBox="0 0 8 6" fill="none" xmlns="http://www.w3.org/2000/svg">
