@@ -2,7 +2,8 @@
     "_readme": [
         "Contacts page: phones and Telegram link from the client (Nov 2026). Header, footer and home page read them from here.",
         "2026-12-03: CEO email at@mdtgroup.com.ua (ct__email-2), shown under the main email with the ct__ph-2-label caption.",
-        "2026-12-07: at the client's request the CEO caption (ct__ph-2-label) and CEO email (ct__email-2) were taken off the contacts page and footer (emptied; the templates hide empty values). Both phones and the main info email stay."
+        "2026-12-07: at the client's request the CEO caption (ct__ph-2-label) and CEO email (ct__email-2) were taken off the contacts page and footer (emptied; the templates hide empty values). Both phones and the main info email stay.",
+        "2026-12-16: LinkedIn company page (ct__linkedin), shown next to Facebook and Instagram on the home page, in the footer and on the contacts page."
     ],
     "media": {},
     "posts": [
@@ -14,7 +15,8 @@
                 "ct__ph-2-label": "",
                 "ct__email-2": "",
                 "ct__telegram": "https://t.me/+380957929231",
-                "ct__whatsapp": "380957929231"
+                "ct__whatsapp": "380957929231",
+                "ct__linkedin": "https://www.linkedin.com/company/mdtua"
             }
         }
     ]

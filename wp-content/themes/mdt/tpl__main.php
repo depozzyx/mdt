@@ -70,6 +70,11 @@
                           <a href="<?php the_field('ct__instagram', 79); ?>" target="_blank" rel="nofollow">Instagram</a>
                         </li>
                     <?php endif; ?>
+                    <?php if(get_field('ct__linkedin', 79)): ?>
+                        <li>
+                          <a href="<?php the_field('ct__linkedin', 79); ?>" target="_blank" rel="nofollow">LinkedIn</a>
+                        </li>
+                    <?php endif; ?>
                 </ul>
             </div>
             <div class="promo__bottom-right d-flex align-items-center">
@@ -171,6 +176,11 @@
                 <div class="sc__title seo__item wow fadeInUpDes" data-wow-delay="0.2s">
                   <?php the_field('wk__title'); ?>
                 </div>
+                <?php if(get_field('wk__descr')): ?>
+                    <div class="sc__descr wow fadeInUpDes" data-wow-delay="0.25s">
+                      <?php the_field('wk__descr'); ?>
+                    </div>
+                <?php endif; ?>
             </div>
             <div class="toggle__list-box progress__list">
                 <div class="toggle__list">

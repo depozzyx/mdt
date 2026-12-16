@@ -34,6 +34,9 @@ Site is served at `http://localhost:8080`. Key pieces:
 - `mod_headers` **must** stay enabled — the last block in the root `.htaccess`
   (`Header set Cache-Control "max-age=2592000"` for `.jpg`/`.jpeg`) isn't wrapped in
   `<IfModule mod_headers.c>` like the other blocks, so disabling that module causes a hard 500.
+- Query the local DB (`mtgroup_new`, prefix `wp_`) without printing the password:
+  `docker compose exec -T db sh -c 'mariadb --default-character-set=utf8mb4 -uroot -p"$MARIADB_ROOT_PASSWORD" mtgroup_new'`.
+  `wp_posts` / `wp_postmeta` are MyISAM, so `ROLLBACK` undoes nothing — dry-run with `SELECT` first.
 
 ### Rebuilding theme assets for local use
 
@@ -64,13 +67,25 @@ loaded that way was silently not applying to the vhost actually serving requests
 pages render production's real images without syncing anything, but also that local dev always shows
 whatever is currently live on production, not a point-in-time snapshot.
 
-### Adding CSS without touching the SCSS build
+### Adding CSS or JS without touching the build
 
-Because a from-source build would destroy the live styles (see above), new rules go in
-`wp-content/themes/mdt/assets/static/css/catalog.css`, which is tracked in git and loaded by its
-own `<link>` in `header.php` right after `dist/style.css`. This is safe from `npm run build` —
-`CleanWebpackPlugin` only cleans `dist/`. Keep that file small; it is a workaround, not a home for
-new styling. The long-term fix is still to recover the missing SCSS partials.
+**Never deploy a locally built `dist/main.js` or `dist/style.css` to production.** Production still
+runs the original 2021 `dist/main.js` (Autoptimize folds it into the page bundle), and the repo's
+JS source is as incomplete as its SCSS. Edits to `src/js/main.js` therefore only matter for a
+future full rebuild; anything that has to reach production goes in a standalone file instead:
+
+- CSS → `assets/static/css/catalog.css`, loaded by its own `<link>` in `header.php` right after
+  `dist/style.css`. Keep it small; it is a workaround, not a home for new styling.
+- JS → `assets/static/js/*.js` (e.g. `steps-hover.js`), loaded by a `<script>` tag in `footer.php`
+  after `jquery.maskedinput.min.js`. Wrap code in `jQuery(function ($) { … })`.
+
+Both are safe from `npm run build` (`CleanWebpackPlugin` only cleans `dist/`). The long-term fix is
+still to recover the missing source.
+
+Behaviour baked into the production bundle has to be worked around from markup or a static file.
+Example: the bundle delegates `click` on `.nav__cat-item-header a` from `document` and always calls
+`preventDefault()` (accordion toggle), so header-menu branches without subcategories carry
+`onclick="event.stopPropagation()"` in `header.php` to stay real links.
 
 ## Catalogue migration tool
 
@@ -97,6 +112,23 @@ localhost URL), `wp_options.otgs-installer-log` (also holds localhost URLs), all
 writes to the DB. Note also that SeoShield keeps live production data in its own `ss_*` tables
 (`ss_images_for_sitemap`, `ss_bigram_*`), which a wholesale replace would overwrite.
 
+Shipping the local DB wholesale is only safe while the production DB hasn't changed since the last
+import (otherwise re-run the tools against a fresh production dump first). Export with the
+`wordpress` container stopped, after rewriting `wp_posts.guid` from `http://localhost:8080` to
+`https://mdtgroup.com.ua`, and leave the SeoShield tables out:
+
+```bash
+docker compose exec -T db sh -c 'mariadb-dump --single-transaction --default-character-set=utf8mb4 \
+  --ignore-table=mtgroup_new.ss_bigram_rus_pages --ignore-table=mtgroup_new.ss_bigram_ukr_pages \
+  --ignore-table=mtgroup_new.ss_images_for_sitemap -uroot -p"$MARIADB_ROOT_PASSWORD" mtgroup_new' \
+  | sed '1{/enable the sandbox mode/d;}' > backups/<name>.sql
+```
+
+(The `sed` drops MariaDB's `/*!999999\- enable the sandbox mode */` first line, which older
+MySQL/phpMyAdmin imports reject.) Theme files and new `wp-content/uploads/mdt-content/` images go
+up separately; after both, clear WP Fastest Cache. The ad-hoc `*.sql` patch files at the repo root
+are one-off local edits already contained in any later full dump — don't import them on top of one.
+
 ## English (EN) language tools
 
 English is the third WPML language (`/en/`), built locally and shipped in the same DB export as the
@@ -115,6 +147,9 @@ idempotent:
   keyed by source string rather than post id so it survives a fresh production dump. Slug overrides go
   in `tools/i18n-en/slugs.json` (empty value → `sanitize_title(<English title>)`). `--stats` shows
   untranslated strings; `--export` adds new uk strings to the bundles without touching filled ones.
+  Keys are `md5(trim(uk))`, so when uk text changes in the DB the entry must be **re-keyed**, not
+  just edited, or it stops matching. Text values keep their CRLF line breaks; write the files as
+  `json.dumps(…, ensure_ascii=False, indent=4) + '\n'` to avoid whole-file diffs.
 
 Cutover order after `catalog-migration.php --apply`: `en-setup --apply` → `en-translate --apply`
 → `en-translate --apply` → `en-setup --apply` (menu items need the EN pages to exist), repeating until

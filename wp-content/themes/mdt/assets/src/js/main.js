@@ -259,6 +259,9 @@ $(document).ready(function () {
 
     $(document).on('click', '.nav__cat-item-header a', function (e) {
         let parent = $(this).closest('.nav__cat-item');
+        if (!parent.find('.nav__cat-item-inside').length) {
+            return; // no subcategories: a plain link to the branch page
+        }
         if(parent.hasClass('active')){
             parent.removeClass('active');
             parent.find('.nav__cat-item-inside').slideUp();

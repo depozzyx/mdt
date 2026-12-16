@@ -136,20 +136,21 @@
         <div class="container d-flex align-items-center justify-content-between">
             <div class="logo__box d-flex">
                 <a href="<?php the_permalink(lang_page_original_id(9)) ?>" class="logo">
-                    <svg viewBox="0 0 93 33" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M0 10.1191V32.9258C2.78081 32.9258 5.6348 32.9258 8.41562 32.9258V19.4325V18.5525L0 10.1191Z"
-                              fill="#D63434"/>
-                        <path d="M30.8101 10.1191V32.9258C28.0293 32.9258 25.1753 32.9258 22.3945 32.9258V19.4325V18.5525L30.8101 10.1191Z"
-                              fill="#D63434"/>
-                        <path d="M27.8081 0L15.4408 14.5933L3.14671 0H0V10.1933L15.4408 26.2533L30.8817 10.1933V0H27.8081Z"
-                              fill="#B52525"/>
-                        <path d="M46.1031 8.94667L37.6875 0V33L46.1031 24.3467V8.94667Z" fill="#D63434"/>
-                        <path d="M50.0548 0H37.6875L46.1031 8.94667H50.0548C60.2999 8.94667 60.2999 24.2733 50.0548 24.2733H46.1031L37.6875 33H50.0548C71.0572 32.9267 71.0572 0.0733333 50.0548 0Z"
-                              fill="#B52525"/>
-                        <path d="M76.0352 32.9995C78.7428 32.9995 81.7431 32.9995 84.4508 32.9995V9.01953L76.0352 17.4529V32.9995Z"
-                              fill="#D63434"/>
-                        <path d="M68.3477 0C68.3477 2.42 68.3477 6.52667 68.3477 9.02H76.0315V17.4533L84.4471 9.02H92.2041C92.2041 6.52667 92.2041 2.49333 92.2041 0H68.3477Z"
-                              fill="#B52525"/>
+                    <svg viewBox="0 0 3362 1179" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1201.41 0.854968V1178.71H901.897V544.349L627.04 927.218C627.04 927.218 612.43 943.895 603.692 943.895C594.955 943.895 580.345 927.218 580.345 927.218L301.193 546.031V1178.71H0V0.854968H129.53L600.704 503.965L1069.08 0L1201.41 0.854968Z" fill="url(#mdt-logo-grad-header)"/>
+                        <path d="M1884.89 0.854968C2047.54 0.854968 2183.28 57.5039 2292.09 170.802C2402.02 282.978 2427.15 422.638 2427.15 589.78C2427.15 756.923 2402.02 897.143 2292.09 1010.44C2183.28 1122.62 2047.54 1178.71 1884.89 1178.71H1405.34V0.854968H1884.89ZM1884.89 887.608C1966.78 887.608 2016.81 865.272 2068.41 811.427C2120.01 756.461 2136.74 679.521 2136.74 589.78C2136.74 500.039 2120.01 425.393 2068.41 371.548C2016.81 316.582 1966.78 291.952 1884.89 291.952H1714.94V887.608H1884.89Z" fill="url(#mdt-logo-grad-header)"/>
+                        <path d="M3362 0.854968V291.952H3070.9V1178.71H2769.71V291.952H2478.61V0.854968H3362Z" fill="url(#mdt-logo-grad-header)"/>
+                        <defs>
+                            <linearGradient id="mdt-logo-grad-header" x1="-237.748" y1="-132.391" x2="2125.8" y2="2276.4" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#520000"/>
+                                <stop offset="0.18" stop-color="#AB0000"/>
+                                <stop offset="0.315" stop-color="#550000"/>
+                                <stop offset="0.491919" stop-color="#CD0000"/>
+                                <stop offset="0.615" stop-color="#950000"/>
+                                <stop offset="0.785" stop-color="#5D0505"/>
+                                <stop offset="0.955" stop-color="#FF0000"/>
+                            </linearGradient>
+                        </defs>
                     </svg>
                 </a>
             </div>
@@ -264,7 +265,9 @@
                                                                             </div>
                                                                         <?php else: ?>
                                                                             <div class="nav__cat-item-header">
-                                                                                <a href="<?php the_permalink($ch) ?>">
+                                                                                <?php // A branch without subcategories is a plain link: stopPropagation keeps
+                                                                                // main.js's accordion handler (delegated on document) from cancelling it. ?>
+                                                                                <a href="<?php the_permalink($ch) ?>" onclick="event.stopPropagation()">
                                                                                     <?php echo get_the_title($ch); ?>
                                                                                 </a>
                                                                             </div>

@@ -94,6 +94,13 @@
                     </a>
                 <?php endif; ?>
 
+                <?php if(get_field('ct__linkedin')): ?>
+                    <a target="_blank" href="<?php the_field('ct__linkedin'); ?>" class="d-flex align-items-center justify-content-center wow fadeInUpDes" data-wow-delay="0.3s" aria-label="LinkedIn">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3.58 16H.27V5.34h3.31V16zM1.92 3.88C.86 3.88 0 3 0 1.94a1.92 1.92 0 113.84 0c0 1.06-.86 1.94-1.92 1.94zM16 16h-3.3v-5.19c0-1.24-.03-2.83-1.72-2.83-1.73 0-2 1.35-2 2.74V16H5.67V5.34h3.17v1.45h.05c.44-.84 1.52-1.72 3.14-1.72 3.35 0 3.97 2.2 3.97 5.07V16z" fill="#343434"/>
+                        </svg>
+                    </a>
+                <?php endif; ?>
 
             </div>
         </div>

@@ -2,7 +2,8 @@
     "_readme": [
         "Page «Акустичні кабінки» (/category/akustychni-rishennya/akustychni-kabiny/), its products and the Framery and Silen supplier pages. uk written from manufacturer data; ru and en are translations.",
         "Products and photos: framery.com (product pages, Company page), silen.com (product pages, Our story) and bejot.eu (source per image under \"media\"). Page photo: silen.com.",
-        "Client requests (12.11.2026): «кабіни» → «кабінки» everywhere (uk and ru), Silen added (Chatbox Single, Space Gen 2 Space Meet), brand order Framery → Silen → Bejot, intro sentence and slogan «Тиша, яка змінює продуктивність» as given by the client."
+        "Client requests (12.11.2026): «кабіни» → «кабінки» everywhere (uk and ru), Silen added (Chatbox Single, Space Gen 2 Space Meet), brand order Framery → Silen → Bejot, intro sentence and slogan «Тиша, яка змінює продуктивність» as given by the client.",
+        "Client request (16.12.2026): added Framery Six and Bralco B-mybox (client sent one photo of each; the B-mybox second photo is from bralco.it, specs from the B-mybox catalogue PDF), Bralco added to the brands block."
     ],
     "media": {
         "logo-silen": {
@@ -70,6 +71,11 @@
             "title": "Framery Four",
             "source": "https://www.framery.com/en/products/framery-four"
         },
+        "p-framery-six-1": {
+            "file": "p-framery-six-1.jpg",
+            "title": "Framery Six",
+            "source": "client (photo sent 2026-12-16); product: https://framery.com/en/office-pods-and-booths/framery-six/"
+        },
         "p-bejot-flathouse-1": {
             "file": "p-bejot-flathouse-1.jpg",
             "title": "Bejot Flathouse FH 1T G2",
@@ -89,6 +95,16 @@
             "file": "p-bejot-treehouse-2.jpg",
             "title": "Bejot Treehouse TH 4 G2",
             "source": "https://www.bejot.eu/en/product/treehouse-4-person-acoustic-booths/model/th-4-g2"
+        },
+        "p-bralco-b-mybox-1": {
+            "file": "p-bralco-b-mybox-1.jpg",
+            "title": "Bralco B-mybox One",
+            "source": "client (photo sent 2026-12-16); same render as the Bralco B-mybox catalogue, https://www.bralco.it/wp-content/uploads/2026/04/RE.AC_B-mybox.pdf"
+        },
+        "p-bralco-b-mybox-2": {
+            "file": "p-bralco-b-mybox-2.jpg",
+            "title": "Bralco B-mybox One, Two, Four",
+            "source": "https://www.bralco.it/en/products/acoustic-pod/"
         }
     },
     "defaults": {
@@ -306,6 +322,105 @@
                 ],
                 "ext__on": 1,
                 "ext__url": "https://www.framery.com/en/products/framery-four"
+            }
+        },
+        {
+            "create": {
+                "type": "product",
+                "slug": "framery-six",
+                "title": "Framery Six"
+            },
+            "thumbnail": "@media:p-framery-six-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "Framery Six — розумна звукоізольована переговорна кімната для команд до 6 людей. Вона забезпечує зниження рівня мовлення на 30 дБ — найвищий клас A за ISO 23351-1 для переговорних кабінок, тож у ній можна проводити наради й гібридні зустрічі прямо посеред open space. Вентиляція й освітлення підлаштовуються під кількість людей і формат зустрічі, а кабінку можна підключити до корпоративного календаря.",
+                    "ru": "Framery Six — умная звукоизолированная переговорная комната для команд до 6 человек. Она обеспечивает снижение уровня речи на 30 дБ — высший класс A по ISO 23351-1 для переговорных кабинок, поэтому в ней можно проводить совещания и гибридные встречи прямо посреди open space. Вентиляция и освещение подстраиваются под количество людей и формат встречи, а кабинку можно подключить к корпоративному календарю.",
+                    "en": "Framery Six is a smart, soundproof meeting room for teams of up to 6. It delivers a 30 dB speech level reduction — the top class A under ISO 23351-1 for meeting pods — so meetings and hybrid calls can happen right in the middle of an open-plan office. Ventilation and lighting adapt to the number of people and the type of meeting, and the pod connects to the company calendar."
+                },
+                "p__adv": {
+                    "uk": "<ul>\n<li><strong>До 6 учасників</strong> — повноцінна переговорна без будівельних робіт.</li>\n<li><strong>30 дБ, клас A</strong> за ISO 23351-1.</li>\n<li><strong>Вентиляція до 187 л/с</strong> з датчиками присутності, температури й вологості.</li>\n<li><strong>Світло для відеодзвінків</strong> і 8-дюймовий сенсорний екран з бронюванням.</li>\n<li><strong>Комплектації</strong>: без столу, зі столом і кронштейном для монітора або з дошкою для нотаток.</li>\n</ul>",
+                    "ru": "<ul>\n<li><strong>До 6 участников</strong> — полноценная переговорная без строительных работ.</li>\n<li><strong>30 дБ, класс A</strong> по ISO 23351-1.</li>\n<li><strong>Вентиляция до 187 л/с</strong> с датчиками присутствия, температуры и влажности.</li>\n<li><strong>Свет для видеозвонков</strong> и 8-дюймовый сенсорный экран с бронированием.</li>\n<li><strong>Комплектации</strong>: без стола, со столом и кронштейном для монитора или с доской для заметок.</li>\n</ul>",
+                    "en": "<ul>\n<li><strong>Up to 6 people</strong> — a full meeting room with no construction work.</li>\n<li><strong>30 dB, class A</strong> under ISO 23351-1.</li>\n<li><strong>Ventilation up to 187 l/s</strong> with presence, temperature and humidity sensors.</li>\n<li><strong>Video-call lighting</strong> and an 8-inch touchscreen with booking.</li>\n<li><strong>Layouts</strong>: no table, table with monitor mount, or with a whiteboard.</li>\n</ul>"
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Framery (Фінляндія)",
+                            "ru": "Framery (Финляндия)",
+                            "en": "Framery (Finland)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Місткість",
+                            "ru": "Вместимость",
+                            "en": "Capacity"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "до 6 людей",
+                            "ru": "до 6 человек",
+                            "en": "up to 6 people"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Звукоізоляція",
+                            "ru": "Звукоизоляция",
+                            "en": "Sound insulation"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "30 дБ, клас A (ISO 23351-1)",
+                            "ru": "30 дБ, класс A (ISO 23351-1)",
+                            "en": "30 dB, class A (ISO 23351-1)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Габарити (В × Ш × Г)",
+                            "ru": "Габариты (В × Ш × Г)",
+                            "en": "Dimensions (H × W × D)"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "232,9 × 235,2 × 263,2 см",
+                            "ru": "232,9 × 235,2 × 263,2 см",
+                            "en": "232.9 × 235.2 × 263.2 cm"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Вентиляція",
+                            "ru": "Вентиляция",
+                            "en": "Ventilation"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "до 187 л/с (674,6 м³/год)",
+                            "ru": "до 187 л/с (674,6 м³/ч)",
+                            "en": "up to 187 l/s (674.6 m³/h)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Енергоспоживання",
+                            "ru": "Энергопотребление",
+                            "en": "Power"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "145 Вт",
+                            "ru": "145 Вт",
+                            "en": "145 W"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-framery-six-1"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://framery.com/en/office-pods-and-booths/framery-six/"
             }
         },
         {
@@ -686,6 +801,94 @@
         },
         {
             "create": {
+                "type": "product",
+                "slug": "bralco-b-mybox",
+                "title": "Bralco B-mybox"
+            },
+            "thumbnail": "@media:p-bralco-b-mybox-1",
+            "acf": {
+                "p__descr": {
+                    "uk": "B-mybox — акустична кабінка італійської фабрики Bralco, розроблена разом із Silen, з високою звукоізоляцією та звукопоглинанням. Лінійний дизайн із чорним металевим каркасом і скляним фасадом легко вписується в офіс, а зовнішні акустичні панелі B-sound у тканинах колекції Bralco дають змогу підібрати кабінку під інтер’єр. Три розміри: One для дзвінків і зосередженої роботи, Two та Four — для зустрічей.",
+                    "ru": "B-mybox — акустическая кабинка итальянской фабрики Bralco, разработанная вместе с Silen, с высокой звукоизоляцией и звукопоглощением. Линейный дизайн с чёрным металлическим каркасом и стеклянным фасадом легко вписывается в офис, а внешние акустические панели B-sound в тканях коллекции Bralco позволяют подобрать кабинку под интерьер. Три размера: One для звонков и сосредоточенной работы, Two и Four — для встреч.",
+                    "en": "B-mybox is an acoustic pod by the Italian manufacturer Bralco, designed with Silen, with high sound insulation and sound absorption. Its linear design with a black metal frame and glass front fits easily into the office, and external B-sound acoustic panels in Bralco fabrics let you match the pod to the interior. Three sizes: One for calls and focused work, Two and Four for meetings."
+                },
+                "p__adv": {
+                    "uk": "<ul>\n<li><strong>Три розміри</strong>: One, Two і Four.</li>\n<li><strong>Автоматична вентиляція й освітлення</strong>.</li>\n<li><strong>Живлення</strong>: розетка з USB, у Four — два блоки.</li>\n<li><strong>Двері</strong> з можливістю навішування на будь-який бік.</li>\n<li><strong>Попередньо зібрана й підключена</strong> — швидкий монтаж.</li>\n</ul>",
+                    "ru": "<ul>\n<li><strong>Три размера</strong>: One, Two и Four.</li>\n<li><strong>Автоматическая вентиляция и освещение</strong>.</li>\n<li><strong>Питание</strong>: розетка с USB, в Four — два блока.</li>\n<li><strong>Дверь</strong> с возможностью навески на любую сторону.</li>\n<li><strong>Предварительно собрана и подключена</strong> — быстрый монтаж.</li>\n</ul>",
+                    "en": "<ul>\n<li><strong>Three sizes</strong>: One, Two and Four.</li>\n<li><strong>Automatic ventilation and lighting</strong>.</li>\n<li><strong>Power</strong>: socket with USB, two units in the Four.</li>\n<li><strong>Ambidextrous door</strong>.</li>\n<li><strong>Pre-assembled and pre-wired</strong> for quick installation.</li>\n</ul>"
+                },
+                "p__teh-list": [
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Виробник",
+                            "ru": "Производитель",
+                            "en": "Manufacturer"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Bralco (Італія)",
+                            "ru": "Bralco (Италия)",
+                            "en": "Bralco (Italy)"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Дизайн",
+                            "ru": "Дизайн",
+                            "en": "Design"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "Silen",
+                            "ru": "Silen",
+                            "en": "Silen"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Моделі",
+                            "ru": "Модели",
+                            "en": "Models"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "One, Two, Four",
+                            "ru": "One, Two, Four",
+                            "en": "One, Two, Four"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Габарити (В × Ш × Г)",
+                            "ru": "Габариты (В × Ш × Г)",
+                            "en": "Dimensions (H × W × D)"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "One: 222 × 100 × 100 см; Two: 222 × 213 × 98 см; Four: 222 × 213 × 194 см",
+                            "ru": "One: 222 × 100 × 100 см; Two: 222 × 213 × 98 см; Four: 222 × 213 × 194 см",
+                            "en": "One: 222 × 100 × 100 cm; Two: 222 × 213 × 98 cm; Four: 222 × 213 × 194 cm"
+                        }
+                    },
+                    {
+                        "p__teh-info-label": {
+                            "uk": "Матеріали",
+                            "ru": "Материалы",
+                            "en": "Materials"
+                        },
+                        "p__teh-info-value": {
+                            "uk": "чорний фарбований метал, скло, ковролін усередині",
+                            "ru": "чёрный окрашенный металл, стекло, ковролин внутри",
+                            "en": "painted black metal, glass, carpet inside"
+                        }
+                    }
+                ],
+                "p__g": [
+                    "@media:p-bralco-b-mybox-1",
+                    "@media:p-bralco-b-mybox-2"
+                ],
+                "ext__on": 1,
+                "ext__url": "https://www.bralco.it/en/products/acoustic-pod/"
+            }
+        },
+        {
+            "create": {
                 "type": "suppliers",
                 "slug": "framery",
                 "title": "Framery"
@@ -756,14 +959,14 @@
             },
             "meta": {
                 "rank_math_title": {
-                    "uk": "Акустичні кабінки для офісу — Framery, Silen, Bejot | MDT",
-                    "ru": "Акустические кабинки для офиса — Framery, Silen, Bejot | MDT",
-                    "en": "Office acoustic booths and meeting pods — Framery, Silen, Bejot | MDT"
+                    "uk": "Акустичні кабінки для офісу — Framery, Silen, Bejot, Bralco | MDT",
+                    "ru": "Акустические кабинки для офиса — Framery, Silen, Bejot, Bralco | MDT",
+                    "en": "Office acoustic booths and meeting pods — Framery, Silen, Bejot, Bralco | MDT"
                 },
                 "rank_math_description": {
-                    "uk": "Звукоізольовані кабінки для дзвінків, відеозустрічей і зосередженої роботи на 1–6 осіб: Framery, Silen, Bejot Flathouse і Treehouse. Клас A за ISO 23351-1. Підбір і монтаж — MDT.",
-                    "ru": "Звукоизолированные кабинки для звонков, видеовстреч и сосредоточенной работы на 1–6 человек: Framery, Silen, Bejot Flathouse и Treehouse. Класс A по ISO 23351-1. Подбор и монтаж — MDT.",
-                    "en": "Soundproof booths for calls, video meetings and focused work for 1–6 people: Framery, Silen, Bejot Flathouse and Treehouse. Class A under ISO 23351-1. Selection and installation by MDT."
+                    "uk": "Звукоізольовані кабінки для дзвінків, відеозустрічей і зосередженої роботи на 1–6 осіб: Framery, Silen, Bejot і Bralco. Клас A за ISO 23351-1. Підбір і монтаж — MDT.",
+                    "ru": "Звукоизолированные кабинки для звонков, видеовстреч и сосредоточенной работы на 1–6 человек: Framery, Silen, Bejot и Bralco. Класс A по ISO 23351-1. Подбор и монтаж — MDT.",
+                    "en": "Soundproof booths for calls, video meetings and focused work for 1–6 people: Framery, Silen, Bejot and Bralco. Class A under ISO 23351-1. Selection and installation by MDT."
                 }
             },
             "acf": {
@@ -785,10 +988,12 @@
                 "lp__products": [
                     "@product:framery-one-compact",
                     "@product:framery-four",
+                    "@product:framery-six",
                     "@product:silen-chatbox-single",
                     "@product:silen-space-meet",
                     "@product:bejot-flathouse-fh-1t-g2",
-                    "@product:bejot-treehouse-th-4-g2"
+                    "@product:bejot-treehouse-th-4-g2",
+                    "@product:bralco-b-mybox"
                 ],
                 "lp__brands-title": {
                     "uk": "Бренди",
@@ -798,7 +1003,8 @@
                 "lp__brands": [
                     "@suppliers:framery",
                     "@suppliers:silen",
-                    "@suppliers:bejot"
+                    "@suppliers:bejot",
+                    "@suppliers:bralco"
                 ],
                 "lp__proj-title": {
                     "uk": "Реалізовані проєкти",

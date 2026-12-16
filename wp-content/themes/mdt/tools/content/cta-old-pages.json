@@ -1,0 +1,1168 @@
+{
+    "_readme": [
+        "Per-page call to action (lp__cta-*) for the catalogue pages that had only the site-wide «Підберемо найкраще рішення…» block: Підлога and all its subcategories, Акустичні рішення, Скляні перегородки, Гнучкий камінь.",
+        "2026-12-16: written at the client's request, modelled on the CTAs of the new Меблі / Стеля / Акустика pages. uk original, ru and en translations. With its own CTA a page opens the consultation form and shows the block below the FAQ (see parts/category-cta.php)."
+    ],
+    "posts": [
+        {
+            "target": "category:pokryttya-pidlogy",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо покриття для підлоги вашого об’єкта",
+                    "ru": "Подберем напольное покрытие для вашего объекта",
+                    "en": "Let’s find the right flooring for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і розкажіть про призначення приміщень — запропонуємо покриття, розрахуємо кількість і надішлемо зразки.",
+                    "ru": "Пришлите план и расскажите о назначении помещений — предложим покрытия, рассчитаем количество и отправим образцы.",
+                    "en": "Send us a plan and tell us what the rooms are for and we’ll suggest flooring, calculate quantities and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:akustychni-rishennya",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Зробимо ваш простір тихішим",
+                    "ru": "Сделаем ваше пространство тише",
+                    "en": "Let’s make your space quieter"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і фото приміщення — запропонуємо кабінки, стінові чи стельові панелі та розрахуємо акустику.",
+                    "ru": "Пришлите план и фото помещения — предложим кабинки, стеновые или потолочные панели и рассчитаем акустику.",
+                    "en": "Send us a plan and photos and we’ll suggest booths, wall or ceiling panels and calculate the acoustics."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:test-pershyj-riven",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Сплануємо скляні перегородки для вашого офісу",
+                    "ru": "Спланируем стеклянные перегородки для вашего офиса",
+                    "en": "Let’s plan glass partitions for your office"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план офісу — запропонуємо конфігурацію, тип скління й двері та розрахуємо вартість.",
+                    "ru": "Пришлите план офиса — предложим конфигурацию, тип остекления и двери и рассчитаем стоимость.",
+                    "en": "Send us your floor plan and we’ll propose a layout, glazing and doors and work out the cost."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:gnuchkyj-kamin",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо гнучкий камінь для вашого інтер’єру",
+                    "ru": "Подберем гибкий камень для вашего интерьера",
+                    "en": "Let’s find flexible stone for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть фото й розміри поверхонь — запропонуємо фактури, розрахуємо площу й надішлемо зразки.",
+                    "ru": "Пришлите фото и размеры поверхностей — предложим фактуры, рассчитаем площадь и отправим образцы.",
+                    "en": "Send us photos and surface dimensions and we’ll suggest textures, calculate the area and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін для вашого приміщення",
+                    "ru": "Подберем ковролин для вашего помещения",
+                    "en": "Let’s find the right carpet for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про призначення приміщення й навантаження — запропонуємо колекції, розрахуємо площу й надішлемо зразки.",
+                    "ru": "Расскажите о назначении помещения и нагрузке — предложим коллекции, рассчитаем площадь и отправим образцы.",
+                    "en": "Tell us what the room is for and how much traffic it gets and we’ll suggest collections, calculate the area and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку для вашого офісу",
+                    "ru": "Подберем ковровую плитку для вашего офиса",
+                    "en": "Let’s find carpet tiles for your office"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план приміщення — запропонуємо колекції й схему укладання, розрахуємо кількість плитки й надішлемо зразки.",
+                    "ru": "Пришлите план помещения — предложим коллекции и схему укладки, рассчитаем количество плитки и отправим образцы.",
+                    "en": "Send us a floor plan and we’ll suggest collections and an installation pattern, calculate the number of tiles and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/flokovane-pidlogove-pokryttya",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо Flotex для вашого об’єкта",
+                    "ru": "Подберем Flotex для вашего объекта",
+                    "en": "Let’s find the right Flotex for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть, де буде покриття, — порадимо колекцію Flotex, яка витримає навантаження й легко митиметься, та надішлемо зразки.",
+                    "ru": "Расскажите, где будет покрытие, — посоветуем коллекцию Flotex, которая выдержит нагрузку и будет легко мыться, и отправим образцы.",
+                    "en": "Tell us where the flooring will go and we’ll recommend a hard-wearing, easy-to-clean Flotex collection and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/pvh-plytka",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ПВХ плитку для вашого приміщення",
+                    "ru": "Подберем ПВХ плитку для вашего помещения",
+                    "en": "Let’s find LVT for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і розкажіть про навантаження — запропонуємо колекцію, спосіб монтажу й надішлемо зразки.",
+                    "ru": "Пришлите план и расскажите о нагрузке — предложим коллекцию, способ монтажа и отправим образцы.",
+                    "en": "Send us a plan and tell us about the traffic and we’ll suggest a collection and installation method and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо вінілове покриття під ваші вимоги",
+                    "ru": "Подберем виниловое покрытие под ваши требования",
+                    "en": "Let’s find vinyl flooring that fits your needs"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення: навантаження, вологість, вимоги до безпеки — запропонуємо тип вінілу й надішлемо зразки.",
+                    "ru": "Расскажите о помещении: нагрузка, влажность, требования к безопасности — предложим тип винила и отправим образцы.",
+                    "en": "Tell us about the room — traffic, moisture, safety requirements — and we’ll suggest the right type of vinyl and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо лінолеум для вашого об’єкта",
+                    "ru": "Подберем линолеум для вашего объекта",
+                    "en": "Let’s find linoleum for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і призначення приміщень — запропонуємо колекцію й колір, розрахуємо площу та надішлемо зразки.",
+                    "ru": "Пришлите план и назначение помещений — предложим коллекцию и цвет, рассчитаем площадь и отправим образцы.",
+                    "en": "Send us a plan and the room uses and we’ll suggest a collection and colour, calculate the area and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/brudozahysni-kylymy",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Сплануємо брудозахист для вашого входу",
+                    "ru": "Спланируем грязезащиту для вашего входа",
+                    "en": "Let’s plan entrance matting for your building"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план входної групи й розкажіть про прохідність — запропонуємо систему з трьох зон і розрахуємо розміри.",
+                    "ru": "Пришлите план входной группы и расскажите о проходимости — предложим систему из трех зон и рассчитаем размеры.",
+                    "en": "Send us the entrance plan and tell us about foot traffic and we’ll propose a three-zone system and work out the sizes."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/tsyfrovyj-druk-na-pidlozi",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Створимо підлогу з вашим дизайном",
+                    "ru": "Создадим пол с вашим дизайном",
+                    "en": "Let’s create a floor with your design"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть ідею, логотип або макет — підготуємо дизайн, підберемо основу й покажемо візуалізацію.",
+                    "ru": "Пришлите идею, логотип или макет — подготовим дизайн, подберем основу и покажем визуализацию.",
+                    "en": "Send us an idea, logo or layout and we’ll prepare the design, choose the base and show you a visual."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/falshpidloga",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Розрахуємо фальшпідлогу для вашого об’єкта",
+                    "ru": "Рассчитаем фальшпол для вашего объекта",
+                    "en": "Let’s plan a raised floor for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план приміщення й потрібну висоту підйому — запропонуємо систему, покриття панелей і розрахуємо вартість.",
+                    "ru": "Пришлите план помещения и нужную высоту подъема — предложим систему, покрытие панелей и рассчитаем стоимость.",
+                    "en": "Send us a floor plan and the height you need and we’ll propose a system and panel finish and work out the cost."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/gomogenniy-linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо гомогенний лінолеум для вашого приміщення",
+                    "ru": "Подберем гомогенный линолеум для вашего помещения",
+                    "en": "Let’s find homogeneous linoleum for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про навантаження й вимоги до гігієни — запропонуємо колекцію та колір і надішлемо зразки.",
+                    "ru": "Расскажите о нагрузке и требованиях к гигиене — предложим коллекцию и цвет и отправим образцы.",
+                    "en": "Tell us about traffic and hygiene requirements and we’ll suggest a collection and colour and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/akustychnyj-linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо акустичний лінолеум для вашого приміщення",
+                    "ru": "Подберем акустический линолеум для вашего помещения",
+                    "en": "Let’s find acoustic linoleum for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть, наскільки важлива звукоізоляція, — запропонуємо покриття з потрібним зниженням ударного шуму й надішлемо зразки.",
+                    "ru": "Расскажите, насколько важна звукоизоляция, — предложим покрытие с нужным снижением ударного шума и отправим образцы.",
+                    "en": "Tell us how much sound insulation you need and we’ll suggest flooring with the right impact sound reduction and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/geterogennyj-linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо гетерогенний лінолеум для вашого об’єкта",
+                    "ru": "Подберем гетерогенный линолеум для вашего объекта",
+                    "en": "Let’s find heterogeneous linoleum for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і розкажіть про прохідність — запропонуємо колекцію й дизайн та надішлемо зразки.",
+                    "ru": "Пришлите план и расскажите о проходимости — предложим коллекцию и дизайн и отправим образцы.",
+                    "en": "Send us a plan and tell us about foot traffic and we’ll suggest a collection and design and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/marmoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо Marmoleum для вашого інтер’єру",
+                    "ru": "Подберем Marmoleum для вашего интерьера",
+                    "en": "Let’s find Marmoleum for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення й бажану палітру — запропонуємо кольори, формат і надішлемо зразки.",
+                    "ru": "Расскажите о помещении и желаемой палитре — предложим цвета, формат и отправим образцы.",
+                    "en": "Tell us about the room and the palette you have in mind and we’ll suggest colours and a format and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/pidlogove-pokryttya-pid-beton",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо лінолеум під бетон для вашого простору",
+                    "ru": "Подберем линолеум под бетон для вашего пространства",
+                    "en": "Let’s find concrete-look linoleum for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть фото інтер’єру — запропонуємо відтінок і фактуру під бетон та надішлемо зразки.",
+                    "ru": "Пришлите фото интерьера — предложим оттенок и фактуру под бетон и отправим образцы.",
+                    "en": "Send us photos of the interior and we’ll suggest a concrete shade and texture and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/protykovznyj-linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо протиковзний лінолеум для безпечної підлоги",
+                    "ru": "Подберем противоскользящий линолеум для безопасного пола",
+                    "en": "Let’s find slip-resistant linoleum for a safe floor"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть, де буде покриття: кухня, санвузол чи вхідна зона, — запропонуємо клас протиковзкості й надішлемо зразки.",
+                    "ru": "Расскажите, где будет покрытие: кухня, санузел или входная зона, — предложим класс противоскольжения и отправим образцы.",
+                    "en": "Tell us where it will go — a kitchen, washroom or entrance — and we’ll suggest the right slip-resistance class and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/sportyvnyj-linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо покриття для вашого спортзалу",
+                    "ru": "Подберем покрытие для вашего спортзала",
+                    "en": "Let’s find flooring for your sports hall"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про вид спорту та площу залу — запропонуємо покриття з потрібною амортизацією й розрахуємо кількість.",
+                    "ru": "Расскажите о виде спорта и площади зала — предложим покрытие с нужной амортизацией и рассчитаем количество.",
+                    "en": "Tell us about the sport and the hall size and we’ll suggest flooring with the right shock absorption and calculate quantities."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/linoleum/strumoprovidnyj-linoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо струмопровідний лінолеум для вашого об’єкта",
+                    "ru": "Подберем токопроводящий линолеум для вашего объекта",
+                    "en": "Let’s find conductive linoleum for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про вимоги до антистатики — запропонуємо покриття з потрібним опором і систему монтажу.",
+                    "ru": "Расскажите о требованиях к антистатике — предложим покрытие с нужным сопротивлением и систему монтажа.",
+                    "en": "Tell us your antistatic requirements and we’ll suggest flooring with the right resistance and an installation system."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/golkoprobyvnyj-kovrolin",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо голкопробивний ковролін для вашого об’єкта",
+                    "ru": "Подберем иглопробивной ковролин для вашего объекта",
+                    "en": "Let’s find needle-punch carpet for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про площу й термін використання — запропонуємо колір, щільність і розрахуємо кількість рулонів.",
+                    "ru": "Расскажите о площади и сроке использования — предложим цвет, плотность и рассчитаем количество рулонов.",
+                    "en": "Tell us the area and how long it will be used and we’ll suggest a colour and weight and calculate the number of rolls."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/rulonnyj-kovrolin",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо рулонний ковролін для вашого приміщення",
+                    "ru": "Подберем рулонный ковролин для вашего помещения",
+                    "en": "Let’s find broadloom carpet for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план — запропонуємо колекцію, підберемо ширину рулону з мінімумом обрізків і надішлемо зразки.",
+                    "ru": "Пришлите план — предложим коллекцию, подберем ширину рулона с минимумом обрезков и отправим образцы.",
+                    "en": "Send us a plan and we’ll suggest a collection, pick the roll width with the least waste and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/komertsijnyj-kovrolin",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо комерційний ковролін для вашого бізнесу",
+                    "ru": "Подберем коммерческий ковролин для вашего бизнеса",
+                    "en": "Let’s find commercial carpet for your business"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про тип приміщення й прохідність — запропонуємо зносостійкі колекції й надішлемо зразки.",
+                    "ru": "Расскажите о типе помещения и проходимости — предложим износостойкие коллекции и отправим образцы.",
+                    "en": "Tell us about the space and its foot traffic and we’ll suggest hard-wearing collections and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-dlya-ofisiv",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін для вашого офісу",
+                    "ru": "Подберем ковролин для вашего офиса",
+                    "en": "Let’s find carpet for your office"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план офісу — запропонуємо колекції для робочих і переговорних зон, розрахуємо площу й надішлемо зразки.",
+                    "ru": "Пришлите план офиса — предложим коллекции для рабочих и переговорных зон, рассчитаем площадь и отправим образцы.",
+                    "en": "Send us your floor plan and we’ll suggest collections for work and meeting areas, calculate the area and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-dlya-kinoteatriv",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін для вашого кінотеатру",
+                    "ru": "Подберем ковролин для вашего кинотеатра",
+                    "en": "Let’s find carpet for your cinema"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план залів і фойє — запропонуємо зносостійкі покриття з акустичними властивостями й надішлемо зразки.",
+                    "ru": "Пришлите план залов и фойе — предложим износостойкие покрытия с акустическими свойствами и отправим образцы.",
+                    "en": "Send us a plan of the auditoriums and foyer and we’ll suggest hard-wearing, sound-absorbing carpet and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-dlya-goteliv",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін для вашого готелю",
+                    "ru": "Подберем ковролин для вашего отеля",
+                    "en": "Let’s find carpet for your hotel"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про номери, коридори й зали — запропонуємо дизайн під інтер’єр і надішлемо зразки.",
+                    "ru": "Расскажите о номерах, коридорах и залах — предложим дизайн под интерьер и отправим образцы.",
+                    "en": "Tell us about the rooms, corridors and halls and we’ll suggest designs to match the interior and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-axminster-vyshukana-rozkish-pidlogovyh-pokryttiv",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Створимо ковролін Axminster для вашого інтер’єру",
+                    "ru": "Создадим ковролин Axminster для вашего интерьера",
+                    "en": "Let’s create Axminster carpet for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і побажання щодо дизайну — підготуємо візерунок, кольори й розрахуємо вартість виготовлення.",
+                    "ru": "Пришлите план и пожелания к дизайну — подготовим узор, цвета и рассчитаем стоимость изготовления.",
+                    "en": "Send us a plan and your design ideas and we’ll prepare the pattern and colours and work out the production cost."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-tapibel",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін Tapibel для вашого приміщення",
+                    "ru": "Подберем ковролин Tapibel для вашего помещения",
+                    "en": "Let’s find Tapibel carpet for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення — запропонуємо колекцію й колір, розрахуємо площу та надішлемо зразки.",
+                    "ru": "Расскажите о помещении — предложим коллекцию и цвет, рассчитаем площадь и отправим образцы.",
+                    "en": "Tell us about the room and we’ll suggest a collection and colour, calculate the area and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-forbo",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін Forbo для вашого об’єкта",
+                    "ru": "Подберем ковролин Forbo для вашего объекта",
+                    "en": "Let’s find Forbo carpet for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план — запропонуємо колекцію Forbo під навантаження й інтер’єр і надішлемо зразки.",
+                    "ru": "Пришлите план — предложим коллекцию Forbo под нагрузку и интерьер и отправим образцы.",
+                    "en": "Send us a plan and we’ll suggest a Forbo collection to suit the traffic and the interior and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kovrolin/kovrolin-lano-dlya-komertsijnyh-prymishhen",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін Lano для вашого приміщення",
+                    "ru": "Подберем ковролин Lano для вашего помещения",
+                    "en": "Let’s find Lano carpet for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про тип приміщення й прохідність — запропонуємо колекцію Lano й надішлемо зразки.",
+                    "ru": "Расскажите о типе помещения и проходимости — предложим коллекцию Lano и отправим образцы.",
+                    "en": "Tell us about the space and its foot traffic and we’ll suggest a Lano collection and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/pvh-plytka/pvh-plytka-na-zasuvkah",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ПВХ плитку на засувках для швидкого монтажу",
+                    "ru": "Подберем ПВХ плитку на защелках для быстрого монтажа",
+                    "en": "Let’s find click-lock LVT for a quick installation"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план приміщення — запропонуємо колекцію, розрахуємо кількість плитки й надішлемо зразки.",
+                    "ru": "Пришлите план помещения — предложим коллекцию, рассчитаем количество плитки и отправим образцы.",
+                    "en": "Send us a floor plan and we’ll suggest a collection, calculate the number of tiles and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/pvh-plytka/pvh-plytka-pid-derevo",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ПВХ плитку під дерево для вашого інтер’єру",
+                    "ru": "Подберем ПВХ плитку под дерево для вашего интерьера",
+                    "en": "Let’s find wood-look LVT for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть фото інтер’єру — запропонуємо породу й відтінок, формат планки та надішлемо зразки.",
+                    "ru": "Пришлите фото интерьера — предложим породу и оттенок, формат планки и отправим образцы.",
+                    "en": "Send us photos of the interior and we’ll suggest a wood species, shade and plank size and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/pvh-plytka/plytkovyj-marmoleum",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо плитковий Marmoleum для вашого простору",
+                    "ru": "Подберем плиточный Marmoleum для вашего пространства",
+                    "en": "Let’s find Marmoleum tiles for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення — запропонуємо кольори й схему укладання та надішлемо зразки.",
+                    "ru": "Расскажите о помещении — предложим цвета и схему укладки и отправим образцы.",
+                    "en": "Tell us about the room and we’ll suggest colours and an installation pattern and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/pvh-plytka/pletena-pvh-plytka-dickson",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо плетену плитку Dickson для вашого об’єкта",
+                    "ru": "Подберем плетеную плитку Dickson для вашего объекта",
+                    "en": "Let’s find Dickson woven vinyl for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і фото інтер’єру — запропонуємо плетіння й колір та розрахуємо кількість.",
+                    "ru": "Пришлите план и фото интерьера — предложим плетение и цвет и рассчитаем количество.",
+                    "en": "Send us a plan and photos of the interior and we’ll suggest a weave and colour and calculate quantities."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/sportyvne-pokryttya",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо спортивне покриття для вашого залу",
+                    "ru": "Подберем спортивное покрытие для вашего зала",
+                    "en": "Let’s find sports flooring for your hall"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про вид спорту та площу — запропонуємо покриття, розмітку й розрахуємо вартість.",
+                    "ru": "Расскажите о виде спорта и площади — предложим покрытие, разметку и рассчитаем стоимость.",
+                    "en": "Tell us about the sport and the area and we’ll suggest flooring and line markings and work out the cost."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/akustychnyj-vinil",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо акустичний вініл для вашого приміщення",
+                    "ru": "Подберем акустический винил для вашего помещения",
+                    "en": "Let’s find acoustic vinyl for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть, де потрібно знизити шум, — запропонуємо покриття з потрібною звукоізоляцією й надішлемо зразки.",
+                    "ru": "Расскажите, где нужно снизить шум, — предложим покрытие с нужной звукоизоляцией и отправим образцы.",
+                    "en": "Tell us where you need to reduce noise and we’ll suggest flooring with the right sound insulation and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/antykovzka-vinilova-pidloga",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо безпечну вінілову підлогу для вашого об’єкта",
+                    "ru": "Подберем безопасный виниловый пол для вашего объекта",
+                    "en": "Let’s find safety vinyl for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть, де буде покриття: вологі зони, кухні чи вхідні групи, — запропонуємо клас протиковзкості й надішлемо зразки.",
+                    "ru": "Расскажите, где будет покрытие: влажные зоны, кухни или входные группы, — предложим класс противоскольжения и отправим образцы.",
+                    "en": "Tell us where it will go — wet areas, kitchens or entrances — and we’ll suggest the right slip-resistance class and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/geterogennyj-vinil",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо гетерогенний вініл для вашого приміщення",
+                    "ru": "Подберем гетерогенный винил для вашего помещения",
+                    "en": "Let’s find heterogeneous vinyl for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план і розкажіть про навантаження — запропонуємо колекцію й дизайн та надішлемо зразки.",
+                    "ru": "Пришлите план и расскажите о нагрузке — предложим коллекцию и дизайн и отправим образцы.",
+                    "en": "Send us a plan and tell us about the traffic and we’ll suggest a collection and design and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/gomogennyj-vinil",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо гомогенний вініл для вашого об’єкта",
+                    "ru": "Подберем гомогенный винил для вашего объекта",
+                    "en": "Let’s find homogeneous vinyl for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про навантаження й вимоги до гігієни — запропонуємо колекцію й колір і надішлемо зразки.",
+                    "ru": "Расскажите о нагрузке и требованиях к гигиене — предложим коллекцию и цвет и отправим образцы.",
+                    "en": "Tell us about traffic and hygiene requirements and we’ll suggest a collection and colour and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/vinilove-pokryttya-pid-beton",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо вініл під бетон для вашого простору",
+                    "ru": "Подберем винил под бетон для вашего пространства",
+                    "en": "Let’s find concrete-look vinyl for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть фото інтер’єру — запропонуємо відтінок і фактуру під бетон та надішлемо зразки.",
+                    "ru": "Пришлите фото интерьера — предложим оттенок и фактуру под бетон и отправим образцы.",
+                    "en": "Send us photos of the interior and we’ll suggest a concrete shade and texture and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/vinilovi-pokryttya-dlya-pidlogy/strumoprovidnyj-vinil",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо струмопровідний вініл для вашого об’єкта",
+                    "ru": "Подберем токопроводящий винил для вашего объекта",
+                    "en": "Let’s find conductive vinyl for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про вимоги до антистатики — запропонуємо покриття з потрібним опором і систему монтажу.",
+                    "ru": "Расскажите о требованиях к антистатике — предложим покрытие с нужным сопротивлением и систему монтажа.",
+                    "en": "Tell us your antistatic requirements and we’ll suggest flooring with the right resistance and an installation system."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/brudozahysni-kylymy/pershyj-riven-zahystu-komertsijnyh-prymishhen-vid-brudu",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Сплануємо першу зону брудозахисту для вашого входу",
+                    "ru": "Спланируем первую зону грязезащиты для вашего входа",
+                    "en": "Let’s plan the first matting zone for your entrance"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть розміри входу й розкажіть про прохідність — запропонуємо решітки чи килими та розрахуємо розміри.",
+                    "ru": "Пришлите размеры входа и расскажите о проходимости — предложим решетки или ковры и рассчитаем размеры.",
+                    "en": "Send us the entrance dimensions and tell us about foot traffic and we’ll suggest grilles or mats and work out the sizes."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/brudozahysni-kylymy/1719-2",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Сплануємо другу зону брудозахисту для вашого входу",
+                    "ru": "Спланируем вторую зону грязезащиты для вашего входа",
+                    "en": "Let’s plan the second matting zone for your entrance"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план тамбура чи вестибюля — запропонуємо покриття, що збирає вологу й дрібний бруд, і розрахуємо розміри.",
+                    "ru": "Пришлите план тамбура или вестибюля — предложим покрытие, которое собирает влагу и мелкую грязь, и рассчитаем размеры.",
+                    "en": "Send us a plan of the vestibule or lobby and we’ll suggest matting that traps moisture and fine dirt and work out the sizes."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/brudozahysni-kylymy/tretij-riven-zahystu-komertsijnyh-prymishhen-vid-brudu",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Сплануємо третю зону брудозахисту для вашого входу",
+                    "ru": "Спланируем третью зону грязезащиты для вашего входа",
+                    "en": "Let’s plan the third matting zone for your entrance"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план вестибюля — запропонуємо покриття, що зупиняє залишки бруду й вологи, і розрахуємо площу.",
+                    "ru": "Пришлите план вестибюля — предложим покрытие, которое задерживает остатки грязи и влаги, и рассчитаем площадь.",
+                    "en": "Send us a plan of the lobby and we’ll suggest flooring that stops the last of the dirt and moisture and calculate the area."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/brudozahysni-kylymy/brudozahysne-pokryttya-forbo-coral",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо систему Forbo Coral для вашого входу",
+                    "ru": "Подберем систему Forbo Coral для вашего входа",
+                    "en": "Let’s find a Forbo Coral system for your entrance"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план входної групи — запропонуємо колекції Coral для кожної зони й розрахуємо розміри.",
+                    "ru": "Пришлите план входной группы — предложим коллекции Coral для каждой зоны и рассчитаем размеры.",
+                    "en": "Send us the entrance plan and we’ll suggest Coral collections for each zone and work out the sizes."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kylymova-plytka-forbo",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку Forbo для вашого офісу",
+                    "ru": "Подберем ковровую плитку Forbo для вашего офиса",
+                    "en": "Let’s find Forbo carpet tiles for your office"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план — запропонуємо колекцію Forbo й схему укладання та надішлемо зразки.",
+                    "ru": "Пришлите план — предложим коллекцию Forbo и схему укладки и отправим образцы.",
+                    "en": "Send us a plan and we’ll suggest a Forbo collection and installation pattern and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kylymova-plytka-dlya-gotelyu",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку для вашого готелю",
+                    "ru": "Подберем ковровую плитку для вашего отеля",
+                    "en": "Let’s find carpet tiles for your hotel"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про номери, коридори й зали — запропонуємо дизайн і схему укладання та надішлемо зразки.",
+                    "ru": "Расскажите о номерах, коридорах и залах — предложим дизайн и схему укладки и отправим образцы.",
+                    "en": "Tell us about the rooms, corridors and halls and we’ll suggest designs and an installation pattern and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kovrolin-z-rozriznym-vorsom",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін з розрізним ворсом для вашого інтер’єру",
+                    "ru": "Подберем ковролин с разрезным ворсом для вашего интерьера",
+                    "en": "Let’s find cut-pile carpet for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення — запропонуємо колекції з м’якою фактурою, розрахуємо площу й надішлемо зразки.",
+                    "ru": "Расскажите о помещении — предложим коллекции с мягкой фактурой, рассчитаем площадь и отправим образцы.",
+                    "en": "Tell us about the room and we’ll suggest soft-textured collections, calculate the area and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kylymova-plytka-pvh",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку з ПВХ основою",
+                    "ru": "Подберем ковровую плитку на ПВХ основе",
+                    "en": "Let’s find PVC-backed carpet tiles for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план приміщення — запропонуємо колекцію, розрахуємо кількість плитки й надішлемо зразки.",
+                    "ru": "Пришлите план помещения — предложим коллекцию, рассчитаем количество плитки и отправим образцы.",
+                    "en": "Send us a floor plan and we’ll suggest a collection, calculate the number of tiles and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kylymova-plytka-incati",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку Incati для вашого простору",
+                    "ru": "Подберем ковровую плитку Incati для вашего пространства",
+                    "en": "Let’s find Incati carpet tiles for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення й бажаний дизайн — запропонуємо колекцію Incati й надішлемо зразки.",
+                    "ru": "Расскажите о помещении и желаемом дизайне — предложим коллекцию Incati и отправим образцы.",
+                    "en": "Tell us about the room and the look you want and we’ll suggest an Incati collection and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kylymova-plytka-toucan-t",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку TOUCAN-T для вашого офісу",
+                    "ru": "Подберем ковровую плитку TOUCAN-T для вашего офиса",
+                    "en": "Let’s find TOUCAN-T carpet tiles for your office"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план — запропонуємо колекцію TOUCAN-T і схему укладання та надішлемо зразки.",
+                    "ru": "Пришлите план — предложим коллекцию TOUCAN-T и схему укладки и отправим образцы.",
+                    "en": "Send us a plan and we’ll suggest a TOUCAN-T collection and installation pattern and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/kylymova-plytka/kylymova-plytka-milliken",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо килимову плитку Milliken для вашого простору",
+                    "ru": "Подберем ковровую плитку Milliken для вашего пространства",
+                    "en": "Let’s find Milliken carpet tiles for your space"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення й бажаний дизайн — запропонуємо колекцію Milliken і схему укладання та надішлемо зразки.",
+                    "ru": "Расскажите о помещении и желаемом дизайне — предложим коллекцию Milliken и схему укладки и отправим образцы.",
+                    "en": "Tell us about the room and the look you want and we’ll suggest a Milliken collection and installation pattern and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/flokovane-pidlogove-pokryttya/kovrolin-v-plankah",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо ковролін у планках для вашого інтер’єру",
+                    "ru": "Подберем ковролин в планках для вашего интерьера",
+                    "en": "Let’s find carpet planks for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть план — запропонуємо дизайн і схему укладання планок, розрахуємо кількість і надішлемо зразки.",
+                    "ru": "Пришлите план — предложим дизайн и схему укладки планок, рассчитаем количество и отправим образцы.",
+                    "en": "Send us a plan and we’ll suggest a design and plank pattern, calculate quantities and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/flokovane-pidlogove-pokryttya/kovrolin-dlya-goteliv",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо готельний ковролін Flotex",
+                    "ru": "Подберем гостиничный ковролин Flotex",
+                    "en": "Let’s find Flotex for your hotel"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про номери, коридори й ресторан — запропонуємо зносостійкі колекції, що легко миються, і надішлемо зразки.",
+                    "ru": "Расскажите о номерах, коридорах и ресторане — предложим износостойкие коллекции, которые легко моются, и отправим образцы.",
+                    "en": "Tell us about the rooms, corridors and restaurant and we’ll suggest hard-wearing, washable collections and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/flokovane-pidlogove-pokryttya/tsyfrovyj-druk-na-flokovanomu-pokryttyu",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Надрукуємо ваш дизайн на покритті Flotex",
+                    "ru": "Напечатаем ваш дизайн на покрытии Flotex",
+                    "en": "Let’s print your design on Flotex"
+                },
+                "lp__cta-text": {
+                    "uk": "Надішліть логотип, ідею або макет — підготуємо дизайн і візуалізацію та розрахуємо вартість.",
+                    "ru": "Пришлите логотип, идею или макет — подготовим дизайн и визуализацию и рассчитаем стоимость.",
+                    "en": "Send us a logo, idea or layout and we’ll prepare the design and a visual and work out the cost."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/flokovane-pidlogove-pokryttya/vysokotehnologichne-kylymove-pokryttya-forbo-flotex",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо Forbo Flotex для вашого об’єкта",
+                    "ru": "Подберем Forbo Flotex для вашего объекта",
+                    "en": "Let’s find Forbo Flotex for your project"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про приміщення й навантаження — запропонуємо колекцію й формат, рулон чи плитку, та надішлемо зразки.",
+                    "ru": "Расскажите о помещении и нагрузке — предложим коллекцию и формат, рулон или плитку, и отправим образцы.",
+                    "en": "Tell us about the room and its traffic and we’ll suggest a collection and format, sheet or tiles, and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        },
+        {
+            "target": "category:pokryttya-pidlogy/flokovane-pidlogove-pokryttya/flotex-by-philippe-starck",
+            "acf": {
+                "lp__cta-title": {
+                    "uk": "Підберемо Flotex by Philippe Starck для вашого інтер’єру",
+                    "ru": "Подберем Flotex by Philippe Starck для вашего интерьера",
+                    "en": "Let’s find Flotex by Philippe Starck for your interior"
+                },
+                "lp__cta-text": {
+                    "uk": "Розкажіть про інтер’єр — запропонуємо дизайни колекції й надішлемо зразки.",
+                    "ru": "Расскажите об интерьере — предложим дизайны коллекции и отправим образцы.",
+                    "en": "Tell us about the interior and we’ll suggest designs from the collection and send samples."
+                },
+                "lp__cta-btn": {
+                    "uk": "Отримати консультацію",
+                    "ru": "Получить консультацию",
+                    "en": "Get advice"
+                }
+            }
+        }
+    ]
+}

@@ -10,14 +10,21 @@
         <div class="footer__left wow fadeInUpDes" data-wow-offset="0" data-wow-delay="0.1s">
             <div class="logo__box d-flex">
                 <a href="<?php the_permalink(lang_page_original_id(9)) ?>" class="logo">
-                    <svg viewBox="0 0 93 33" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M0 10.1191V32.9258C2.78081 32.9258 5.6348 32.9258 8.41562 32.9258V19.4325V18.5525L0 10.1191Z" fill="#D63434"/>
-                        <path d="M30.8101 10.1191V32.9258C28.0293 32.9258 25.1753 32.9258 22.3945 32.9258V19.4325V18.5525L30.8101 10.1191Z" fill="#D63434"/>
-                        <path d="M27.8081 0L15.4408 14.5933L3.14671 0H0V10.1933L15.4408 26.2533L30.8817 10.1933V0H27.8081Z" fill="#B52525"/>
-                        <path d="M46.107 8.94667L37.6914 0V33L46.107 24.3467V8.94667Z" fill="#D63434"/>
-                        <path d="M50.0587 0H37.6914L46.107 8.94667H50.0587C60.3038 8.94667 60.3038 24.2733 50.0587 24.2733H46.107L37.6914 33H50.0587C71.0612 32.9267 71.0612 0.0733333 50.0587 0Z" fill="#B52525"/>
-                        <path d="M76.0352 32.9995C78.7428 32.9995 81.7431 32.9995 84.4508 32.9995V9.01953L76.0352 17.4529V32.9995Z" fill="#D63434"/>
-                        <path d="M68.3467 0C68.3467 2.42 68.3467 6.52667 68.3467 9.02H76.0305V17.4533L84.4461 9.02H92.2031C92.2031 6.52667 92.2031 2.49333 92.2031 0H68.3467Z" fill="#B52525"/>
+                    <svg viewBox="0 0 3362 1179" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1201.41 0.854968V1178.71H901.897V544.349L627.04 927.218C627.04 927.218 612.43 943.895 603.692 943.895C594.955 943.895 580.345 927.218 580.345 927.218L301.193 546.031V1178.71H0V0.854968H129.53L600.704 503.965L1069.08 0L1201.41 0.854968Z" fill="url(#mdt-logo-grad-footer)"/>
+                        <path d="M1884.89 0.854968C2047.54 0.854968 2183.28 57.5039 2292.09 170.802C2402.02 282.978 2427.15 422.638 2427.15 589.78C2427.15 756.923 2402.02 897.143 2292.09 1010.44C2183.28 1122.62 2047.54 1178.71 1884.89 1178.71H1405.34V0.854968H1884.89ZM1884.89 887.608C1966.78 887.608 2016.81 865.272 2068.41 811.427C2120.01 756.461 2136.74 679.521 2136.74 589.78C2136.74 500.039 2120.01 425.393 2068.41 371.548C2016.81 316.582 1966.78 291.952 1884.89 291.952H1714.94V887.608H1884.89Z" fill="url(#mdt-logo-grad-footer)"/>
+                        <path d="M3362 0.854968V291.952H3070.9V1178.71H2769.71V291.952H2478.61V0.854968H3362Z" fill="url(#mdt-logo-grad-footer)"/>
+                        <defs>
+                            <linearGradient id="mdt-logo-grad-footer" x1="-237.748" y1="-132.391" x2="2125.8" y2="2276.4" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#520000"/>
+                                <stop offset="0.18" stop-color="#AB0000"/>
+                                <stop offset="0.315" stop-color="#550000"/>
+                                <stop offset="0.491919" stop-color="#CD0000"/>
+                                <stop offset="0.615" stop-color="#950000"/>
+                                <stop offset="0.785" stop-color="#5D0505"/>
+                                <stop offset="0.955" stop-color="#FF0000"/>
+                            </linearGradient>
+                        </defs>
                     </svg>
                 </a>
             </div>
@@ -83,6 +90,11 @@
                       <?php if(get_field('ct__instagram', 79)): ?>
                           <li>
                               <a href="<?php the_field('ct__instagram', 79); ?>" target="_blank" rel="nofollow">Instagram</a>
+                          </li>
+                      <?php endif; ?>
+                      <?php if(get_field('ct__linkedin', 79)): ?>
+                          <li>
+                              <a href="<?php the_field('ct__linkedin', 79); ?>" target="_blank" rel="nofollow">LinkedIn</a>
                           </li>
                       <?php endif; ?>
                     </ul>
@@ -197,6 +209,7 @@
 </div>
 <script src="<?php echo get_template_directory_uri();?>/assets/dist/main.js"></script>
 <script src="<?php echo get_template_directory_uri();?>/assets/dist/jquery.maskedinput.min.js"></script>
+<script src="<?php echo get_template_directory_uri();?>/assets/static/js/steps-hover.js"></script>
 <script type="text/javascript">
     jQuery(document).ready(function() {
         jQuery(".wpcf7-tel").mask("+380 (99) 999-99-99");

@@ -525,6 +525,18 @@ add_action( 'acf/init', function () {
         'instructions' => 'Показується поруч із номером на сторінці контактів і у футері, наприклад «CEO Тетяна Абба».', 'wpml_cf_preferences' => 2 ),
       array( 'key' => 'field_mdt_ct_email2', 'name' => 'ct__email-2', 'label' => 'Другий E-mail', 'type' => 'email',
         'instructions' => 'Показується під основним E-mail на сторінці контактів, з тим самим підписом, що й другий телефон.', 'wpml_cf_preferences' => 1 ),
+      array( 'key' => 'field_mdt_ct_linkedin', 'name' => 'ct__linkedin', 'label' => 'LinkedIn', 'type' => 'url',
+        'instructions' => 'Посилання на сторінку компанії в LinkedIn; показується поруч із Facebook та Instagram на головній, у футері та на сторінці контактів.', 'wpml_cf_preferences' => 1 ),
+    ),
+  ) );
+  acf_add_local_field_group( array(
+    'key'        => 'group_mdt_home_work',
+    'title'      => 'Головна: етапи роботи',
+    'location'   => array( array( array( 'param' => 'page_template', 'operator' => '==', 'value' => 'tpl__main.php' ) ) ),
+    'menu_order' => 10,
+    'fields'     => array(
+      array( 'key' => 'field_mdt_wk_descr', 'name' => 'wk__descr', 'label' => 'Опис під заголовком «Етапи роботи»', 'type' => 'textarea',
+        'rows' => 3, 'new_lines' => '', 'wpml_cf_preferences' => 2 ),
     ),
   ) );
 } );

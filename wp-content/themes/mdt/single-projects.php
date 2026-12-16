@@ -5,7 +5,7 @@
     <div class="breadcrumbs wow fadeInUpDes hidden-lg-down" data-wow-delay="0.1s">
         <ul>
             <li>
-                <a href="<?php the_permalink(lang_page_original_id(59)) ?>"><?php _e('Проекти', 'mdt'); ?></a>  /
+                <a href="<?php the_permalink(lang_page_original_id(59)) ?>"><?php _e('Проєкти', 'mdt'); ?></a>  /
             </li>
             <li>
                 <?php the_title(); ?>
@@ -16,7 +16,7 @@
         <div class="breadcrumbs wow fadeInUpDes hidden-lg-up" data-wow-delay="0.1s">
             <ul>
                 <li>
-                    <a href="<?php the_permalink(lang_page_original_id(59)) ?>"><?php _e('Проекти', 'mdt'); ?></a>  /
+                    <a href="<?php the_permalink(lang_page_original_id(59)) ?>"><?php _e('Проєкти', 'mdt'); ?></a>  /
                 </li>
                 <li>
                   <?php the_title(); ?>

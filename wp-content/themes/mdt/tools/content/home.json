@@ -1,0 +1,93 @@
+{
+    "_readme": [
+        "Home page (glavnaya / home): client's text, 2026-12-16.",
+        "Hero title now includes furniture («Експерти в підборі меблів, покриттів для підлоги, стель та акустичних рішень.»); the line break after the first words is kept as before.",
+        "«Як ми працюємо» became «Етапи роботи»: a description under the heading (wk__descr, ACF group registered in functions.php) and five steps instead of three. On desktop a step opens on hover (assets/src/js/main.js).",
+        "ru and en are translations of the client's uk text."
+    ],
+    "media": {},
+    "posts": [
+        {
+            "target": "page:glavnaya",
+            "acf": {
+                "promo__title": {
+                    "uk": "Експерти в підборі\r\nмеблів, покриттів для підлоги, стель та акустичних рішень.",
+                    "ru": "Эксперты в подборе\r\nмебели, напольных покрытий, потолков и акустических решений.",
+                    "en": "Experts in choosing\r\nfurniture, flooring, ceilings and acoustic solutions."
+                },
+                "wk__title": {
+                    "uk": "Етапи роботи",
+                    "ru": "Этапы работы",
+                    "en": "Our process"
+                },
+                "wk__descr": {
+                    "uk": "Ви делегуєте — ми реалізовуємо. Від замірів і ТЗ до монтажу та сервісу — чіткий процес для меблів і підлогових покриттів.",
+                    "ru": "Вы делегируете — мы реализуем. От замеров и ТЗ до монтажа и сервиса — чёткий процесс для мебели и напольных покрытий.",
+                    "en": "You delegate, we deliver. From measurements and the brief to installation and service: a clear process for furniture and flooring."
+                },
+                "wk__list": [
+                    {
+                        "wk__item-title": {
+                            "uk": "Аналіз і заміри",
+                            "ru": "Анализ и замеры",
+                            "en": "Survey and measurements"
+                        },
+                        "wk__item-descr": {
+                            "uk": "Вивчаємо проєкт і ТЗ, робимо заміри приміщення та враховуємо умови експлуатації.",
+                            "ru": "Изучаем проект и ТЗ, делаем замеры помещения и учитываем условия эксплуатации.",
+                            "en": "We study the project and the brief, measure the space and take its operating conditions into account."
+                        }
+                    },
+                    {
+                        "wk__item-title": {
+                            "uk": "Підбір рішень",
+                            "ru": "Подбор решений",
+                            "en": "Choosing solutions"
+                        },
+                        "wk__item-descr": {
+                            "uk": "Підбираємо меблі, покриття та необхідну комплектацію під бюджет і задачі з прив’язкою до строків.",
+                            "ru": "Подбираем мебель, покрытия и необходимую комплектацию под бюджет и задачи с привязкой к срокам.",
+                            "en": "We select furniture, flooring and everything else the project needs to fit the budget, the brief and the deadlines."
+                        }
+                    },
+                    {
+                        "wk__item-title": {
+                            "uk": "Узгодження",
+                            "ru": "Согласование",
+                            "en": "Approval"
+                        },
+                        "wk__item-descr": {
+                            "uk": "Узгоджуємо комплектацію, тканини та зразки з відповідальною особою і запускаємо замовлення.",
+                            "ru": "Согласовываем комплектацию, ткани и образцы с ответственным лицом и запускаем заказ.",
+                            "en": "We agree the specification, fabrics and samples with the person in charge and place the order."
+                        }
+                    },
+                    {
+                        "wk__item-title": {
+                            "uk": "Логістика та стандарти",
+                            "ru": "Логистика и стандарты",
+                            "en": "Logistics and standards"
+                        },
+                        "wk__item-descr": {
+                            "uk": "Беремо на себе постачання, митне оформлення й сертифікацію матеріалів (зокрема LEED і BREEAM).",
+                            "ru": "Берём на себя поставку, таможенное оформление и сертификацию материалов (в том числе LEED и BREEAM).",
+                            "en": "We handle supply, customs clearance and certification of materials (including LEED and BREEAM)."
+                        }
+                    },
+                    {
+                        "wk__item-title": {
+                            "uk": "Монтаж і сервіс",
+                            "ru": "Монтаж и сервис",
+                            "en": "Installation and service"
+                        },
+                        "wk__item-descr": {
+                            "uk": "Доставляємо, виконуємо монтаж, передаємо готовий простір і забезпечуємо гарантійне, післягарантійне обслуговування та сервісну підтримку.",
+                            "ru": "Доставляем, выполняем монтаж, передаём готовое пространство и обеспечиваем гарантийное, послегарантийное обслуживание и сервисную поддержку.",
+                            "en": "We deliver and install, hand over the finished space, and provide warranty and post-warranty maintenance and ongoing service support."
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

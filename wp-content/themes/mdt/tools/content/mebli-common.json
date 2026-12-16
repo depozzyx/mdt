@@ -13,7 +13,8 @@
         "2026-12-10: at the client's request the private office's lounge photo (proj-it1800-01) is off the page; its first gallery opens with proj-it1800-05 and its second with DSC000841 (@13538).",
         "2026-12-10: at the client's request the three Omni Space project pages (private office, product company, Danone) show their galleries as «Колаж фото» blocks (bl__item-type \"collage\": uncropped photos in masonry columns with a lightbox, like omnispace.com.ua) instead of sliders. Danone's collage opens with the uncropped proj-danone-01 again (proj-danone-01-wide is gone). The product company's two floor panoramas (BEZ00266/BEZ00556-HDR-Pano, 12k px / ~40 MB on the site, with no smaller sizes) are added as 1600 px resized copies proj-media-floor-1/2, uncropped.",
         "2026-12-10: collages are laid out as columns of different widths that end at the same height (mdt_collage_columns() in functions.php). The private office's first collage is ordered 05, 04 | 06 | 03, 07 so the portrait sits in the middle. Danone's two-photo row under the floor section (@13429, @13431 — the same shots as proj-danone-04 and proj-danone-06) is removed at the client's request.",
-        "2026-12-10: at the client's request the product company's two-photo row (@13606, @13608) is folded into its floor collage, ordered floor-1, 13606 | 13600 | floor-2, 13608 so the portrait sits in the middle."
+        "2026-12-10: at the client's request the product company's two-photo row (@13606, @13608) is folded into its floor collage, ordered floor-1, 13606 | 13600 | floor-2, 13608 so the portrait sits in the middle.",
+        "2026-12-16: at the client's request «IT-офіс на 400 м², Лімасол» is renamed «IT-офіс, Лімасол» (URL kept), and the four remaining Omni Space project pages (Trilogy law firm, Cobalt studio, Limassol law firm, IT office) show their galleries as «Колаж фото» blocks instead of sliders, like the other three."
     ],
     "media": {
         "logo-bejot": {
@@ -519,32 +520,32 @@
         },
         "proj-it400-01": {
             "file": "proj-it400-01.jpg",
-            "title": "IT-офіс на 400 м², Лімасол",
+            "title": "IT-офіс, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
         },
         "proj-it400-02": {
             "file": "proj-it400-02.jpg",
-            "title": "IT-офіс на 400 м², Лімасол",
+            "title": "IT-офіс, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
         },
         "proj-it400-03": {
             "file": "proj-it400-03.jpg",
-            "title": "IT-офіс на 400 м², Лімасол",
+            "title": "IT-офіс, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
         },
         "proj-it400-04": {
             "file": "proj-it400-04.jpg",
-            "title": "IT-офіс на 400 м², Лімасол",
+            "title": "IT-офіс, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
         },
         "proj-it400-05": {
             "file": "proj-it400-05.jpg",
-            "title": "IT-офіс на 400 м², Лімасол",
+            "title": "IT-офіс, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
         },
         "proj-it400-06": {
             "file": "proj-it400-06.jpg",
-            "title": "IT-офіс на 400 м², Лімасол",
+            "title": "IT-офіс, Лімасол",
             "source": "https://omnispace.com.ua/portfolio/it-office-furniture-fit-out"
         },
         "proj-danone-02": {
@@ -882,7 +883,7 @@
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
                             "@media:proj-law-01",
                             "@media:proj-law-02",
@@ -1022,7 +1023,7 @@
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
                             "@media:proj-cobalt-01",
                             "@media:proj-cobalt-02",
@@ -1060,7 +1061,7 @@
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
                             "@media:proj-law2-02",
                             "@media:proj-law2-03",
@@ -1113,9 +1114,9 @@
                     "en": "it-office-400-limassol"
                 },
                 "title": {
-                    "uk": "IT-офіс на 400 м², Лімасол",
-                    "ru": "IT-офис на 400 м², Лимасол",
-                    "en": "400 m² IT office, Limassol"
+                    "uk": "IT-офіс, Лімасол",
+                    "ru": "IT-офис, Лимасол",
+                    "en": "IT office, Limassol"
                 }
             },
             "thumbnail": "@media:proj-it400-01",
@@ -1132,7 +1133,7 @@
                         }
                     },
                     {
-                        "bl__item-type": "slider",
+                        "bl__item-type": "collage",
                         "bl__item-sl": [
                             "@media:proj-it400-02",
                             "@media:proj-it400-03",

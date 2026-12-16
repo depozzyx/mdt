@@ -215,6 +215,33 @@ h2.sc__title {
     color: rgba(52, 52, 52, 0.55);
 }
 
+/* Tiles in a row share their text rows, so every «Ключова характеристика» starts on one line. */
+@supports (grid-template-rows: subgrid) {
+    @media (min-width: 768px) {
+        .lp__tiles .row__custom {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .lp__tiles .col__item {
+            display: grid;
+            grid-row: span 3;
+            grid-template-rows: subgrid;
+            max-width: none;
+        }
+
+        .lp__tiles .col__item > .card__bl-2 { grid-row: 1; }
+        .lp__tiles .col__item > .lp__tile-text { grid-row: 2; }
+        .lp__tiles .col__item > .lp__tile-key { grid-row: 3; }
+    }
+
+    @media (min-width: 992px) {
+        .lp__tiles .row__custom {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+    }
+}
+
 .lp__proj .card__bl-2 + .lp__tile-key {
     margin-top: 22px;
 }
@@ -427,3 +454,7 @@ h2.sc__title {
         width: 100% !important;
     }
 }
+
+/* Category hero: from 1200px the share button between subtitle and photo is hidden,
+   so the subtitle sat directly on top of the photo. */
+@media screen and (min-width: 1200px) { .post__header .sc__descr { margin-bottom: 32px; } }
